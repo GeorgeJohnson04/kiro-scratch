@@ -1,0 +1,297 @@
+{
+  "handoff_meta": {
+    "title": "AmeriGas supply-model template rollout - execution handoff",
+    "purpose": "Self-contained spec so a coding model can build apply_template.ps1, validate on 2 models, and batch the rest. All structural facts below are PROVEN on real files (AZ, S LA, Carolinas) this session.",
+    "host": "Windows, PowerShell 5.1, Excel desktop installed, Word installed, Python NOT usable. Automate Excel via COM only.",
+    "token_policy": "User is token-conscious. Do all heavy lifting in PowerShell+COM scripts that LOG to files; read only the log files back. Do not open many files interactively."
+  },
+
+  "mission": "Apply the AZ 'template' to every canonical Working .xlsm model (leave Baselines untouched): (1) import KiroSolver macro, (2) add a 'Solve Model' button on ModelBase, (3) add a 'Start Here' landing page as first tab, (4) add a 'Web App Inputs' tab (weather-driven demand, delivered-load removal, overlap-demand check) built as pure Excel formulas, (5) rewire the demand input cells to the Web App Inputs 'Effective Demand' so the solver reads it, (6) blank the ==1000 'do-not-choose' freight lanes in all periods, (7) delete all cell comments, (8) apply the visual restyle. Validate on S LA (small) + Carolinas (large), get user approval, then batch the remaining ~18 Working models.",
+
+  "critical_com_gotchas": [
+    "Range.Address FAILS for every arg count (0/2/4) in this COM host -> never call it. Build A1 strings yourself from parsed RefersTo strings.",
+    "range.Row / range.Column / range.Rows.Count / range.Columns.Count can return System.Object[] AND can HARD-CRASH Excel when the range came from a defined name. DO NOT read geometry off COM range objects. Get geometry by parsing the Name.RefersTo STRING with regex.",
+    "Name.RefersTo (string) is always safe. Name.RefersToRange (object) can crash. Use the string.",
+    "ws.Range(name) is safe to USE for ClearContents / .Value / .Formula writes and as a boolean existence test, but do not read its .Row/.Column.",
+    "Reading ws.Cells(r,c).Value2 / .Formula / .HasFormula via ABSOLUTE integer coords is safe.",
+    "Bulk 'Range.Value2 = array/scalar' SKIPS HIDDEN cells. ModelBase hides unused rows, so writes to ModelBase (the demand rewire) MUST be cell-by-cell. New sheets (Web App Inputs) have no hidden rows, bulk writes are fine. EntireRow.Hidden=False does NOT reliably unhide; just write cell-by-cell.",
+    "OneDrive path: COM read-only Open works; COM read-write Open FAILS. So: copy source .xlsm to a LOCAL folder, edit the local copy, Save, then copy the finished file back to the OneDrive output folder (copying a new file INTO OneDrive is fine).",
+    "Console echo is garbled and unreliable; ALWAYS write results via [System.IO.File]::WriteAllLines($logPath,$list) and read the log file. Exit code -1 from the host is cosmetic.",
+    "A hard Excel crash wedges the shell (empty output, no file side effects). Recover by killing ONLY headless Excel: Get-Process EXCEL | Where-Object { $_.MainWindowHandle -eq 0 } | Stop-Process -Force . NEVER kill an Excel whose MainWindowHandle != 0 (that is the user's open Excel).",
+    "Run scripts with: powershell -NoProfile -ExecutionPolicy Bypass -File <path>  (the & operator is blocked by execution policy).",
+    "PowerShell variable names are CASE-INSENSITIVE (do not name a scalar $sum and a list $Sum).",
+    "At the start of each script set: $xl.Visible=$false; $xl.DisplayAlerts=$false; $xl.AskToUpdateLinks=$false; $xl.EnableEvents=$false; try{$xl.AutomationSecurity=1}catch{}. Always Close($false) and Quit in finally, and ReleaseComObject."
+  ],
+
+  "paths": {
+    "source_root": "c:\\Users\\johnsong\\OneDrive - AmeriGas Propane\\Desktop\\Kiro Projects\\Model\\New Excel Version\\Histrocial Models",
+    "source_root_note": "Folder really is spelled 'Histrocial'. Region subfolders: Alaska, Midwest, New England, Northeast, PNW, Rail, Rockies, South, Southeast, West.",
+    "output_folder": "c:\\Users\\johnsong\\OneDrive - AmeriGas Propane\\Desktop\\Kiro Projects\\Model\\New Excel Version\\New New model with Web App Changes",
+    "output_folder_note": "AZ pilot already lives here as 'AZ 26-27 Working.xlsm' + a README. Put finished rolled-out models here too.",
+    "local_build_dir": "C:\\Users\\johnsong\\AppData\\Local\\KiroBuild\\rollout",
+    "kirosolver_bas": "c:\\Users\\johnsong\\OneDrive - AmeriGas Propane\\Desktop\\Kiro Projects\\Model\\New Excel Version\\New Model Kiro output\\KiroSolver.bas",
+    "weather_csv_dir": "C:\\Users\\johnsong\\AppData\\Local\\KiroBuild\\wdd",
+    "landing_images_dir": "C:\\Users\\johnsong\\AppData\\Local\\KiroBuild\\landing_img",
+    "landing_images": ["land_run.png", "land_map.png", "land_web.png"],
+    "scratch_dir": "c:\\Users\\johnsong\\OneDrive - AmeriGas Propane\\Desktop\\Kiro Projects\\_kiro_scratch",
+    "reference_scripts_to_adapt": {
+      "build_az_pilot.ps1": "Builds Web App Inputs + rewires demand (AZ-specific rows). Generalize the row layout with a cursor.",
+      "fix_lanes_az.ps1": "Blanks ==1000 freight lanes across all periods.",
+      "add_button_az.ps1": "Adds the Solve Model button on ModelBase.",
+      "build_landing_az.ps1": "Builds the Start Here landing page from the 3 landing images; also deletes all cell comments.",
+      "solver_inspect.ps1": "Reference implementation of the demand-block detection (already proven).",
+      "inspect_dims.ps1": "Reference for RefersTo-string parsing helpers (ColL/ColNum/ParseRef)."
+    }
+  },
+
+  "structure_detection_algorithm": {
+    "note": "Proven on AZ, S LA, Carolinas. All models are 12-period (P=12) monthly. Demand input cells are LITERAL numbers (HasFormula=False), so capturing Value2 as base and overwriting with a rewire formula is lossless.",
+    "helpers_pseudocode": {
+      "ColNum(letters)": "base-26: n=0; for each char c: n = n*26 + (ascii(c)-64); return n",
+      "ColL(n)": "inverse of ColNum -> column letters",
+      "ParseRef(refString)": "strip up to last '!', remove '$'. Split on ':'. Regex '([A-Z]+)(\\d+)' on each part. Return {firstCol, firstRow, cols, rows, a1}.",
+      "RefStr(wb,mb,name)": "try [string]wb.Names.Item(name).RefersTo; if empty try mb.Names.Item(name).RefersTo (solver_* and Period* names are worksheet-scoped on ModelBase)."
+    },
+    "steps": [
+      "1. Open workbook (local copy, read-write). mb = Worksheets('ModelBase').",
+      "2. P = count of existing Period{n}_p_Trans_Cost names (n=1..24 until RefStr empty). Expect 12.",
+      "3. N (supply) = rows of ParseRef(RefStr('Period1_p_Trans_Cost')). M (demand) = cols of same. (trans-cost matrix = supply rows x demand cols).",
+      "4. num = int from RefStr('solver_num') (strip '='; fallback 40).",
+      "5. For k=1..num: lhs=RefStr('solver_lhs'+k); rel=int(RefStr('solver_rel'+k)) where 1='<=',2='==',3='>='. ParseRef(lhs). The DEMAND-BALANCE block = first lhs with rel==2 AND cols>1. (Supply-balance = rel==2 AND cols==1; not needed here.)",
+      "6. Demand-balance block is M rows x P cols. Read its top-left cell formula: mb.Cells(balFirstRow,balFirstCol).Formula.",
+      "7. Parse demand input cell from that formula with regex: \\)\\s*-\\s*\\(\\s*\\$?([A-Z]+)\\$?(\\d+)  -> group1=col letters, group2=row. That is the TOP-LEFT demand INPUT cell.",
+      "8. Demand input block = contiguous, M rows x P cols, top-left = parsed cell. (Verified: next period = next column, next demand point = next row.)",
+      "9. demandLabelCol = demandCol-1 (column C in every model seen). Labels at (demandRow..demandRow+M-1, demandLabelCol). Labels are district-prefixed, e.g. '1730-Baton Rouge LA'."
+    ],
+    "proven_values": {
+      "AZ": {"P":12,"N":15,"M":15,"demand_input_block":"D79:O93","demand_label_col":"C"},
+      "S LA": {"P":12,"N":10,"M":10,"demand_balance":"D383:O392","balance_1_1_formula":"=(SUM($D$259:$D$268) + $AF$246) - ($D$59 + $AT$246)","demand_input_block":"D59:O68","demand_label_col":"C","first_labels":["1730-Baton Rouge LA","1735-Gardner LA","1737-Thibodaux LA"]},
+      "Carolinas": {"P":12,"N":20,"M":50,"demand_balance":"D781:O830","balance_1_1_formula":"=(SUM($D$537:$D$556) + $AF$484) - ($D$99 + $AT$484)","demand_input_block":"D99:O148","demand_label_col":"C","first_labels":["1660-Hendersonville NC","5134-Mt Pleasant SC"]}
+    }
+  },
+
+  "web_app_inputs_layout": {
+    "sheet_name": "Web App Inputs",
+    "insert_after": "ModelBase",
+    "convention": "Labels in column C (3). Data starts column D (4), spans P columns (D..ColL(3+P)). Use a running row cursor because M varies. Widen column C to ~26.",
+    "weather_block": {
+      "title_row1": "C1 = 'WEB APP FEATURE INPUTS  -  <AREA>'",
+      "subtitle_row2": "C2 = 'Effective demand (below) feeds the model. Default = base demand (weather Off, no delivered loads).'",
+      "weather_label_row4": "C4 = 'WEATHER-DRIVEN DEMAND'",
+      "pick_row5": "C5 label; D5 = 'Off' (dropdown target).",
+      "cap_row6": "C6 = 'Cap on monthly swing (+/-):'; D6 = 0.4 (editable).",
+      "active_row7": "C7 = 'Active WDD % applied ->'; D7:ColL(3+P)7 = the active-WDD formula below.",
+      "month_header_row8": "D8:ColL(3+P)8 = month names Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec,Jan,Feb,Mar (first P of them).",
+      "table_rows_10_to_30": "C10='Off' and D10:ColL(3+P)10 all 0. Rows 11..30 = the 20 contract years: col C = year label (e.g. '2006-07'), D..ColL(3+P) = that year's monthly WDD fractions from the region CSV (first P months).",
+      "active_wdd_formula": "=IF($D$5=\"Off\",0,MAX(-$D$6,MIN($D$6,INDEX($D$11:$<PCOL>$30,MATCH($D$5,$C$11:$C$30,0),COLUMN()-3))))",
+      "active_wdd_formula_notes": "<PCOL> = ColL(3+P) (=O when P=12). COLUMN()-3 maps col D(4) to month index 1. INDEX scans year rows 11..30 only; dropdown list includes the Off row.",
+      "dropdown": "On D5: Validation.Delete then Validation.Add(3,1,1,'=$C$10:$C$30') (xlValidateList)."
+    },
+    "delivered_block": {
+      "label": "C<delLbl> = 'DELIVERED LOADS  (type kgal already delivered; subtracted from demand)'",
+      "month_header": "next row = month names (first P)",
+      "data": "C labels = demand labels (copy of ModelBase demand labels, same order); D..<PCOL> = 0 (user types in).",
+      "rows": "M rows."
+    },
+    "base_demand_block": {
+      "label": "C<baseLbl> = 'BASE DEMAND  (original, do not edit)'",
+      "data": "C labels = demand labels; D..<PCOL> = the ORIGINAL demand Value2 captured from ModelBase demand input block BEFORE rewiring (M x P array, bulk write OK on this new sheet).",
+      "rows": "M rows."
+    },
+    "effective_demand_block": {
+      "label": "C<effLbl> = 'EFFECTIVE DEMAND  =  base x (1 + weather%)  -  delivered   (feeds the model)'",
+      "formula_top_left": "=MAX(0,<BASE_TOPLEFT>*(1+<COL>$7)-<DELIV_TOPLEFT>)",
+      "formula_notes": "Set this single relative formula on the whole effective block D<effFirst>:<PCOL><effFirst+M-1>; Excel auto-adjusts rows and columns. <BASE_TOPLEFT>=D<baseFirst>, <DELIV_TOPLEFT>=D<delFirst>, $7 is the absolute active-WDD row (row 7). Keep all three blocks the SAME column span (D..<PCOL>) so relative refs line up.",
+      "rows": "M rows. THIS BLOCK is what ModelBase demand cells get rewired to."
+    },
+    "overlap_block": {
+      "label": "C<ovLbl> = 'OVERLAPPING DEMAND CHECK  (flag only - does not change demand)'",
+      "headers": "C<h>='Demand point'; D<h>='District'; E<h>='Shared with (other models)'",
+      "col_C_formula": "=ModelBase!C<demandLabelRow+i>  (point each row at the ModelBase demand label)",
+      "col_D_formula": "=IFERROR(VALUE(LEFT(C<r>,FIND(\"-\",C<r>&\"-\")-1)),\"\")",
+      "col_E_formula": "=IFERROR(VLOOKUP(D<r>,$H$<refFirst>:$I$<refLast>,2,FALSE),\"\")",
+      "ref_table": "H<refFirst>:I<refLast> = the overlap_table below. H = numeric district, I = 'Model A; Model B' string. Header H<refFirst-1>='ref district', I<refFirst-1>='ref models'.",
+      "rows": "M data rows + the ref table (25 entries)."
+    },
+    "rewire_modelbase_demand": {
+      "how": "For i=0..M-1, p=0..P-1: mb.Cells(demandRow+i, demandCol+p).Formula = \"='Web App Inputs'!\" + ColL(demandCol+p) + (effFirst+i). CELL-BY-CELL (ModelBase has hidden rows).",
+      "effect": "Solver (KiroSolver zero-probe) now reads effective demand automatically. With weather Off + delivered 0, effective == original, so default solve is unchanged (regression-safe)."
+    }
+  },
+
+  "lane_handling_1000_sentinels": {
+    "rule": "In a freight/Trans_Cost matrix: a NUMERIC cost (including 0, and including the 1000 sentinel) = a USABLE lane; a BLANK cell = a CLOSED (unavailable) lane. 0 = a delivered-load lane.",
+    "DECISION": "DO NOT blank or remove the ==1000 'do-not-choose' lanes. Leave freight cells exactly as-is. This reverses the earlier (wrong) plan to blank them.",
+    "why": "The 1000-cost lanes are deliberately-expensive last-resort CONNECTIONS to certain demand points. KiroSolver reads 1000 as a usable (very expensive) lane and only uses it when a demand point has no cheaper route - which is exactly when it is needed for feasibility. Blanking a 1000-lane CLOSES that connection and makes feasible models infeasible. PROVEN: Alaska Baseline solves feasibly at 3,275,136.24 with the 1000-lanes present; blanking them all makes it INFEASIBLE (short 242 kgal) even though total supply 3,077 > demand 2,230, because that demand can no longer be reached. Keeping the 1000s matches the old OpenSolver models (feasible); the optimizer still never chooses a 1000-lane unless forced (1000 is ~1000x a real ~1.0 rate).",
+    "action_for_rollout": "Skip lane editing entirely - do not touch freight cells.",
+    "if_clarity_concern": "If the only worry is a new hire mistaking the fake 1000 for a real freight rate (real rates now near/over 1.000), options that do NOT break feasibility: (a) keep 1000 and add a one-line legend/comment '1000 = do-not-choose backup lane, not a real rate'; (b) replace 1000 with the real freight rate for that lane where it is known (manager data entry). Blanking/removing is the one option that breaks feasibility."
+  },
+
+  "restyle_spec": {
+    "source": "Codified from the user's hand-redesigned AZ workbook vs the pristine source.",
+    "font": {"name": "Segoe UI", "size": 10, "apply": "ws.Cells.Font.Name and ws.Cells.Font.Size on every sheet. Does not disturb existing bold/color/number-format."},
+    "gridlines": {"off": true, "how": "ws.Activate(); xl.ActiveWindow.DisplayGridlines=$false (per sheet)."},
+    "tab_colors_long": {
+      "green_start_here": 3830968,
+      "teal_output_tabs": 7633982,
+      "navy_input_model_tabs": 3287843,
+      "rule": "'Start Here' -> green. Tabs whose name matches Output* / KPI* / Inventory / *Overview -> teal. All other tabs (ModelBase, Web App Inputs, Model Parameters, Scenarios, etc.) -> navy. Set ws.Tab.Color = <long>."
+    },
+    "section_header_style_for_NEW_tabs_only": {"bold": true, "font_color_white": 16777215, "interior_navy": 3287843, "apply_to": "Only the section-label cells on the two NEW tabs you create (Start Here title area, and each ALL-CAPS section label on Web App Inputs). Makes new tabs match AZ's banners."},
+    "do_not_touch": ["column widths", "number formats"],
+    "IMPORTANT_limitation": "Pristine ModelBase tabs have NO section banners; the cells one row above each block are 'Supplier' / 'Supply Points' / empty. The AZ navy banners on ModelBase were placed BY HAND by the user at semantic spots. Do NOT auto-navy-fill ModelBase block headers - it would color the wrong cells. Apply font + gridlines-off + tab-color to existing tabs; apply full navy-banner branding only to the new Start Here + Web App Inputs tabs. Tell the user this and let them decide if they want hand-styled ModelBase banners later."
+  },
+
+  "solve_button": {
+    "where": "ModelBase, anchored at cell A1 (cols A:B are empty on ModelBase).",
+    "how": "Remove any existing button whose .Text starts with 'Solve'. btn = ws.Buttons().Add(a1.Left, a1.Top, 140, 34); btn.Text='Solve Model'; btn.OnAction='SolveModel'; btn.Name='btnSolveModel'. Do NOT iterate Shapes.TextFrame2 (crashes on form controls/charts); use ws.Buttons()."
+  },
+
+  "start_here_landing_page": {
+    "position": "First tab (insert before all). Name 'Start Here'. Tab color green 3830968. Fill white. Gridlines off.",
+    "content": "Big title 'B2 = <AREA> SUPPLY MODEL - START HERE' (size 22 bold navy). Subtitle B3. Insert the 3 landing images (land_run.png, land_map.png, land_web.png) stacked via ws.Shapes.AddPicture, preserving aspect ratio (read native W/H with System.Drawing.Image). Footer note about blank-lane rule.",
+    "also_delete_comments": "While here (or in a dedicated pass), delete ALL cell comments on ALL sheets: foreach ws { foreach cm in @(ws.Comments) { cm.Delete() } }."
+  },
+
+  "kirosolver": {
+    "bas_path": "see paths.kirosolver_bas",
+    "import": "Remove existing VBComponent named 'KiroSolver' if present, then wb.VBProject.VBComponents.Import($bas). Requires 'Trust access to the VBA project object model' (user already enabled).",
+    "entry_points": {
+      "KiroSolveSilent": "Function returning a status STRING (e.g. 'KIRO OPTIMAL 1,234,567.89' or 'KIRO: INFEASIBLE. Short by N kgal ...'). Use this in validation via xl.Run('KiroSolveSilent').",
+      "SolveModel": "Sub for the button: runs the solve and shows a MsgBox.",
+      "Auto_Open": "Registers Ctrl+Shift+K shortcut."
+    },
+    "behavior": "Reads demand/supply/costs/constraints from the workbook's stored solver model automatically; needs no edits per model. Already validated to match OpenSolver to the penny on all feasible baselines. Works unchanged on the AZ redesign and after the demand rewire. Keep DBGON=False in the .bas.",
+    "do_not_change": "The macro source. Just import it."
+  },
+
+  "weather_data": {
+    "dir": "see paths.weather_csv_dir",
+    "files": "wdd_region{7,18,21,26,28,36,40,53,55}.csv and wdd_national.csv (fallback).",
+    "format": "Header: contract_year,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec,Jan,Feb,Mar . Then 20 data rows, one per contract year (e.g. 2006-07). Values are fractional WDD vs normal (0.02865 = +2.865%). Verified 20 years each.",
+    "usage": "For a model, pick the CSV for the model's weather region (area_to_weather_region). Write Off row (zeros) + 20 year rows into the Web App Inputs weather table. The +-0.4 cap (cell D6) clamps a known summer-month outlier (region 53 had a +533% artifact)."
+  },
+
+  "area_to_weather_region": {
+    "map": {"Alaska":40,"New England":7,"Northeast":7,"OH-KY":7,"East Rail":7,"IL-IN":36,"MI":36,"WI-IA-MN":36,"MT-WY":28,"GA-TN-MS-AL":18,"Carolinas":18,"FL Spur":21,"S LA":21,"MO-LA-AR":21,"TX-OK":26,"NM-W TX":26,"S TX":26,"UT-CO":53,"AZ":53,"CA-NV":55,"PNW":55,"West Rail":55},
+    "lookup_rule": "Area prefix = filename text before ' 26-'. Find the map key the prefix STARTS WITH, preferring the LONGEST matching key. Handles 'West Rail District'/'West Rail Terminal' -> 'West Rail' (55), 'PNW (non-rail)' -> 'PNW' (55)."
+  },
+
+  "overlap_table": {
+    "note": "Merged from the context JSON (overlapping_district_numbers_between_area_models + demand_file_districts_listed_under_two_models). H column = numeric district (matches VALUE(LEFT(label)) parse), I column = 'Model A; Model B' string.",
+    "rows": [
+      {"district":100,"shared":"CA-NV; West Rail District"},
+      {"district":170,"shared":"PNW non-rail; West Rail District"},
+      {"district":172,"shared":"PNW non-rail; West Rail District"},
+      {"district":370,"shared":"PNW non-rail; West Rail District; West Rail Terminal"},
+      {"district":410,"shared":"CA-NV; PNW (non-rail)"},
+      {"district":490,"shared":"PNW non-rail; West Rail District"},
+      {"district":910,"shared":"PNW non-rail; West Rail District"},
+      {"district":915,"shared":"PNW non-rail; West Rail District"},
+      {"district":950,"shared":"CA-NV; West Rail District"},
+      {"district":1735,"shared":"S LA; S TX"},
+      {"district":1790,"shared":"PNW non-rail; West Rail District"},
+      {"district":1830,"shared":"PNW non-rail; West Rail District"},
+      {"district":4360,"shared":"PNW non-rail; West Rail District"},
+      {"district":5208,"shared":"PNW non-rail; West Rail District"},
+      {"district":5352,"shared":"UT-CO; West Rail District"},
+      {"district":5463,"shared":"IL-IN; MO-LA-AR"},
+      {"district":5474,"shared":"East Rail; FL Spur"},
+      {"district":5495,"shared":"Carolinas; GA-TN-MS-AL"},
+      {"district":5496,"shared":"Carolinas; GA-TN-MS-AL"},
+      {"district":5548,"shared":"PNW non-rail; West Rail District"},
+      {"district":5549,"shared":"PNW non-rail; West Rail District"},
+      {"district":5575,"shared":"East Rail; FL Spur"},
+      {"district":5585,"shared":"East Rail; New England"},
+      {"district":5587,"shared":"East Rail; FL Spur"},
+      {"district":7158,"shared":"UT-CO; West Rail District"}
+    ]
+  },
+
+  "working_files": {
+    "note": "Process these canonical Working files. Exclude Baselines. AZ is already DONE (pilot). Region = source subfolder.",
+    "to_process": [
+      {"file":"Alaska 26-27 Working.xlsm","folder":"Alaska","area":"Alaska","weather_region":40},
+      {"file":"IL-IN 26-27 Working.xlsm","folder":"Midwest","area":"IL-IN","weather_region":36},
+      {"file":"MI 26-27 Working.xlsm","folder":"Midwest","area":"MI","weather_region":36},
+      {"file":"WI-IA-MN 26-27 Working.xlsm","folder":"Midwest","area":"WI-IA-MN","weather_region":36},
+      {"file":"New England 26-27 Working.xlsm","folder":"New England","area":"New England","weather_region":7},
+      {"file":"Northeast 26-27 Working.xlsm","folder":"Northeast","area":"Northeast","weather_region":7},
+      {"file":"OH-KY 26-27 Working.xlsm","folder":"Northeast","area":"OH-KY","weather_region":7},
+      {"file":"PNW (non-rail) 26-27 Working.xlsm","folder":"PNW","area":"PNW","weather_region":55},
+      {"file":"East Rail 26-27 Working.xlsm","folder":"Rail","area":"East Rail","weather_region":7},
+      {"file":"West Rail District 26-27 Working.xlsm","folder":"Rail","area":"West Rail","weather_region":55},
+      {"file":"West Rail Terminal 26-27 Working.xlsm","folder":"Rail","area":"West Rail","weather_region":55},
+      {"file":"MT-WY 26-27 Working.xlsm","folder":"Rockies","area":"MT-WY","weather_region":28},
+      {"file":"UT-CO 26-27 Working.xlsm","folder":"Rockies","area":"UT-CO","weather_region":53},
+      {"file":"MO-LA-AR 26-27 Working.xlsm","folder":"South","area":"MO-LA-AR","weather_region":21},
+      {"file":"NM-W TX 26-27 Working.xlsm","folder":"South","area":"NM-W TX","weather_region":26},
+      {"file":"S LA 26-27 Working.xlsm","folder":"South","area":"S LA","weather_region":21,"validation":"SMALL"},
+      {"file":"S TX 26-27 Working.xlsm","folder":"South","area":"S TX","weather_region":26},
+      {"file":"TX-OK 26-27 Working.xlsm","folder":"South","area":"TX-OK","weather_region":26},
+      {"file":"Carolinas 26-27 Working.xlsm","folder":"Southeast","area":"Carolinas","weather_region":18,"validation":"LARGE"},
+      {"file":"FL Spur 26-27 Working.xlsm","folder":"Southeast","area":"FL Spur","weather_region":21},
+      {"file":"GA-TN-MS-AL 26-27 Working.xlsm","folder":"Southeast","area":"GA-TN-MS-AL","weather_region":18},
+      {"file":"CA-NV 26-27 Working.xlsm","folder":"West","area":"CA-NV","weather_region":55}
+    ],
+    "already_done_skip": [{"file":"AZ 26-27 Working.xlsm","folder":"West","note":"Pilot already complete in output folder."}],
+    "ambiguous_variants_ASK_USER_before_processing": [
+      "West Rail District 26-27 Working HGedits 10.31.26.xlsm",
+      "West Rail District 26-27 Working1.xlsm",
+      "UT-CO 26-27 Working 2.xlsm",
+      "S LA 26-27 v2 Working.xlsm",
+      "Copy of CA-NV 26-27 Working.xlsm"
+    ]
+  },
+
+  "known_model_conditions": {
+    "note": "These are REAL data conditions, not bugs. Expect them during validation/batch.",
+    "many_infeasible": "~25 Working/Baseline models are genuinely INFEASIBLE with current inputs (supply<demand, forced-min conflicts, etc.). AZ pilot default solve = 'INFEASIBLE, short 399' and that is CORRECT (matches pristine).",
+    "UT-CO Working": "Contradictory percMin 0.75 > percMax 0.70 (periods 7-12, supply #6). KiroSolver reports 'contradictory min/max input bounds'. Expected.",
+    "FL Spur Working": "~0.016% above its saved solution due to big-M numerical precision on ~999999 lanes. Expected; mention in report.",
+    "East Rail Baseline": "Zero current demand (stale 182M saved). Not in the Working set but noted."
+  },
+
+  "validation_plan": {
+    "targets": ["S LA 26-27 Working.xlsm (small, M=10)", "Carolinas 26-27 Working.xlsm (large, M=50)"],
+    "checks": [
+      "Script completes without crash; log shows detected P/N/M and demand block matching proven_values.",
+      "No cell ==1000 remains on ModelBase.",
+      "Default solve (weather Off, delivered all 0): xl.Run('KiroSolveSilent') returns the SAME result as the pristine source file solved with KiroSolver (import KiroSolver into a read-only-copied pristine and compare). This proves no regression from the rewire.",
+      "Weather test: set Web App Inputs!D5 to a year (e.g. '2006-07'), Calculate, confirm a ModelBase demand cell changed by base*(1+clamped wdd). Then set back to 'Off'.",
+      "Delivered test: put a number in one delivered cell, confirm the matching effective-demand cell drops by that amount (floored at 0).",
+      "Overlap test: confirm a known shared district flags (e.g. S LA district 1735 -> 'S LA; S TX'; Carolinas 5495/5496 -> 'Carolinas; GA-TN-MS-AL').",
+      "Tabs: Start Here is first (green), Web App Inputs after ModelBase, tab colors applied, gridlines off, Segoe UI 10.",
+      "Button present on ModelBase (btnSolveModel, OnAction SolveModel)."
+    ],
+    "then": "Copy the 2 validated files to the output folder and STOP for user eyeball approval before batching."
+  },
+
+  "batch_plan": {
+    "after_approval": "Run apply_template.ps1 over the remaining ~18 canonical Working files. Build each in local_build_dir then copy to output_folder.",
+    "harness": "Loop one file at a time. Between files, close the workbook and optionally recreate the Excel COM app every few files. On a crash, kill headless Excel (see gotchas) and retry that file once. Write a running summary log line per file: file | P/N/M | sentinels blanked | solve status | OK/ERR.",
+    "report": "At the end summarize: which solved OPTIMAL vs INFEASIBLE (expected for many), note FL Spur 0.016% caveat, note UT-CO contradictory bounds, and note that ModelBase navy banners were NOT auto-applied (font/gridlines/tab-color only on existing tabs)."
+  },
+
+  "open_questions_for_user": [
+    "Process the 5 ambiguous variant files (HGedits, Working1, UT-CO Working 2, S LA v2, Copy of CA-NV) or skip them?",
+    "OK that existing ModelBase tabs get font+gridlines+tab-color but NOT hand-placed navy section banners (banners only on the new Start Here + Web App Inputs tabs)?",
+    "Confirm delivered-load inputs should start at 0 (blank template) in every model."
+  ],
+
+  "done_so_far": [
+    "KiroSolver.bas complete, validated vs OpenSolver on all feasible baselines, shipped to 'New Model Kiro output' with README + Manager Guide.docx.",
+    "AZ pilot fully built in the output folder (Start Here, Solve button, Web App Inputs, blanked lanes, comments removed) and the user applied the visual restyle on top; macro confirmed working unchanged on the redesign.",
+    "Weather CSVs for all 9 regions + national generated and verified (20 years each).",
+    "Demand-block detection generalized and PROVEN on S LA + Carolinas via the stored solver constraints (DemBal name does not exist outside AZ).",
+    "Confirmed demand input cells are literal numbers (safe to rewire)."
+  ],
+
+  "task_list_for_executor": [
+    "1. Write apply_template.ps1 (params: source path, area, weather_region, output dir). Implement detection algorithm, Web App Inputs build (dynamic rows by M/P), demand rewire (cell-by-cell), lane blanking (manual calc), comment deletion, KiroSolver import, Solve button, Start Here page, restyle (font+gridlines+tab colors everywhere; navy banners only on new tabs). Log everything to a file.",
+    "2. Run it on S LA and Carolinas into local_build_dir. Read logs. Run the validation_plan checks (including the no-regression compare against pristine solved with KiroSolver).",
+    "3. Fix issues, re-run until both pass. Copy both to output_folder. Report to user and WAIT for approval.",
+    "4. On approval, batch the remaining canonical Working files with the harness; copy results to output_folder.",
+    "5. Final report per batch_plan.report."
+  ]
+}

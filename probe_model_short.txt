@@ -1,0 +1,313 @@
+== Alaska\Alaska 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$259:$M$378,ModelBase!$R$33:$AC$42,ModelBase!$D$246:$O$255,ModelBase!$R$246:$AC$255,ModelBase!$AF$246:$AQ$255,ModelBase!$AT$246:$BE$255 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$259:$M$378 rows=120 cols=10 first=0 | captions:  / 5224-Soldotna AK / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$246:$AQ$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  (2.7s)
+== Alaska\Alaska 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$259:$M$378,ModelBase!$R$33:$AC$42,ModelBase!$D$246:$O$255,ModelBase!$R$246:$AC$255,ModelBase!$AF$246:$AQ$255,ModelBase!$AT$246:$BE$255 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$259:$M$378 rows=120 cols=10 first=0 | captions:  / 5224-Soldotna AK / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$246:$AQ$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  (0.9s)
+== Midwest\IL-IN 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$477:$AG$716,ModelBase!$R$53:$AC$72,ModelBase!$D$444:$O$463,ModelBase!$R$444:$AC$463,ModelBase!$AF$444:$AQ$473,ModelBase!$AT$444:$BE$473 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$477:$AG$716 rows=240 cols=30 first=0 | captions:  / 0840-Jeffersontown KY / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$444:$AQ$473 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.1s)
+== Midwest\IL-IN 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$477:$AG$716,ModelBase!$R$53:$AC$72,ModelBase!$D$444:$O$463,ModelBase!$R$444:$AC$463,ModelBase!$AF$444:$AQ$473,ModelBase!$AT$444:$BE$473 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$477:$AG$716 rows=240 cols=30 first=0 | captions:  / 0840-Jeffersontown KY / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$444:$AQ$473 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.2s)
+== Midwest\MI 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$412:$AL$591,ModelBase!$R$43:$AC$57,ModelBase!$D$374:$O$388,ModelBase!$R$374:$AC$388,ModelBase!$AF$374:$AQ$408,ModelBase!$AT$374:$BE$408 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$412:$AL$591 rows=180 cols=35 first=0 | captions:  / 1245-Lake City MI / From/To
+  adj1: ModelBase!$R$43:$AC$57 rows=15 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$374:$AQ$408 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.2s)
+== Midwest\MI 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$412:$AL$591,ModelBase!$R$43:$AC$57,ModelBase!$D$374:$O$388,ModelBase!$R$374:$AC$388,ModelBase!$AF$374:$AQ$408,ModelBase!$AT$374:$BE$408 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$412:$AL$591 rows=180 cols=35 first=0 | captions:  / 1245-Lake City MI / From/To
+  adj1: ModelBase!$R$43:$AC$57 rows=15 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$374:$AQ$408 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.1s)
+== Midwest\WI-IA-MN 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$491:$AA$754,ModelBase!$R$57:$AC$78,ModelBase!$D$464:$O$485,ModelBase!$R$464:$AC$485,ModelBase!$AF$464:$AQ$487,ModelBase!$AT$464:$BE$487 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$491:$AA$754 rows=264 cols=24 first=0 | captions:  / 1850-Green Bay WI / From/To
+  adj1: ModelBase!$R$57:$AC$78 rows=22 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$464:$AQ$487 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.1s)
+== Midwest\WI-IA-MN 26-27 Midwest.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$491:$AA$754,ModelBase!$R$57:$AC$78,ModelBase!$D$464:$O$485,ModelBase!$R$464:$AC$485,ModelBase!$AF$464:$AQ$487,ModelBase!$AT$464:$BE$487 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$491:$AA$754 rows=264 cols=24 first=0 | captions:  / 1850-Green Bay WI / From/To
+  adj1: ModelBase!$R$57:$AC$78 rows=22 cols=12 first=1.5 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$464:$AQ$487 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.3s)
+== Midwest\WI-IA-MN 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$491:$AA$754,ModelBase!$R$57:$AC$78,ModelBase!$D$464:$O$485,ModelBase!$R$464:$AC$485,ModelBase!$AF$464:$AQ$487,ModelBase!$AT$464:$BE$487 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$491:$AA$754 rows=264 cols=24 first=0 | captions:  / 1850-Green Bay WI / From/To
+  adj1: ModelBase!$R$57:$AC$78 rows=22 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$464:$AQ$487 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.4s)
+== New England\New England 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$922:$AV$1461,ModelBase!$R$103:$AC$147,ModelBase!$D$874:$O$918,ModelBase!$R$874:$AC$918,ModelBase!$AF$874:$AQ$918,ModelBase!$AT$874:$BE$918 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$922:$AV$1461 rows=540 cols=45 first=0 | captions:  / 2817-Genoa NY / From/To
+  adj1: ModelBase!$R$103:$AC$147 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$874:$AQ$918 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  (2.0s)
+== New England\New England 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$922:$AV$1461,ModelBase!$R$103:$AC$147,ModelBase!$D$874:$O$918,ModelBase!$R$874:$AC$918,ModelBase!$AF$874:$AQ$918,ModelBase!$AT$874:$BE$918 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$922:$AV$1461 rows=540 cols=45 first=0 | captions:  / 2817-Genoa NY / From/To
+  adj1: ModelBase!$R$103:$AC$147 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$874:$AQ$918 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  (2.1s)
+== Northeast\Northeast 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$567:$BK$806,ModelBase!$R$53:$AC$72,ModelBase!$D$504:$O$523,ModelBase!$R$504:$AC$523,ModelBase!$AF$504:$AQ$563,ModelBase!$AT$504:$BE$563 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$567:$BK$806 rows=240 cols=60 first=0 | captions:  / 2805-Belle Haven VA / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0.5 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$504:$AQ$563 rows=60 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.6s)
+== Northeast\Northeast 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$567:$BK$806,ModelBase!$R$53:$AC$72,ModelBase!$D$504:$O$523,ModelBase!$R$504:$AC$523,ModelBase!$AF$504:$AQ$563,ModelBase!$AT$504:$BE$563 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$567:$BK$806 rows=240 cols=60 first=0 | captions:  / 2805-Belle Haven VA / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$504:$AQ$563 rows=60 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.6s)
+== Northeast\OH-KY 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$412:$AL$591,ModelBase!$R$43:$AC$57,ModelBase!$D$374:$O$388,ModelBase!$R$374:$AC$388,ModelBase!$AF$374:$AQ$408,ModelBase!$AT$374:$BE$408 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$412:$AL$591 rows=180 cols=35 first=0 | captions:  / 1310-Cortland OH / From/To
+  adj1: ModelBase!$R$43:$AC$57 rows=15 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$374:$AQ$408 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.2s)
+== Northeast\OH-KY 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$412:$AL$591,ModelBase!$R$43:$AC$57,ModelBase!$D$374:$O$388,ModelBase!$R$374:$AC$388,ModelBase!$AF$374:$AQ$408,ModelBase!$AT$374:$BE$408 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$412:$AL$591 rows=180 cols=35 first=0 | captions:  / 1310-Cortland OH / From/To
+  adj1: ModelBase!$R$43:$AC$57 rows=15 cols=12 first=0.9 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$374:$AQ$408 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.1s)
+== PNW\PNW (non-rail) 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$587:$AQ$886,ModelBase!$R$63:$AC$87,ModelBase!$D$544:$O$568,ModelBase!$R$544:$AC$568,ModelBase!$AF$544:$AQ$583,ModelBase!$AT$544:$BE$583 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$587:$AQ$886 rows=300 cols=40 first=0 | captions:  / 0170-YAKIMA WA / From/To
+  adj1: ModelBase!$R$63:$AC$87 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$544:$AQ$583 rows=40 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.4s)
+== PNW\PNW (non-rail) 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$587:$AQ$886,ModelBase!$R$63:$AC$87,ModelBase!$D$544:$O$568,ModelBase!$R$544:$AC$568,ModelBase!$AF$544:$AQ$583,ModelBase!$AT$544:$BE$583 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$587:$AQ$886 rows=300 cols=40 first=0 | captions:  / 0170-YAKIMA WA / From/To
+  adj1: ModelBase!$R$63:$AC$87 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$544:$AQ$583 rows=40 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.7s)
+== Rail\East Rail 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$617:$W$976,ModelBase!$R$73:$AC$102,ModelBase!$D$584:$O$613,ModelBase!$R$584:$AC$613,ModelBase!$AF$584:$AQ$603,ModelBase!$AT$584:$BE$603 opt==ModelBase!$D$4 typ==2 neg= num=10
+  adj0: ModelBase!$D$617:$W$976 rows=360 cols=20 first=1 | captions:  / Arcadia  / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$584:$AQ$603 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  (1.4s)
+== Rail\East Rail 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$617:$W$976,ModelBase!$R$73:$AC$102,ModelBase!$D$584:$O$613,ModelBase!$R$584:$AC$613,ModelBase!$AF$584:$AQ$603,ModelBase!$AT$584:$BE$603 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$617:$W$976 rows=360 cols=20 first=0 | captions:  / Arcadia  / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0.67120843 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$584:$AQ$603 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.3s)
+== Rail\West Rail District 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$299:$AA$418,ModelBase!$R$33:$AC$42,ModelBase!$D$272:$O$281,ModelBase!$R$272:$AC$281,ModelBase!$AF$272:$AQ$295,ModelBase!$AT$272:$BE$295 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$299:$AA$418 rows=120 cols=24 first=0 | captions:  / 0100-Redding, CA (Silverthorn) / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$272:$AQ$295 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.0s)
+== Rail\West Rail District 26-27 Working HGedits 10.31.26.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$299:$AA$418,ModelBase!$R$33:$AC$42,ModelBase!$D$272:$O$281,ModelBase!$R$272:$AC$281,ModelBase!$AF$272:$AQ$295,ModelBase!$AT$272:$BE$295 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$299:$AA$418 rows=120 cols=24 first=0 | captions:  / 0100-Redding, CA (Silverthorn) / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$272:$AQ$295 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.2s)
+== Rail\West Rail District 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$299:$AA$418,ModelBase!$R$33:$AC$42,ModelBase!$D$272:$O$281,ModelBase!$R$272:$AC$281,ModelBase!$AF$272:$AQ$295,ModelBase!$AT$272:$BE$295 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$299:$AA$418 rows=120 cols=24 first=0 | captions:  / 0100-Redding, CA (Silverthorn) / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$272:$AQ$295 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.0s)
+== Rail\West Rail District 26-27 Working1.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$299:$AA$418,ModelBase!$R$33:$AC$42,ModelBase!$D$272:$O$281,ModelBase!$R$272:$AC$281,ModelBase!$AF$272:$AQ$295,ModelBase!$AT$272:$BE$295 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$299:$AA$418 rows=120 cols=24 first=0 | captions:  / 0100-Redding, CA (Silverthorn) / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$272:$AQ$295 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.0s)
+== Rail\West Rail Terminal 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$617:$W$976,ModelBase!$R$73:$AC$102,ModelBase!$D$584:$O$613,ModelBase!$R$584:$AC$613,ModelBase!$AF$584:$AQ$603,ModelBase!$AT$584:$BE$603 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$617:$W$976 rows=360 cols=20 first=0 | captions:  / Adamana AZ / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$584:$AQ$603 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.0s)
+== Rail\West Rail Terminal 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$617:$W$976,ModelBase!$R$73:$AC$102,ModelBase!$D$584:$O$613,ModelBase!$R$584:$AC$613,ModelBase!$AF$584:$AQ$603,ModelBase!$AT$584:$BE$603 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$617:$W$976 rows=360 cols=20 first=0 | captions:  / Adamana AZ / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$584:$AQ$603 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.0s)
+== Rockies\MT-WY 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$542:$AB$841,ModelBase!$R$63:$AC$87,ModelBase!$D$514:$O$538,ModelBase!$R$514:$AC$538,ModelBase!$AF$514:$AQ$538,ModelBase!$AT$514:$BE$538 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$542:$AB$841 rows=300 cols=25 first=0 | captions:  / 0770-Laramie WY / From/To
+  adj1: ModelBase!$R$63:$AC$87 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$514:$AQ$538 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.1s)
+== Rockies\MT-WY 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$542:$AB$841,ModelBase!$R$63:$AC$87,ModelBase!$D$514:$O$538,ModelBase!$R$514:$AC$538,ModelBase!$AF$514:$AQ$538,ModelBase!$AT$514:$BE$538 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$542:$AB$841 rows=300 cols=25 first=0 | captions:  / 0770-Laramie WY / From/To
+  adj1: ModelBase!$R$63:$AC$87 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$514:$AQ$538 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.0s)
+== Rockies\UT-CO 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$477:$AG$716,ModelBase!$R$53:$AC$72,ModelBase!$D$444:$O$463,ModelBase!$R$444:$AC$463,ModelBase!$AF$444:$AQ$473,ModelBase!$AT$444:$BE$473 opt==ModelBase!$D$4 typ==2 neg= num=10
+  adj0: ModelBase!$D$477:$AG$716 rows=240 cols=30 first=1 | captions:  / 0570-Gunnison CO / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$444:$AQ$473 rows=30 cols=12 first=1 | captions:  / Apr-26 / 
+  (1.1s)
+== Rockies\UT-CO 26-27 Working 2.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$477:$AG$716,ModelBase!$R$53:$AC$72,ModelBase!$D$444:$O$463,ModelBase!$R$444:$AC$463,ModelBase!$AF$444:$AQ$473,ModelBase!$AT$444:$BE$473 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$477:$AG$716 rows=240 cols=30 first=0 | captions:  / 0570-Gunnison CO / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$444:$AQ$473 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.5s)
+== Rockies\UT-CO 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$477:$AG$716,ModelBase!$R$53:$AC$72,ModelBase!$D$444:$O$463,ModelBase!$R$444:$AC$463,ModelBase!$AF$444:$AQ$473,ModelBase!$AT$444:$BE$473 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$477:$AG$716 rows=240 cols=30 first=0 | captions:  / 0570-Gunnison CO / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$444:$AQ$473 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.4s)
+== South\MO-LA-AR 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$462:$AB$701,ModelBase!$R$53:$AC$72,ModelBase!$D$434:$O$453,ModelBase!$R$434:$AC$453,ModelBase!$AF$434:$AQ$458,ModelBase!$AT$434:$BE$458 opt==ModelBase!$D$4 typ==2 neg= num=10
+  adj0: ModelBase!$D$462:$AB$701 rows=240 cols=25 first=1 | captions:  / 0312-Springdale AR / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$434:$AQ$458 rows=25 cols=12 first=1 | captions:  / Apr-26 / 
+  (1.4s)
+== South\MO-LA-AR 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$462:$AB$701,ModelBase!$R$53:$AC$72,ModelBase!$D$434:$O$453,ModelBase!$R$434:$AC$453,ModelBase!$AF$434:$AQ$458,ModelBase!$AT$434:$BE$458 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$462:$AB$701 rows=240 cols=25 first=0 | captions:  / 0312-Springdale AR / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$434:$AQ$458 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.2s)
+== South\NM-W TX 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$272:$R$391,ModelBase!$R$33:$AC$42,ModelBase!$D$254:$O$263,ModelBase!$R$254:$AC$263,ModelBase!$AF$254:$AQ$268,ModelBase!$AT$254:$BE$268 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$272:$R$391 rows=120 cols=15 first=0 | captions:  / 1020-Peralta NM / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$254:$AQ$268 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.3s)
+== South\NM-W TX 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$272:$R$391,ModelBase!$R$33:$AC$42,ModelBase!$D$254:$O$263,ModelBase!$R$254:$AC$263,ModelBase!$AF$254:$AQ$268,ModelBase!$AT$254:$BE$268 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$272:$R$391 rows=120 cols=15 first=0 | captions:  / 1020-Peralta NM / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$254:$AQ$268 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.0s)
+== South\S LA 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$259:$M$378,ModelBase!$R$33:$AC$42,ModelBase!$D$246:$O$255,ModelBase!$R$246:$AC$255,ModelBase!$AF$246:$AQ$255,ModelBase!$AT$246:$BE$255 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$259:$M$378 rows=120 cols=10 first=0 | captions:  / 1730-Baton Rouge LA / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$246:$AQ$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  (0.9s)
+== South\S LA 26-27 v2 Working.xlsm  calc=xlCalculationManual
+  adj==ModelBase!$D$599:$M$958,ModelBase!$R$73:$AC$102,ModelBase!$D$566:$O$595,ModelBase!$R$566:$AC$595,ModelBase!$AF$566:$AQ$575,ModelBase!$AT$566:$BE$575 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$599:$M$958 rows=360 cols=10 first=0 | captions:  / 1730-Baton Rouge LA / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$566:$AQ$575 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.2s)
+== South\S LA 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$259:$M$378,ModelBase!$R$33:$AC$42,ModelBase!$D$246:$O$255,ModelBase!$R$246:$AC$255,ModelBase!$AF$246:$AQ$255,ModelBase!$AT$246:$BE$255 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$259:$M$378 rows=120 cols=10 first=0 | captions:  / 1730-Baton Rouge LA / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=1.8 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$246:$AQ$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.1s)
+== South\S TX 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$304:$R$447,ModelBase!$R$37:$AC$48,ModelBase!$D$286:$O$297,ModelBase!$R$286:$AC$297,ModelBase!$AF$286:$AQ$300,ModelBase!$AT$286:$BE$300 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$304:$R$447 rows=144 cols=15 first=0 | captions:  / 1530-Bryan TX / From/To
+  adj1: ModelBase!$R$37:$AC$48 rows=12 cols=12 first=1.0125049 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$286:$AQ$300 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.2s)
+== South\S TX 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$304:$R$447,ModelBase!$R$37:$AC$48,ModelBase!$D$286:$O$297,ModelBase!$R$286:$AC$297,ModelBase!$AF$286:$AQ$300,ModelBase!$AT$286:$BE$300 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$304:$R$447 rows=144 cols=15 first=0 | captions:  / 1530-Bryan TX / From/To
+  adj1: ModelBase!$R$37:$AC$48 rows=12 cols=12 first=0.75 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$286:$AQ$300 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.3s)
+== South\TX-OK 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$308:$K$463,ModelBase!$R$39:$AC$51,ModelBase!$D$292:$O$304,ModelBase!$R$292:$AC$304,ModelBase!$AF$292:$AQ$299,ModelBase!$AT$292:$BE$299 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$308:$K$463 rows=156 cols=8 first=116.16447 | captions:  / 1537-Arlington TX / From/To
+  adj1: ModelBase!$R$39:$AC$51 rows=13 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$292:$AQ$299 rows=8 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.1s)
+== South\TX-OK 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$308:$K$463,ModelBase!$R$39:$AC$51,ModelBase!$D$292:$O$304,ModelBase!$R$292:$AC$304,ModelBase!$AF$292:$AQ$299,ModelBase!$AT$292:$BE$299 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$308:$K$463 rows=156 cols=8 first=0 | captions:  / 1537-Arlington TX / From/To
+  adj1: ModelBase!$R$39:$AC$51 rows=13 cols=12 first=0.75 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$292:$AQ$299 rows=8 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.5s)
+== Southeast\Carolinas 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$537:$BA$776,ModelBase!$R$53:$AC$72,ModelBase!$D$484:$O$503,ModelBase!$R$484:$AC$503,ModelBase!$AF$484:$AQ$533,ModelBase!$AT$484:$BE$533 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$537:$BA$776 rows=240 cols=50 first=0 | captions:  / 1660-Hendersonville NC / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0.5 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$484:$AQ$533 rows=50 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.3s)
+== Southeast\Carolinas 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$537:$BA$776,ModelBase!$R$53:$AC$72,ModelBase!$D$484:$O$503,ModelBase!$R$484:$AC$503,ModelBase!$AF$484:$AQ$533,ModelBase!$AT$484:$BE$533 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$537:$BA$776 rows=240 cols=50 first=0 | captions:  / 1660-Hendersonville NC / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$484:$AQ$533 rows=50 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.3s)
+== Southeast\FL Spur 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$492:$AL$731,ModelBase!$R$53:$AC$72,ModelBase!$D$454:$O$473,ModelBase!$R$454:$AC$473,ModelBase!$AF$454:$AQ$488,ModelBase!$AT$454:$BE$488 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$492:$AL$731 rows=240 cols=35 first=0 | captions:  / 1510-Lakeland FL / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=1.5 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$454:$AQ$488 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.2s)
+== Southeast\FL Spur 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$492:$AL$731,ModelBase!$R$53:$AC$72,ModelBase!$D$454:$O$473,ModelBase!$R$454:$AC$473,ModelBase!$AF$454:$AQ$488,ModelBase!$AT$454:$BE$488 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$492:$AL$731 rows=240 cols=35 first=0 | captions:  / 1510-Lakeland FL / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0.85 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$454:$AQ$488 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.1s)
+== Southeast\GA-TN-MS-AL 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$522:$AV$761,ModelBase!$R$53:$AC$72,ModelBase!$D$474:$O$493,ModelBase!$R$474:$AC$493,ModelBase!$AF$474:$AQ$518,ModelBase!$AT$474:$BE$518 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$522:$AV$761 rows=240 cols=45 first=0 | captions:  / 1630-Murfreesboro TN / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$474:$AQ$518 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.4s)
+== Southeast\GA-TN-MS-AL 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$522:$AV$761,ModelBase!$R$53:$AC$72,ModelBase!$D$474:$O$493,ModelBase!$R$474:$AC$493,ModelBase!$AF$474:$AQ$518,ModelBase!$AT$474:$BE$518 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$522:$AV$761 rows=240 cols=45 first=0 | captions:  / 1630-Murfreesboro TN / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$474:$AQ$518 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.3s)
+== West\AZ 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$352:$R$531,ModelBase!$R$43:$AC$57,ModelBase!$D$334:$O$348,ModelBase!$R$334:$AC$348,ModelBase!$AF$334:$AQ$348,ModelBase!$AT$334:$BE$348 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$352:$R$531 rows=180 cols=15 first=0 | captions:  / 1051-Show Low AZ / From/To
+  adj1: ModelBase!$R$43:$AC$57 rows=15 cols=12 first=0.8 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$334:$AQ$348 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.4s)
+== West\AZ 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$352:$R$531,ModelBase!$R$43:$AC$57,ModelBase!$D$334:$O$348,ModelBase!$R$334:$AC$348,ModelBase!$AF$334:$AQ$348,ModelBase!$AT$334:$BE$348 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$352:$R$531 rows=180 cols=15 first=0 | captions:  / 1051-Show Low AZ / From/To
+  adj1: ModelBase!$R$43:$AC$57 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$334:$AQ$348 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.4s)
+== West\CA-NV 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$682:$AV$1041,ModelBase!$R$73:$AC$102,ModelBase!$D$634:$O$663,ModelBase!$R$634:$AC$663,ModelBase!$AF$634:$AQ$678,ModelBase!$AT$634:$BE$678 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$682:$AV$1041 rows=360 cols=45 first=0 | captions:  / 0070-Grass Valley CA / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$634:$AQ$678 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.8s)
+== West\CA-NV 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$682:$AV$1041,ModelBase!$R$73:$AC$102,ModelBase!$D$634:$O$663,ModelBase!$R$634:$AC$663,ModelBase!$AF$634:$AQ$678,ModelBase!$AT$634:$BE$678 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$682:$AV$1041 rows=360 cols=45 first=0 | captions:  / 0070-Grass Valley CA / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$634:$AQ$678 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.6s)
+== West\Copy of CA-NV 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$682:$AV$1041,ModelBase!$R$73:$AC$102,ModelBase!$D$634:$O$663,ModelBase!$R$634:$AC$663,ModelBase!$AF$634:$AQ$678,ModelBase!$AT$634:$BE$678 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  adj0: ModelBase!$D$682:$AV$1041 rows=360 cols=45 first=0 | captions:  / 0070-Grass Valley CA / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$634:$AQ$678 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  (1.4s)
+done

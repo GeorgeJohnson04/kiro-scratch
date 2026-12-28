@@ -1,0 +1,91 @@
+
+\26-27 West data.xlsx | vba=none | sheets=31 | vml=0 drawings=0 ctrlProps=0 | customUI= | wbCodeName=ThisWorkbook | <calcPr calcId="191029"/>
+\Alaska | ERROR Exception calling "OpenRead" with "1" argument(s): "Access to the path 'C:\Users\johnsong\OneDrive - AmeriGas Propane\Desktop\Kiro Projects\Model\New Excel Version\Histrocial Models\Alaska' is denied."
+\Alaska\Alaska 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Alaska\Alaska 26-27 Working.xlsm | vba=22016 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={82680DD9-3F13-7979-5B5F-3D2375947C00} | <calcPr calcId="191029" iterateDelta="1E-4"/>
+\Alaska\Alaska 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Midwest | ERROR Exception calling "OpenRead" with "1" argument(s): "Access to the path 'C:\Users\johnsong\OneDrive - AmeriGas Propane\Desktop\Kiro Projects\Model\New Excel Version\Histrocial Models\Midwest' is denied."
+\Midwest\IL-IN 26-27 Baseline.xlsm | vba=30720 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Midwest\IL-IN 26-27 Working.xlsm | vba=22016 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Midwest\IL-IN 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Midwest\MI 26-27 Baseline.xlsm | vba=30720 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Midwest\MI 26-27 Working.xlsm | vba=19456 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={28389E77-7640-9E18-AD5C-E98E2F4A8B83} | <calcPr calcId="191029"/>
+\Midwest\MI 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Midwest\WI-IA-MN 26-27 Baseline.xlsm | vba=30720 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Midwest\WI-IA-MN 26-27 Midwest.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Midwest\WI-IA-MN 26-27 Working.xlsm | vba=22016 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={28389E77-7640-9E18-AD5C-E98E2F4A8B83} | <calcPr calcId="191029"/>
+\Midwest\WI-IA-MN 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\MixedFormulator7.8.xlsm | vba=601088 | sheets=2 | vml=2 drawings=2 ctrlProps=5 | customUI= | wbCodeName={51196F13-6AD0-C1B8-E2B4-A1F9AE17003E} | <calcPr calcId="162913"/>
+\New England | ERROR Exception calling "OpenRead" with "1" argument(s): "Access to the path 'C:\Users\johnsong\OneDrive - AmeriGas Propane\Desktop\Kiro Projects\Model\New Excel Version\Histrocial Models\New England' is denied."
+\New England\A0BDA54E.tmp | vba=34816 | sheets=9 | vml=2 drawings=4 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\New England\New England 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\New England\New England 26-27 Working.xlsm | vba=22016 | sheets=10 | vml=2 drawings=4 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\New England\New England 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Northeast | ERROR Exception calling "OpenRead" with "1" argument(s): "Access to the path 'C:\Users\johnsong\OneDrive - AmeriGas Propane\Desktop\Kiro Projects\Model\New Excel Version\Histrocial Models\Northeast' is denied."
+\Northeast\6C4D69FA.tmp | vba=22016 | sheets=9 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={26A90621-87C4-6C01-FD6A-EE6E7C140903} | <calcPr calcId="191029"/>
+\Northeast\Northeast 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Northeast\Northeast 26-27 Working.xlsm | vba=22016 | sheets=9 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={26A90621-87C4-6C01-FD6A-EE6E7C140903} | <calcPr calcId="191029"/>
+\Northeast\Northeast 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Northeast\OH-KY 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Northeast\OH-KY 26-27 Working.xlsm | vba=22016 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Northeast\OH-KY 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\PNW | ERROR Exception calling "OpenRead" with "1" argument(s): "Access to the path 'C:\Users\johnsong\OneDrive - AmeriGas Propane\Desktop\Kiro Projects\Model\New Excel Version\Histrocial Models\PNW' is denied."
+\PNW\PNW (non-rail) 26-27 Baseline.xlsm | vba=34816 | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\PNW\PNW (non-rail) 26-27 Working.xlsm | vba=22016 | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={28389E77-7640-9E18-AD5C-E98E2F4A8B83} | <calcPr calcId="191029" iterateDelta="1E-4"/>
+\PNW\PNW (non-rail) 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Rail | ERROR Exception calling "OpenRead" with "1" argument(s): "Access to the path 'C:\Users\johnsong\OneDrive - AmeriGas Propane\Desktop\Kiro Projects\Model\New Excel Version\Histrocial Models\Rail' is denied."
+\Rail\East Rail 26-27 Baseline.xlsm | vba=22016 | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Rail\East Rail 26-27 Working.xlsm | vba=22016 | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029" concurrentManualCount="8"/>
+\Rail\East Rail 26-27.xlsx | vba=none | sheets=5 | vml=1 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Rail\West Rail District 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Rail\West Rail District 26-27 Working HGedits 10.31.26.xlsm | vba=19456 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={28389E77-7640-9E18-AD5C-E98E2F4A8B83} | <calcPr calcId="191029" iterateDelta="1E-4"/>
+\Rail\West Rail District 26-27 Working.xlsm | vba=19456 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={28389E77-7640-9E18-AD5C-E98E2F4A8B83} | <calcPr calcId="191029"/>
+\Rail\West Rail District 26-27 Working1.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Rail\West Rail District 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Rail\West Rail Terminal 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Rail\West Rail Terminal 26-27 Working.xlsm | vba=22016 | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={26A90621-87C4-6C01-FD6A-EE6E7C140903} | <calcPr calcId="191029"/>
+\Rail\West Rail Terminal 26-27.xlsx | vba=none | sheets=6 | vml=1 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Refreshers on using the optimization models 2.15.24.docx | ERROR You cannot call a method on a null-valued expression.
+\Rockies | ERROR Exception calling "OpenRead" with "1" argument(s): "Access to the path 'C:\Users\johnsong\OneDrive - AmeriGas Propane\Desktop\Kiro Projects\Model\New Excel Version\Histrocial Models\Rockies' is denied."
+\Rockies\MT-WY 26-27 Baseline.xlsm | vba=30720 | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Rockies\MT-WY 26-27 Working.xlsm | vba=22016 | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={26A90621-87C4-6C01-FD6A-EE6E7C140903} | <calcPr calcId="191029"/>
+\Rockies\MT-WY 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Rockies\UT-CO 26-27 Baseline.xlsm | vba=34816 | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Rockies\UT-CO 26-27 Working 2.xlsm | vba=34816 | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={28389E77-7640-9E18-AD5C-E98E2F4A8B83} | <calcPr calcId="191029"/>
+\Rockies\UT-CO 26-27 Working.xlsm | vba=34816 | sheets=19 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={28389E77-7640-9E18-AD5C-E98E2F4A8B83} | <calcPr calcId="191029"/>
+\Rockies\UT-CO 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\South | ERROR Exception calling "OpenRead" with "1" argument(s): "Access to the path 'C:\Users\johnsong\OneDrive - AmeriGas Propane\Desktop\Kiro Projects\Model\New Excel Version\Histrocial Models\South' is denied."
+\South\MO-LA-AR 26-27 Baseline.xlsm | vba=19456 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\South\MO-LA-AR 26-27 Working.xlsm | vba=22016 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={26A90621-87C4-6C01-FD6A-EE6E7C140903} | <calcPr calcId="191029" iterateDelta="1E-4"/>
+\South\MO-LA-AR 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\South\NM-W TX 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\South\NM-W TX 26-27 Working.xlsm | vba=22016 | sheets=19 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={28389E77-7640-9E18-AD5C-E98E2F4A8B83} | <calcPr calcId="191029" iterateDelta="1E-4"/>
+\South\NM-W TX 26-27.xlsx | vba=none | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\South\S LA 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\South\S LA 26-27 v2 Working.xlsm | vba=22016 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={28389E77-7640-9E18-AD5C-E98E2F4A8B83} | <calcPr calcId="191029" calcMode="manual"/>
+\South\S LA 26-27 Working.xlsm | vba=19456 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={28389E77-7640-9E18-AD5C-E98E2F4A8B83} | <calcPr calcId="191029"/>
+\South\S LA 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\South\S TX 26-27 Baseline.xlsm | vba=32768 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\South\S TX 26-27 Working.xlsm | vba=22016 | sheets=19 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={82680DD9-3F13-7979-5B5F-3D2375947C00} | <calcPr calcId="191029" iterateDelta="1E-4"/>
+\South\S TX 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\South\TX-OK 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\South\TX-OK 26-27 Working.xlsm | vba=22016 | sheets=18 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={82680DD9-3F13-7979-5B5F-3D2375947C00} | <calcPr calcId="191029" iterateDelta="1E-4"/>
+\South\TX-OK 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Southeast | ERROR Exception calling "OpenRead" with "1" argument(s): "Access to the path 'C:\Users\johnsong\OneDrive - AmeriGas Propane\Desktop\Kiro Projects\Model\New Excel Version\Histrocial Models\Southeast' is denied."
+\Southeast\Carolinas 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Southeast\Carolinas 26-27 Working.xlsm | vba=22016 | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={26A90621-87C4-6C01-FD6A-EE6E7C140903} | <calcPr calcId="191029"/>
+\Southeast\Carolinas 26-27.xlsx | vba=none | sheets=5 | vml=1 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Southeast\FL Spur 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Southeast\FL Spur 26-27 Working.xlsm | vba=22016 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={26A90621-87C4-6C01-FD6A-EE6E7C140903} | <calcPr calcId="191029"/>
+\Southeast\FL Spur 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\Southeast\GA-TN-MS-AL 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\Southeast\GA-TN-MS-AL 26-27 Working.xlsm | vba=22016 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={26A90621-87C4-6C01-FD6A-EE6E7C140903} | <calcPr calcId="191029"/>
+\Southeast\GA-TN-MS-AL 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\West | ERROR Exception calling "OpenRead" with "1" argument(s): "Access to the path 'C:\Users\johnsong\OneDrive - AmeriGas Propane\Desktop\Kiro Projects\Model\New Excel Version\Histrocial Models\West' is denied."
+\West\AZ 26-27 Baseline.xlsm | vba=34816 | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\West\AZ 26-27 Working.xlsm | vba=22016 | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={26A90621-87C4-6C01-FD6A-EE6E7C140903} | <calcPr calcId="191029"/>
+\West\AZ 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\West\CA-NV 26-27 Baseline.xlsm | vba=34816 | sheets=7 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>
+\West\CA-NV 26-27 Working.xlsm | vba=22016 | sheets=9 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={82680DD9-3F13-7979-5B5F-3D2375947C00} | <calcPr calcId="191029"/>
+\West\CA-NV 26-27.xlsx | vba=none | sheets=6 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName=- | <calcPr calcId="191029"/>
+\West\Copy of CA-NV 26-27 Working.xlsm | vba=19456 | sheets=8 | vml=2 drawings=3 ctrlProps=1 | customUI= | wbCodeName={DD97A8EA-9A9A-E61F-A557-7D5A7D7259CE} | <calcPr calcId="191029"/>

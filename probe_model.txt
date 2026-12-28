@@ -1,0 +1,1302 @@
+
+== Alaska\Alaska 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$259:$M$378,ModelBase!$R$33:$AC$42,ModelBase!$D$246:$O$255,ModelBase!$R$246:$AC$255,ModelBase!$AF$246:$AQ$255,ModelBase!$AT$246:$BE$255 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$S$259:$S$378 rel=1 =ModelBase!$U$259:$U$378 | lhs1: =R259 - $D$246 + $R$246 | rhs1: =$G$46
+  c2: =ModelBase!$S$259:$S$378 rel=3 =ModelBase!$T$259:$T$378 | lhs1: =R259 - $D$246 + $R$246 | rhs1: 0
+  c3: =ModelBase!$D$383:$O$392 rel=2 =0 | lhs1: =(SUM($D$259:$D$268) + $AF$246) - ($D$59 + $AT$246) | rhs1: (const)
+  c4: =ModelBase!$R$33:$AC$42 rel=3 =ModelBase!$D$33:$O$42 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$33:$AC$42 rel=1 =ModelBase!$AF$33:$AQ$42 | lhs1: 0 | rhs1: 1
+  c6: =ModelBase!$D$259:$M$378 rel=3 =ModelBase!$Y$259:$AH$378 | lhs1: 0 | rhs1: =$P$88
+  c7: =ModelBase!$D$259:$M$378 rel=1 =ModelBase!$AL$259:$AU$378 | lhs1: 0 | rhs1: =$AB$88
+  c8: =ModelBase!$O$259:$O$378 rel=2 =0 | lhs1: =($R$7*$R$33 + $D$246) - (SUM(D259:M259) + $R$246) | rhs1: (const)
+  c9: =ModelBase!$AF$383:$AQ$392 rel=1 =ModelBase!$BH$383:$BS$392 | lhs1: = R383 - $AF$246 + $AT$246 | rhs1: =$G$74
+  c10: =ModelBase!$AF$383:$AQ$392 rel=3 =ModelBase!$AT$383:$BE$392 | lhs1: = R383 - $AF$246 + $AT$246 | rhs1: 0
+  adj0: ModelBase!$D$259:$M$378 rows=120 cols=10 first=0 | captions:  / 5224-Soldotna AK / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$246:$O$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$246:$AC$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$246:$AQ$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$246:$BE$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=3275136.23643687
+  Period1_p_Contract = =ModelBase!$R$7:$R$16
+  Period1_p_Price = =ModelBase!$D$20:$D$29
+  Period1_p_Trans_Cost = =ModelBase!$D$88:$M$97
+  Period1_p_Perc = =ModelBase!$R$33:$R$42
+  Period1_p_Ship = =ModelBase!$D$259:$M$268
+  (2.7s)
+== Alaska\Alaska 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$259:$M$378,ModelBase!$R$33:$AC$42,ModelBase!$D$246:$O$255,ModelBase!$R$246:$AC$255,ModelBase!$AF$246:$AQ$255,ModelBase!$AT$246:$BE$255 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$S$259:$S$378 rel=1 =ModelBase!$U$259:$U$378 | lhs1: =R259 - $D$246 + $R$246 | rhs1: =$G$46
+  c2: =ModelBase!$S$259:$S$378 rel=3 =ModelBase!$T$259:$T$378 | lhs1: =R259 - $D$246 + $R$246 | rhs1: 0
+  c3: =ModelBase!$D$383:$O$392 rel=2 =0 | lhs1: =(SUM($D$259:$D$268) + $AF$246) - ($D$59 + $AT$246) | rhs1: (const)
+  c4: =ModelBase!$R$33:$AC$42 rel=3 =ModelBase!$D$33:$O$42 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$33:$AC$42 rel=1 =ModelBase!$AF$33:$AQ$42 | lhs1: 0 | rhs1: 1
+  c6: =ModelBase!$D$259:$M$378 rel=3 =ModelBase!$Y$259:$AH$378 | lhs1: 0 | rhs1: =$P$88
+  c7: =ModelBase!$D$259:$M$378 rel=1 =ModelBase!$AL$259:$AU$378 | lhs1: 0 | rhs1: =$AB$88
+  c8: =ModelBase!$O$259:$O$378 rel=2 =0 | lhs1: =($R$7*$R$33 + $D$246) - (SUM(D259:M259) + $R$246) | rhs1: (const)
+  c9: =ModelBase!$AF$383:$AQ$392 rel=1 =ModelBase!$BH$383:$BS$392 | lhs1: = R383 - $AF$246 + $AT$246 | rhs1: =$G$74
+  c10: =ModelBase!$AF$383:$AQ$392 rel=3 =ModelBase!$AT$383:$BE$392 | lhs1: = R383 - $AF$246 + $AT$246 | rhs1: 0
+  adj0: ModelBase!$D$259:$M$378 rows=120 cols=10 first=0 | captions:  / 5224-Soldotna AK / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$246:$O$255 rows=10 cols=12 first=0 | captions:  /  / 
+  adj3: ModelBase!$R$246:$AC$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$246:$AQ$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$246:$BE$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=3836775.12312246
+  Period1_p_Contract = =ModelBase!$R$7:$R$16
+  Period1_p_Price = =ModelBase!$D$20:$D$29
+  Period1_p_Trans_Cost = =ModelBase!$D$88:$M$97
+  Period1_p_Perc = =ModelBase!$R$33:$R$42
+  Period1_p_Ship = =ModelBase!$D$259:$M$268
+  (0.9s)
+== Midwest\IL-IN 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$477:$AG$716,ModelBase!$R$53:$AC$72,ModelBase!$D$444:$O$463,ModelBase!$R$444:$AC$463,ModelBase!$AF$444:$AQ$473,ModelBase!$AT$444:$BE$473 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AM$477:$AM$716 rel=1 =ModelBase!$AO$477:$AO$716 | lhs1: =AL477 - $D$444 + $R$444 | rhs1: =$G$76
+  c2: =ModelBase!$AM$477:$AM$716 rel=3 =ModelBase!$AN$477:$AN$716 | lhs1: =AL477 - $D$444 + $R$444 | rhs1: 0
+  c3: =ModelBase!$D$721:$O$750 rel=2 =0 | lhs1: =(SUM($D$477:$D$496) + $AF$444) - ($D$99 + $AT$444) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 0 | rhs1: 5
+  c6: =ModelBase!$D$477:$AG$716 rel=3 =ModelBase!$AS$477:$BV$716 | lhs1: 0 | rhs1: =$AJ$166
+  c7: =ModelBase!$D$477:$AG$716 rel=1 =ModelBase!$BZ$477:$DC$716 | lhs1: 0 | rhs1: =$BP$166
+  c8: =ModelBase!$AI$477:$AI$716 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$444) - (SUM(D477:AG477) + $R$444) | rhs1: (const)
+  c9: =ModelBase!$AF$721:$AQ$750 rel=1 =ModelBase!$BH$721:$BS$750 | lhs1: = R721 - $AF$444 + $AT$444 | rhs1: =$G$132
+  c10: =ModelBase!$AF$721:$AQ$750 rel=3 =ModelBase!$AT$721:$BE$750 | lhs1: = R721 - $AF$444 + $AT$444 | rhs1: 0
+  adj0: ModelBase!$D$477:$AG$716 rows=240 cols=30 first=0 | captions:  / 0840-Jeffersontown KY / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$444:$O$463 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$444:$AC$463 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$444:$AQ$473 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$444:$BE$473 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=33953777.612767
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$166:$AG$185
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$477:$AG$496
+  (1.1s)
+== Midwest\IL-IN 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$477:$AG$716,ModelBase!$R$53:$AC$72,ModelBase!$D$444:$O$463,ModelBase!$R$444:$AC$463,ModelBase!$AF$444:$AQ$473,ModelBase!$AT$444:$BE$473 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AM$477:$AM$716 rel=1 =ModelBase!$AO$477:$AO$716 | lhs1: =AL477 - $D$444 + $R$444 | rhs1: =$G$76
+  c2: =ModelBase!$AM$477:$AM$716 rel=3 =ModelBase!$AN$477:$AN$716 | lhs1: =AL477 - $D$444 + $R$444 | rhs1: 0
+  c3: =ModelBase!$D$721:$O$750 rel=2 =0 | lhs1: =(SUM($D$477:$D$496) + $AF$444) - ($D$99 + $AT$444) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 0 | rhs1: 1
+  c6: =ModelBase!$D$477:$AG$716 rel=3 =ModelBase!$AS$477:$BV$716 | lhs1: 0 | rhs1: =$AJ$166
+  c7: =ModelBase!$D$477:$AG$716 rel=1 =ModelBase!$BZ$477:$DC$716 | lhs1: 0 | rhs1: =$BP$166
+  c8: =ModelBase!$AI$477:$AI$716 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$444) - (SUM(D477:AG477) + $R$444) | rhs1: (const)
+  c9: =ModelBase!$AF$721:$AQ$750 rel=1 =ModelBase!$BH$721:$BS$750 | lhs1: = R721 - $AF$444 + $AT$444 | rhs1: =$G$132
+  c10: =ModelBase!$AF$721:$AQ$750 rel=3 =ModelBase!$AT$721:$BE$750 | lhs1: = R721 - $AF$444 + $AT$444 | rhs1: 0
+  adj0: ModelBase!$D$477:$AG$716 rows=240 cols=30 first=0 | captions:  / 0840-Jeffersontown KY / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$444:$O$463 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$444:$AC$463 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$444:$AQ$473 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$444:$BE$473 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=29709914.1022861
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$166:$AG$185
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$477:$AG$496
+  (1.2s)
+== Midwest\MI 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$412:$AL$591,ModelBase!$R$43:$AC$57,ModelBase!$D$374:$O$388,ModelBase!$R$374:$AC$388,ModelBase!$AF$374:$AQ$408,ModelBase!$AT$374:$BE$408 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AR$412:$AR$591 rel=1 =ModelBase!$AT$412:$AT$591 | lhs1: =AQ412 - $D$374 + $R$374 | rhs1: =$G$61
+  c2: =ModelBase!$AR$412:$AR$591 rel=3 =ModelBase!$AS$412:$AS$591 | lhs1: =AQ412 - $D$374 + $R$374 | rhs1: 0
+  c3: =ModelBase!$D$596:$O$630 rel=2 =0 | lhs1: =(SUM($D$412:$D$426) + $AF$374) - ($D$79 + $AT$374) | rhs1: (const)
+  c4: =ModelBase!$R$43:$AC$57 rel=3 =ModelBase!$D$43:$O$57 | lhs1: 1 | rhs1: 0.9
+  c5: =ModelBase!$R$43:$AC$57 rel=1 =ModelBase!$AF$43:$AQ$57 | lhs1: 1 | rhs1: 1
+  c6: =ModelBase!$D$412:$AL$591 rel=3 =ModelBase!$AX$412:$CF$591 | lhs1: 0 | rhs1: =$AO$156
+  c7: =ModelBase!$D$412:$AL$591 rel=1 =ModelBase!$CJ$412:$DR$591 | lhs1: 0 | rhs1: =$BZ$156
+  c8: =ModelBase!$AN$412:$AN$591 rel=2 =0 | lhs1: =($R$7*$R$43 + $D$374) - (SUM(D412:AL412) + $R$374) | rhs1: (const)
+  c9: =ModelBase!$AF$596:$AQ$630 rel=1 =ModelBase!$BH$596:$BS$630 | lhs1: = R596 - $AF$374 + $AT$374 | rhs1: =$G$117
+  c10: =ModelBase!$AF$596:$AQ$630 rel=3 =ModelBase!$AT$596:$BE$630 | lhs1: = R596 - $AF$374 + $AT$374 | rhs1: 0
+  adj0: ModelBase!$D$412:$AL$591 rows=180 cols=35 first=0 | captions:  / 1245-Lake City MI / From/To
+  adj1: ModelBase!$R$43:$AC$57 rows=15 cols=12 first=1 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$374:$O$388 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$374:$AC$388 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$374:$AQ$408 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$374:$BE$408 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=21979404.9528542
+  Period1_p_Contract = =ModelBase!$R$7:$R$21
+  Period1_p_Price = =ModelBase!$D$25:$D$39
+  Period1_p_Trans_Cost = =ModelBase!$D$156:$AL$170
+  Period1_p_Perc = =ModelBase!$R$43:$R$57
+  Period1_p_Ship = =ModelBase!$D$412:$AL$426
+  (1.2s)
+== Midwest\MI 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$412:$AL$591,ModelBase!$R$43:$AC$57,ModelBase!$D$374:$O$388,ModelBase!$R$374:$AC$388,ModelBase!$AF$374:$AQ$408,ModelBase!$AT$374:$BE$408 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AR$412:$AR$591 rel=1 =ModelBase!$AT$412:$AT$591 | lhs1: =AQ412 - $D$374 + $R$374 | rhs1: =$G$61
+  c2: =ModelBase!$AR$412:$AR$591 rel=3 =ModelBase!$AS$412:$AS$591 | lhs1: =AQ412 - $D$374 + $R$374 | rhs1: 0
+  c3: =ModelBase!$D$596:$O$630 rel=2 =0 | lhs1: =(SUM($D$412:$D$426) + $AF$374) - ($D$79 + $AT$374) | rhs1: (const)
+  c4: =ModelBase!$R$43:$AC$57 rel=3 =ModelBase!$D$43:$O$57 | lhs1: 1 | rhs1: 0
+  c5: =ModelBase!$R$43:$AC$57 rel=1 =ModelBase!$AF$43:$AQ$57 | lhs1: 1 | rhs1: 1
+  c6: =ModelBase!$D$412:$AL$591 rel=3 =ModelBase!$AX$412:$CF$591 | lhs1: 0 | rhs1: =$AO$156
+  c7: =ModelBase!$D$412:$AL$591 rel=1 =ModelBase!$CJ$412:$DR$591 | lhs1: 0 | rhs1: =$BZ$156
+  c8: =ModelBase!$AN$412:$AN$591 rel=2 =0 | lhs1: =($R$7*$R$43 + $D$374) - (SUM(D412:AL412) + $R$374) | rhs1: (const)
+  c9: =ModelBase!$AF$596:$AQ$630 rel=1 =ModelBase!$BH$596:$BS$630 | lhs1: = R596 - $AF$374 + $AT$374 | rhs1: =$G$117
+  c10: =ModelBase!$AF$596:$AQ$630 rel=3 =ModelBase!$AT$596:$BE$630 | lhs1: = R596 - $AF$374 + $AT$374 | rhs1: 0
+  adj0: ModelBase!$D$412:$AL$591 rows=180 cols=35 first=0 | captions:  / 1245-Lake City MI / From/To
+  adj1: ModelBase!$R$43:$AC$57 rows=15 cols=12 first=1 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$374:$O$388 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$374:$AC$388 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$374:$AQ$408 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$374:$BE$408 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=19445847.1479565
+  Period1_p_Contract = =ModelBase!$R$7:$R$21
+  Period1_p_Price = =ModelBase!$D$25:$D$39
+  Period1_p_Trans_Cost = =ModelBase!$D$156:$AL$170
+  Period1_p_Perc = =ModelBase!$R$43:$R$57
+  Period1_p_Ship = =ModelBase!$D$412:$AL$426
+  (1.1s)
+== Midwest\WI-IA-MN 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$491:$AA$754,ModelBase!$R$57:$AC$78,ModelBase!$D$464:$O$485,ModelBase!$R$464:$AC$485,ModelBase!$AF$464:$AQ$487,ModelBase!$AT$464:$BE$487 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AG$491:$AG$754 rel=1 =ModelBase!$AI$491:$AI$754 | lhs1: =AF491 - $D$464 + $R$464 | rhs1: =$G$82
+  c2: =ModelBase!$AG$491:$AG$754 rel=3 =ModelBase!$AH$491:$AH$754 | lhs1: =AF491 - $D$464 + $R$464 | rhs1: 0
+  c3: =ModelBase!$D$759:$O$782 rel=2 =0 | lhs1: =(SUM($D$491:$D$512) + $AF$464) - ($D$107 + $AT$464) | rhs1: (const)
+  c4: =ModelBase!$R$57:$AC$78 rel=3 =ModelBase!$D$57:$O$78 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$57:$AC$78 rel=1 =ModelBase!$AF$57:$AQ$78 | lhs1: 0 | rhs1: 1.5
+  c6: =ModelBase!$D$491:$AA$754 rel=3 =ModelBase!$AM$491:$BJ$754 | lhs1: 0 | rhs1: =$AD$162
+  c7: =ModelBase!$D$491:$AA$754 rel=1 =ModelBase!$BN$491:$CK$754 | lhs1: 0 | rhs1: =$BD$162
+  c8: =ModelBase!$AC$491:$AC$754 rel=2 =0 | lhs1: =($R$7*$R$57 + $D$464) - (SUM(D491:AA491) + $R$464) | rhs1: (const)
+  c9: =ModelBase!$AF$759:$AQ$782 rel=1 =ModelBase!$BH$759:$BS$782 | lhs1: = R759 - $AF$464 + $AT$464 | rhs1: =$G$134
+  c10: =ModelBase!$AF$759:$AQ$782 rel=3 =ModelBase!$AT$759:$BE$782 | lhs1: = R759 - $AF$464 + $AT$464 | rhs1: 0
+  adj0: ModelBase!$D$491:$AA$754 rows=264 cols=24 first=0 | captions:  / 1850-Green Bay WI / From/To
+  adj1: ModelBase!$R$57:$AC$78 rows=22 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$464:$O$485 rows=22 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$464:$AC$485 rows=22 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$464:$AQ$487 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$464:$BE$487 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=27961703.5977478
+  Period1_p_Contract = =ModelBase!$R$7:$R$28
+  Period1_p_Price = =ModelBase!$D$32:$D$53
+  Period1_p_Trans_Cost = =ModelBase!$D$162:$AA$183
+  Period1_p_Perc = =ModelBase!$R$57:$R$78
+  Period1_p_Ship = =ModelBase!$D$491:$AA$512
+  (1.1s)
+== Midwest\WI-IA-MN 26-27 Midwest.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$491:$AA$754,ModelBase!$R$57:$AC$78,ModelBase!$D$464:$O$485,ModelBase!$R$464:$AC$485,ModelBase!$AF$464:$AQ$487,ModelBase!$AT$464:$BE$487 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AG$491:$AG$754 rel=1 =ModelBase!$AI$491:$AI$754 | lhs1: =AF491 - $D$464 + $R$464 | rhs1: =$G$82
+  c2: =ModelBase!$AG$491:$AG$754 rel=3 =ModelBase!$AH$491:$AH$754 | lhs1: =AF491 - $D$464 + $R$464 | rhs1: 0
+  c3: =ModelBase!$D$759:$O$782 rel=2 =0 | lhs1: =(SUM($D$491:$D$512) + $AF$464) - ($D$107 + $AT$464) | rhs1: (const)
+  c4: =ModelBase!$R$57:$AC$78 rel=3 =ModelBase!$D$57:$O$78 | lhs1: 1.5 | rhs1: 0
+  c5: =ModelBase!$R$57:$AC$78 rel=1 =ModelBase!$AF$57:$AQ$78 | lhs1: 1.5 | rhs1: 1.5
+  c6: =ModelBase!$D$491:$AA$754 rel=3 =ModelBase!$AM$491:$BJ$754 | lhs1: 0 | rhs1: =$AD$162
+  c7: =ModelBase!$D$491:$AA$754 rel=1 =ModelBase!$BN$491:$CK$754 | lhs1: 0 | rhs1: =$BD$162
+  c8: =ModelBase!$AC$491:$AC$754 rel=2 =0 | lhs1: =($R$7*$R$57 + $D$464) - (SUM(D491:AA491) + $R$464) | rhs1: (const)
+  c9: =ModelBase!$AF$759:$AQ$782 rel=1 =ModelBase!$BH$759:$BS$782 | lhs1: = R759 - $AF$464 + $AT$464 | rhs1: =$G$134
+  c10: =ModelBase!$AF$759:$AQ$782 rel=3 =ModelBase!$AT$759:$BE$782 | lhs1: = R759 - $AF$464 + $AT$464 | rhs1: 0
+  adj0: ModelBase!$D$491:$AA$754 rows=264 cols=24 first=0 | captions:  / 1850-Green Bay WI / From/To
+  adj1: ModelBase!$R$57:$AC$78 rows=22 cols=12 first=1.5 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$464:$O$485 rows=22 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$464:$AC$485 rows=22 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$464:$AQ$487 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$464:$BE$487 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=28863573.5784453
+  Period1_p_Contract = =ModelBase!$R$7:$R$28
+  Period1_p_Price = =ModelBase!$D$32:$D$53
+  Period1_p_Trans_Cost = =ModelBase!$D$162:$AA$183
+  Period1_p_Perc = =ModelBase!$R$57:$R$78
+  Period1_p_Ship = =ModelBase!$D$491:$AA$512
+  (1.3s)
+== Midwest\WI-IA-MN 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$491:$AA$754,ModelBase!$R$57:$AC$78,ModelBase!$D$464:$O$485,ModelBase!$R$464:$AC$485,ModelBase!$AF$464:$AQ$487,ModelBase!$AT$464:$BE$487 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AG$491:$AG$754 rel=1 =ModelBase!$AI$491:$AI$754 | lhs1: =AF491 - $D$464 + $R$464 | rhs1: =$G$82
+  c2: =ModelBase!$AG$491:$AG$754 rel=3 =ModelBase!$AH$491:$AH$754 | lhs1: =AF491 - $D$464 + $R$464 | rhs1: 0
+  c3: =ModelBase!$D$759:$O$782 rel=2 =0 | lhs1: =(SUM($D$491:$D$512) + $AF$464) - ($D$107 + $AT$464) | rhs1: (const)
+  c4: =ModelBase!$R$57:$AC$78 rel=3 =ModelBase!$D$57:$O$78 | lhs1: 1 | rhs1: 0.9
+  c5: =ModelBase!$R$57:$AC$78 rel=1 =ModelBase!$AF$57:$AQ$78 | lhs1: 1 | rhs1: 1
+  c6: =ModelBase!$D$491:$AA$754 rel=3 =ModelBase!$AM$491:$BJ$754 | lhs1: 0 | rhs1: =$AD$162
+  c7: =ModelBase!$D$491:$AA$754 rel=1 =ModelBase!$BN$491:$CK$754 | lhs1: 0 | rhs1: =$BD$162
+  c8: =ModelBase!$AC$491:$AC$754 rel=2 =0 | lhs1: =($R$7*$R$57 + $D$464) - (SUM(D491:AA491) + $R$464) | rhs1: (const)
+  c9: =ModelBase!$AF$759:$AQ$782 rel=1 =ModelBase!$BH$759:$BS$782 | lhs1: = R759 - $AF$464 + $AT$464 | rhs1: =$G$134
+  c10: =ModelBase!$AF$759:$AQ$782 rel=3 =ModelBase!$AT$759:$BE$782 | lhs1: = R759 - $AF$464 + $AT$464 | rhs1: 0
+  adj0: ModelBase!$D$491:$AA$754 rows=264 cols=24 first=0 | captions:  / 1850-Green Bay WI / From/To
+  adj1: ModelBase!$R$57:$AC$78 rows=22 cols=12 first=1 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$464:$O$485 rows=22 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$464:$AC$485 rows=22 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$464:$AQ$487 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$464:$BE$487 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=20786030.4357159
+  Period1_p_Contract = =ModelBase!$R$7:$R$28
+  Period1_p_Price = =ModelBase!$D$32:$D$53
+  Period1_p_Trans_Cost = =ModelBase!$D$162:$AA$183
+  Period1_p_Perc = =ModelBase!$R$57:$R$78
+  Period1_p_Ship = =ModelBase!$D$491:$AA$512
+  (1.4s)
+== New England\New England 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$922:$AV$1461,ModelBase!$R$103:$AC$147,ModelBase!$D$874:$O$918,ModelBase!$R$874:$AC$918,ModelBase!$AF$874:$AQ$918,ModelBase!$AT$874:$BE$918 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$BB$922:$BB$1461 rel=1 =ModelBase!$BD$922:$BD$1461 | lhs1: =BA922 - $D$874 + $R$874 | rhs1: =$G$151
+  c2: =ModelBase!$BB$922:$BB$1461 rel=3 =ModelBase!$BC$922:$BC$1461 | lhs1: =BA922 - $D$874 + $R$874 | rhs1: 0
+  c3: =ModelBase!$D$1466:$O$1510 rel=2 =0 | lhs1: =(SUM($D$922:$D$966) + $AF$874) - ($D$199 + $AT$874) | rhs1: (const)
+  c4: =ModelBase!$R$103:$AC$147 rel=3 =ModelBase!$D$103:$O$147 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$103:$AC$147 rel=1 =ModelBase!$AF$103:$AQ$147 | lhs1: 0 | rhs1: 1
+  c6: =ModelBase!$D$922:$AV$1461 rel=3 =ModelBase!$BH$922:$CZ$1461 | lhs1: 0 | rhs1: =$AY$296
+  c7: =ModelBase!$D$922:$AV$1461 rel=1 =ModelBase!$DD$922:$EV$1461 | lhs1: 0 | rhs1: =$CT$296
+  c8: =ModelBase!$AX$922:$AX$1461 rel=2 =0 | lhs1: =($R$7*$R$103 + $D$874) - (SUM(D922:AV922) + $R$874) | rhs1: (const)
+  c9: =ModelBase!$AF$1466:$AQ$1510 rel=1 =ModelBase!$BH$1466:$BS$1510 | lhs1: = R1466 - $AF$874 + $AT$874 | rhs1: =$G$247
+  c10: =ModelBase!$AF$1466:$AQ$1510 rel=3 =ModelBase!$AT$1466:$BE$1510 | lhs1: = R1466 - $AF$874 + $AT$874 | rhs1: 0
+  adj0: ModelBase!$D$922:$AV$1461 rows=540 cols=45 first=0 | captions:  / 2817-Genoa NY / From/To
+  adj1: ModelBase!$R$103:$AC$147 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$874:$O$918 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$874:$AC$918 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$874:$AQ$918 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$874:$BE$918 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=61445901.3220359
+  Period1_p_Contract = =ModelBase!$R$7:$R$51
+  Period1_p_Price = =ModelBase!$D$55:$D$99
+  Period1_p_Trans_Cost = =ModelBase!$D$296:$AV$340
+  Period1_p_Perc = =ModelBase!$R$103:$R$147
+  Period1_p_Ship = =ModelBase!$D$922:$AV$966
+  (2.0s)
+== New England\New England 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$922:$AV$1461,ModelBase!$R$103:$AC$147,ModelBase!$D$874:$O$918,ModelBase!$R$874:$AC$918,ModelBase!$AF$874:$AQ$918,ModelBase!$AT$874:$BE$918 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$BB$922:$BB$1461 rel=1 =ModelBase!$BD$922:$BD$1461 | lhs1: =BA922 - $D$874 + $R$874 | rhs1: =$G$151
+  c2: =ModelBase!$BB$922:$BB$1461 rel=3 =ModelBase!$BC$922:$BC$1461 | lhs1: =BA922 - $D$874 + $R$874 | rhs1: 0
+  c3: =ModelBase!$D$1466:$O$1510 rel=2 =0 | lhs1: =(SUM($D$922:$D$966) + $AF$874) - ($D$199 + $AT$874) | rhs1: (const)
+  c4: =ModelBase!$R$103:$AC$147 rel=3 =ModelBase!$D$103:$O$147 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$103:$AC$147 rel=1 =ModelBase!$AF$103:$AQ$147 | lhs1: 0 | rhs1: 1.5
+  c6: =ModelBase!$D$922:$AV$1461 rel=3 =ModelBase!$BH$922:$CZ$1461 | lhs1: 0 | rhs1: =$AY$296
+  c7: =ModelBase!$D$922:$AV$1461 rel=1 =ModelBase!$DD$922:$EV$1461 | lhs1: 0 | rhs1: =$CT$296
+  c8: =ModelBase!$AX$922:$AX$1461 rel=2 =0 | lhs1: =($R$7*$R$103 + $D$874) - (SUM(D922:AV922) + $R$874) | rhs1: (const)
+  c9: =ModelBase!$AF$1466:$AQ$1510 rel=1 =ModelBase!$BH$1466:$BS$1510 | lhs1: = R1466 - $AF$874 + $AT$874 | rhs1: =$G$247
+  c10: =ModelBase!$AF$1466:$AQ$1510 rel=3 =ModelBase!$AT$1466:$BE$1510 | lhs1: = R1466 - $AF$874 + $AT$874 | rhs1: 0
+  adj0: ModelBase!$D$922:$AV$1461 rows=540 cols=45 first=0 | captions:  / 2817-Genoa NY / From/To
+  adj1: ModelBase!$R$103:$AC$147 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$874:$O$918 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$874:$AC$918 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$874:$AQ$918 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$874:$BE$918 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=58845664.4295042
+  Period1_p_Contract = =ModelBase!$R$7:$R$51
+  Period1_p_Price = =ModelBase!$D$55:$D$99
+  Period1_p_Trans_Cost = =ModelBase!$D$296:$AV$340
+  Period1_p_Perc = =ModelBase!$R$103:$R$147
+  Period1_p_Ship = =ModelBase!$D$922:$AV$966
+  (2.1s)
+== Northeast\Northeast 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$567:$BK$806,ModelBase!$R$53:$AC$72,ModelBase!$D$504:$O$523,ModelBase!$R$504:$AC$523,ModelBase!$AF$504:$AQ$563,ModelBase!$AT$504:$BE$563 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$BQ$567:$BQ$806 rel=1 =ModelBase!$BS$567:$BS$806 | lhs1: =BP567 - $D$504 + $R$504 | rhs1: =$G$76
+  c2: =ModelBase!$BQ$567:$BQ$806 rel=3 =ModelBase!$BR$567:$BR$806 | lhs1: =BP567 - $D$504 + $R$504 | rhs1: 0
+  c3: =ModelBase!$D$811:$O$870 rel=2 =0 | lhs1: =(SUM($D$567:$D$586) + $AF$504) - ($D$99 + $AT$504) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 0.5 | rhs1: 0.5
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 0.5 | rhs1: 1.5
+  c6: =ModelBase!$D$567:$BK$806 rel=3 =ModelBase!$BW$567:$ED$806 | lhs1: 0 | rhs1: =$BN$226
+  c7: =ModelBase!$D$567:$BK$806 rel=1 =ModelBase!$EH$567:$GO$806 | lhs1: 0 | rhs1: =$DX$226
+  c8: =ModelBase!$BM$567:$BM$806 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$504) - (SUM(D567:BK567) + $R$504) | rhs1: (const)
+  c9: =ModelBase!$AF$811:$AQ$870 rel=1 =ModelBase!$BH$811:$BS$870 | lhs1: = R811 - $AF$504 + $AT$504 | rhs1: =$G$162
+  c10: =ModelBase!$AF$811:$AQ$870 rel=3 =ModelBase!$AT$811:$BE$870 | lhs1: = R811 - $AF$504 + $AT$504 | rhs1: 0
+  adj0: ModelBase!$D$567:$BK$806 rows=240 cols=60 first=0 | captions:  / 2805-Belle Haven VA / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0.5 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$504:$O$523 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$504:$AC$523 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$504:$AQ$563 rows=60 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$504:$BE$563 rows=60 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=89170067.2699327
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$226:$BK$245
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$567:$BK$586
+  (1.6s)
+== Northeast\Northeast 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$567:$BK$806,ModelBase!$R$53:$AC$72,ModelBase!$D$504:$O$523,ModelBase!$R$504:$AC$523,ModelBase!$AF$504:$AQ$563,ModelBase!$AT$504:$BE$563 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$BQ$567:$BQ$806 rel=1 =ModelBase!$BS$567:$BS$806 | lhs1: =BP567 - $D$504 + $R$504 | rhs1: =$G$76
+  c2: =ModelBase!$BQ$567:$BQ$806 rel=3 =ModelBase!$BR$567:$BR$806 | lhs1: =BP567 - $D$504 + $R$504 | rhs1: 0
+  c3: =ModelBase!$D$811:$O$870 rel=2 =0 | lhs1: =(SUM($D$567:$D$586) + $AF$504) - ($D$99 + $AT$504) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 1 | rhs1: 1
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 1 | rhs1: 1
+  c6: =ModelBase!$D$567:$BK$806 rel=3 =ModelBase!$BW$567:$ED$806 | lhs1: 0 | rhs1: =$BN$226
+  c7: =ModelBase!$D$567:$BK$806 rel=1 =ModelBase!$EH$567:$GO$806 | lhs1: 0 | rhs1: =$DX$226
+  c8: =ModelBase!$BM$567:$BM$806 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$504) - (SUM(D567:BK567) + $R$504) | rhs1: (const)
+  c9: =ModelBase!$AF$811:$AQ$870 rel=1 =ModelBase!$BH$811:$BS$870 | lhs1: = R811 - $AF$504 + $AT$504 | rhs1: =$G$162
+  c10: =ModelBase!$AF$811:$AQ$870 rel=3 =ModelBase!$AT$811:$BE$870 | lhs1: = R811 - $AF$504 + $AT$504 | rhs1: 0
+  adj0: ModelBase!$D$567:$BK$806 rows=240 cols=60 first=0 | captions:  / 2805-Belle Haven VA / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$504:$O$523 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$504:$AC$523 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$504:$AQ$563 rows=60 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$504:$BE$563 rows=60 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=80418579.1677377
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$226:$BK$245
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$567:$BK$586
+  (1.6s)
+== Northeast\OH-KY 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$412:$AL$591,ModelBase!$R$43:$AC$57,ModelBase!$D$374:$O$388,ModelBase!$R$374:$AC$388,ModelBase!$AF$374:$AQ$408,ModelBase!$AT$374:$BE$408 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AR$412:$AR$591 rel=1 =ModelBase!$AT$412:$AT$591 | lhs1: =AQ412 - $D$374 + $R$374 | rhs1: =$G$61
+  c2: =ModelBase!$AR$412:$AR$591 rel=3 =ModelBase!$AS$412:$AS$591 | lhs1: =AQ412 - $D$374 + $R$374 | rhs1: 0
+  c3: =ModelBase!$D$596:$O$630 rel=2 =0 | lhs1: =(SUM($D$412:$D$426) + $AF$374) - ($D$79 + $AT$374) | rhs1: (const)
+  c4: =ModelBase!$R$43:$AC$57 rel=3 =ModelBase!$D$43:$O$57 | lhs1: 1 | rhs1: 0.9
+  c5: =ModelBase!$R$43:$AC$57 rel=1 =ModelBase!$AF$43:$AQ$57 | lhs1: 1 | rhs1: 1
+  c6: =ModelBase!$D$412:$AL$591 rel=3 =ModelBase!$AX$412:$CF$591 | lhs1: 0 | rhs1: =$AO$156
+  c7: =ModelBase!$D$412:$AL$591 rel=1 =ModelBase!$CJ$412:$DR$591 | lhs1: 0 | rhs1: =$BZ$156
+  c8: =ModelBase!$AN$412:$AN$591 rel=2 =0 | lhs1: =($R$7*$R$43 + $D$374) - (SUM(D412:AL412) + $R$374) | rhs1: (const)
+  c9: =ModelBase!$AF$596:$AQ$630 rel=1 =ModelBase!$BH$596:$BS$630 | lhs1: = R596 - $AF$374 + $AT$374 | rhs1: =$G$117
+  c10: =ModelBase!$AF$596:$AQ$630 rel=3 =ModelBase!$AT$596:$BE$630 | lhs1: = R596 - $AF$374 + $AT$374 | rhs1: 0
+  adj0: ModelBase!$D$412:$AL$591 rows=180 cols=35 first=0 | captions:  / 1310-Cortland OH / From/To
+  adj1: ModelBase!$R$43:$AC$57 rows=15 cols=12 first=1 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$374:$O$388 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$374:$AC$388 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$374:$AQ$408 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$374:$BE$408 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=38574527.0847307
+  Period1_p_Contract = =ModelBase!$R$7:$R$21
+  Period1_p_Price = =ModelBase!$D$25:$D$39
+  Period1_p_Trans_Cost = =ModelBase!$D$156:$AL$170
+  Period1_p_Perc = =ModelBase!$R$43:$R$57
+  Period1_p_Ship = =ModelBase!$D$412:$AL$426
+  (1.2s)
+== Northeast\OH-KY 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$412:$AL$591,ModelBase!$R$43:$AC$57,ModelBase!$D$374:$O$388,ModelBase!$R$374:$AC$388,ModelBase!$AF$374:$AQ$408,ModelBase!$AT$374:$BE$408 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AR$412:$AR$591 rel=1 =ModelBase!$AT$412:$AT$591 | lhs1: =AQ412 - $D$374 + $R$374 | rhs1: =$G$61
+  c2: =ModelBase!$AR$412:$AR$591 rel=3 =ModelBase!$AS$412:$AS$591 | lhs1: =AQ412 - $D$374 + $R$374 | rhs1: 0
+  c3: =ModelBase!$D$596:$O$630 rel=2 =0 | lhs1: =(SUM($D$412:$D$426) + $AF$374) - ($D$79 + $AT$374) | rhs1: (const)
+  c4: =ModelBase!$R$43:$AC$57 rel=3 =ModelBase!$D$43:$O$57 | lhs1: 0.9 | rhs1: 0.9
+  c5: =ModelBase!$R$43:$AC$57 rel=1 =ModelBase!$AF$43:$AQ$57 | lhs1: 0.9 | rhs1: 1
+  c6: =ModelBase!$D$412:$AL$591 rel=3 =ModelBase!$AX$412:$CF$591 | lhs1: 0 | rhs1: =$AO$156
+  c7: =ModelBase!$D$412:$AL$591 rel=1 =ModelBase!$CJ$412:$DR$591 | lhs1: 0 | rhs1: =$BZ$156
+  c8: =ModelBase!$AN$412:$AN$591 rel=2 =0 | lhs1: =($R$7*$R$43 + $D$374) - (SUM(D412:AL412) + $R$374) | rhs1: (const)
+  c9: =ModelBase!$AF$596:$AQ$630 rel=1 =ModelBase!$BH$596:$BS$630 | lhs1: = R596 - $AF$374 + $AT$374 | rhs1: =$G$117
+  c10: =ModelBase!$AF$596:$AQ$630 rel=3 =ModelBase!$AT$596:$BE$630 | lhs1: = R596 - $AF$374 + $AT$374 | rhs1: 0
+  adj0: ModelBase!$D$412:$AL$591 rows=180 cols=35 first=0 | captions:  / 1310-Cortland OH / From/To
+  adj1: ModelBase!$R$43:$AC$57 rows=15 cols=12 first=0.9 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$374:$O$388 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$374:$AC$388 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$374:$AQ$408 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$374:$BE$408 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=25856012.6101625
+  Period1_p_Contract = =ModelBase!$R$7:$R$21
+  Period1_p_Price = =ModelBase!$D$25:$D$39
+  Period1_p_Trans_Cost = =ModelBase!$D$156:$AL$170
+  Period1_p_Perc = =ModelBase!$R$43:$R$57
+  Period1_p_Ship = =ModelBase!$D$412:$AL$426
+  (1.1s)
+== PNW\PNW (non-rail) 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$587:$AQ$886,ModelBase!$R$63:$AC$87,ModelBase!$D$544:$O$568,ModelBase!$R$544:$AC$568,ModelBase!$AF$544:$AQ$583,ModelBase!$AT$544:$BE$583 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AW$587:$AW$886 rel=1 =ModelBase!$AY$587:$AY$886 | lhs1: =AV587 - $D$544 + $R$544 | rhs1: =$G$91
+  c2: =ModelBase!$AW$587:$AW$886 rel=3 =ModelBase!$AX$587:$AX$886 | lhs1: =AV587 - $D$544 + $R$544 | rhs1: 0
+  c3: =ModelBase!$D$891:$O$930 rel=2 =0 | lhs1: =(SUM($D$587:$D$611) + $AF$544) - ($D$119 + $AT$544) | rhs1: (const)
+  c4: =ModelBase!$R$63:$AC$87 rel=3 =ModelBase!$D$63:$O$87 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$63:$AC$87 rel=1 =ModelBase!$AF$63:$AQ$87 | lhs1: 0 | rhs1: 1.1
+  c6: =ModelBase!$D$587:$AQ$886 rel=3 =ModelBase!$BC$587:$CP$886 | lhs1: 0 | rhs1: =$AT$206
+  c7: =ModelBase!$D$587:$AQ$886 rel=1 =ModelBase!$CT$587:$EG$886 | lhs1: 0 | rhs1: =$CJ$206
+  c8: =ModelBase!$AS$587:$AS$886 rel=2 =0 | lhs1: =($R$7*$R$63 + $D$544) - (SUM(D587:AQ587) + $R$544) | rhs1: (const)
+  c9: =ModelBase!$AF$891:$AQ$930 rel=1 =ModelBase!$BH$891:$BS$930 | lhs1: = R891 - $AF$544 + $AT$544 | rhs1: =$G$162
+  c10: =ModelBase!$AF$891:$AQ$930 rel=3 =ModelBase!$AT$891:$BE$930 | lhs1: = R891 - $AF$544 + $AT$544 | rhs1: 0
+  adj0: ModelBase!$D$587:$AQ$886 rows=300 cols=40 first=0 | captions:  / 0170-YAKIMA WA / From/To
+  adj1: ModelBase!$R$63:$AC$87 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$544:$O$568 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$544:$AC$568 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$544:$AQ$583 rows=40 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$544:$BE$583 rows=40 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=42180413.0911911
+  Period1_p_Contract = =ModelBase!$R$7:$R$31
+  Period1_p_Price = =ModelBase!$D$35:$D$59
+  Period1_p_Trans_Cost = =ModelBase!$D$206:$AQ$230
+  Period1_p_Perc = =ModelBase!$R$63:$R$87
+  Period1_p_Ship = =ModelBase!$D$587:$AQ$611
+  (1.4s)
+== PNW\PNW (non-rail) 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$587:$AQ$886,ModelBase!$R$63:$AC$87,ModelBase!$D$544:$O$568,ModelBase!$R$544:$AC$568,ModelBase!$AF$544:$AQ$583,ModelBase!$AT$544:$BE$583 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AW$587:$AW$886 rel=1 =ModelBase!$AY$587:$AY$886 | lhs1: =AV587 - $D$544 + $R$544 | rhs1: =$G$91
+  c2: =ModelBase!$AW$587:$AW$886 rel=3 =ModelBase!$AX$587:$AX$886 | lhs1: =AV587 - $D$544 + $R$544 | rhs1: 0
+  c3: =ModelBase!$D$891:$O$930 rel=2 =0 | lhs1: =(SUM($D$587:$D$611) + $AF$544) - ($D$119 + $AT$544) | rhs1: (const)
+  c4: =ModelBase!$R$63:$AC$87 rel=3 =ModelBase!$D$63:$O$87 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$63:$AC$87 rel=1 =ModelBase!$AF$63:$AQ$87 | lhs1: 0 | rhs1: 1
+  c6: =ModelBase!$D$587:$AQ$886 rel=3 =ModelBase!$BC$587:$CP$886 | lhs1: 0 | rhs1: =$AT$206
+  c7: =ModelBase!$D$587:$AQ$886 rel=1 =ModelBase!$CT$587:$EG$886 | lhs1: 0 | rhs1: =$CJ$206
+  c8: =ModelBase!$AS$587:$AS$886 rel=2 =0 | lhs1: =($R$7*$R$63 + $D$544) - (SUM(D587:AQ587) + $R$544) | rhs1: (const)
+  c9: =ModelBase!$AF$891:$AQ$930 rel=1 =ModelBase!$BH$891:$BS$930 | lhs1: = R891 - $AF$544 + $AT$544 | rhs1: =$G$162
+  c10: =ModelBase!$AF$891:$AQ$930 rel=3 =ModelBase!$AT$891:$BE$930 | lhs1: = R891 - $AF$544 + $AT$544 | rhs1: 0
+  adj0: ModelBase!$D$587:$AQ$886 rows=300 cols=40 first=0 | captions:  / 0170-YAKIMA WA / From/To
+  adj1: ModelBase!$R$63:$AC$87 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$544:$O$568 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$544:$AC$568 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$544:$AQ$583 rows=40 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$544:$BE$583 rows=40 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=18065158.5655335
+  Period1_p_Contract = =ModelBase!$R$7:$R$31
+  Period1_p_Price = =ModelBase!$D$35:$D$59
+  Period1_p_Trans_Cost = =ModelBase!$D$206:$AQ$230
+  Period1_p_Perc = =ModelBase!$R$63:$R$87
+  Period1_p_Ship = =ModelBase!$D$587:$AQ$611
+  (1.7s)
+== Rail\East Rail 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$617:$W$976,ModelBase!$R$73:$AC$102,ModelBase!$D$584:$O$613,ModelBase!$R$584:$AC$613,ModelBase!$AF$584:$AQ$603,ModelBase!$AT$584:$BE$603 opt==ModelBase!$D$4 typ==2 neg= num=10
+  c1: =ModelBase!$AC$617:$AC$976 rel=1 =ModelBase!$AE$617:$AE$976 | lhs1: =AB617 - $D$584 + $R$584 | rhs1: =$G$106
+  c2: =ModelBase!$AC$617:$AC$976 rel=3 =ModelBase!$AD$617:$AD$976 | lhs1: =AB617 - $D$584 + $R$584 | rhs1: 0
+  c3: =ModelBase!$D$981:$O$1000 rel=2 =0 | lhs1: =(SUM($D$617:$D$646) + $AF$584) - ($D$139 + $AT$584) | rhs1: (const)
+  c4: =ModelBase!$R$73:$AC$102 rel=3 =ModelBase!$D$73:$O$102 | lhs1: 1 | rhs1: 0
+  c5: =ModelBase!$R$73:$AC$102 rel=1 =ModelBase!$AF$73:$AQ$102 | lhs1: 1 | rhs1: 1
+  c6: =ModelBase!$D$617:$W$976 rel=3 =ModelBase!$AI$617:$BB$976 | lhs1: 1 | rhs1: =$Z$186
+  c7: =ModelBase!$D$617:$W$976 rel=1 =ModelBase!$BF$617:$BY$976 | lhs1: 1 | rhs1: =$AV$186
+  c8: =ModelBase!$Y$617:$Y$976 rel=2 =0 | lhs1: =($R$7*$R$73 + $D$584) - (SUM(D617:W617) + $R$584) | rhs1: (const)
+  c9: =ModelBase!$AF$981:$AQ$1000 rel=1 =ModelBase!$BH$981:$BS$1000 | lhs1: = R981 - $AF$584 + $AT$584 | rhs1: =$G$162
+  c10: =ModelBase!$AF$981:$AQ$1000 rel=3 =ModelBase!$AT$981:$BE$1000 | lhs1: = R981 - $AF$584 + $AT$584 | rhs1: 0
+  adj0: ModelBase!$D$617:$W$976 rows=360 cols=20 first=1 | captions:  / Arcadia  / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=1 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$584:$O$613 rows=30 cols=12 first=1 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$584:$AC$613 rows=30 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$584:$AQ$603 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$584:$BE$603 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=182029229.69688
+  Period1_p_Contract = =ModelBase!$R$7:$R$36
+  Period1_p_Price = =ModelBase!$D$40:$D$69
+  Period1_p_Trans_Cost = =ModelBase!$D$186:$W$215
+  Period1_p_Perc = =ModelBase!$R$73:$R$102
+  Period1_p_Ship = =ModelBase!$D$617:$W$646
+  (1.4s)
+== Rail\East Rail 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$617:$W$976,ModelBase!$R$73:$AC$102,ModelBase!$D$584:$O$613,ModelBase!$R$584:$AC$613,ModelBase!$AF$584:$AQ$603,ModelBase!$AT$584:$BE$603 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AC$617:$AC$976 rel=1 =ModelBase!$AE$617:$AE$976 | lhs1: =AB617 - $D$584 + $R$584 | rhs1: =$G$106
+  c2: =ModelBase!$AC$617:$AC$976 rel=3 =ModelBase!$AD$617:$AD$976 | lhs1: =AB617 - $D$584 + $R$584 | rhs1: 0
+  c3: =ModelBase!$D$981:$O$1000 rel=2 =0 | lhs1: =(SUM($D$617:$D$646) + $AF$584) - ($D$139 + $AT$584) | rhs1: (const)
+  c4: =ModelBase!$R$73:$AC$102 rel=3 =ModelBase!$D$73:$O$102 | lhs1: 0.67120843 | rhs1: 0
+  c5: =ModelBase!$R$73:$AC$102 rel=1 =ModelBase!$AF$73:$AQ$102 | lhs1: 0.67120843 | rhs1: 1
+  c6: =ModelBase!$D$617:$W$976 rel=3 =ModelBase!$AI$617:$BB$976 | lhs1: 0 | rhs1: =$Z$186
+  c7: =ModelBase!$D$617:$W$976 rel=1 =ModelBase!$BF$617:$BY$976 | lhs1: 0 | rhs1: =$AV$186
+  c8: =ModelBase!$Y$617:$Y$976 rel=2 =0 | lhs1: =($R$7*$R$73 + $D$584) - (SUM(D617:W617) + $R$584) | rhs1: (const)
+  c9: =ModelBase!$AF$981:$AQ$1000 rel=1 =ModelBase!$BH$981:$BS$1000 | lhs1: = R981 - $AF$584 + $AT$584 | rhs1: =$G$162
+  c10: =ModelBase!$AF$981:$AQ$1000 rel=3 =ModelBase!$AT$981:$BE$1000 | lhs1: = R981 - $AF$584 + $AT$584 | rhs1: 0
+  adj0: ModelBase!$D$617:$W$976 rows=360 cols=20 first=0 | captions:  / Arcadia  / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0.67120843 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$584:$O$613 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$584:$AC$613 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$584:$AQ$603 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$584:$BE$603 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=88628444.3720755
+  Period1_p_Contract = =ModelBase!$R$7:$R$36
+  Period1_p_Price = =ModelBase!$D$40:$D$69
+  Period1_p_Trans_Cost = =ModelBase!$D$186:$W$215
+  Period1_p_Perc = =ModelBase!$R$73:$R$102
+  Period1_p_Ship = =ModelBase!$D$617:$W$646
+  (1.3s)
+== Rail\West Rail District 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$299:$AA$418,ModelBase!$R$33:$AC$42,ModelBase!$D$272:$O$281,ModelBase!$R$272:$AC$281,ModelBase!$AF$272:$AQ$295,ModelBase!$AT$272:$BE$295 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AG$299:$AG$418 rel=1 =ModelBase!$AI$299:$AI$418 | lhs1: =AF299 - $D$272 + $R$272 | rhs1: =$G$46
+  c2: =ModelBase!$AG$299:$AG$418 rel=3 =ModelBase!$AH$299:$AH$418 | lhs1: =AF299 - $D$272 + $R$272 | rhs1: 0
+  c3: =ModelBase!$D$423:$O$446 rel=2 =0 | lhs1: =(SUM($D$299:$D$308) + $AF$272) - ($D$59 + $AT$272) | rhs1: (const)
+  c4: =ModelBase!$R$33:$AC$42 rel=3 =ModelBase!$D$33:$O$42 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$33:$AC$42 rel=1 =ModelBase!$AF$33:$AQ$42 | lhs1: 0 | rhs1: 1.2
+  c6: =ModelBase!$D$299:$AA$418 rel=3 =ModelBase!$AM$299:$BJ$418 | lhs1: 0 | rhs1: =$AD$114
+  c7: =ModelBase!$D$299:$AA$418 rel=1 =ModelBase!$BN$299:$CK$418 | lhs1: 0 | rhs1: =$BD$114
+  c8: =ModelBase!$AC$299:$AC$418 rel=2 =0 | lhs1: =($R$7*$R$33 + $D$272) - (SUM(D299:AA299) + $R$272) | rhs1: (const)
+  c9: =ModelBase!$AF$423:$AQ$446 rel=1 =ModelBase!$BH$423:$BS$446 | lhs1: = R423 - $AF$272 + $AT$272 | rhs1: =$G$86
+  c10: =ModelBase!$AF$423:$AQ$446 rel=3 =ModelBase!$AT$423:$BE$446 | lhs1: = R423 - $AF$272 + $AT$272 | rhs1: 0
+  adj0: ModelBase!$D$299:$AA$418 rows=120 cols=24 first=0 | captions:  / 0100-Redding, CA (Silverthorn) / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$272:$O$281 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$272:$AC$281 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$272:$AQ$295 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$272:$BE$295 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=6917838.83451939
+  Period1_p_Contract = =ModelBase!$R$7:$R$16
+  Period1_p_Price = =ModelBase!$D$20:$D$29
+  Period1_p_Trans_Cost = =ModelBase!$D$114:$AA$123
+  Period1_p_Perc = =ModelBase!$R$33:$R$42
+  Period1_p_Ship = =ModelBase!$D$299:$AA$308
+  (1.0s)
+== Rail\West Rail District 26-27 Working HGedits 10.31.26.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$299:$AA$418,ModelBase!$R$33:$AC$42,ModelBase!$D$272:$O$281,ModelBase!$R$272:$AC$281,ModelBase!$AF$272:$AQ$295,ModelBase!$AT$272:$BE$295 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AG$299:$AG$418 rel=1 =ModelBase!$AI$299:$AI$418 | lhs1: =AF299 - $D$272 + $R$272 | rhs1: =$G$46
+  c2: =ModelBase!$AG$299:$AG$418 rel=3 =ModelBase!$AH$299:$AH$418 | lhs1: =AF299 - $D$272 + $R$272 | rhs1: 0
+  c3: =ModelBase!$D$423:$O$446 rel=2 =0 | lhs1: =(SUM($D$299:$D$308) + $AF$272) - ($D$59 + $AT$272) | rhs1: (const)
+  c4: =ModelBase!$R$33:$AC$42 rel=3 =ModelBase!$D$33:$O$42 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$33:$AC$42 rel=1 =ModelBase!$AF$33:$AQ$42 | lhs1: 0 | rhs1: 1.2
+  c6: =ModelBase!$D$299:$AA$418 rel=3 =ModelBase!$AM$299:$BJ$418 | lhs1: 0 | rhs1: =$AD$114
+  c7: =ModelBase!$D$299:$AA$418 rel=1 =ModelBase!$BN$299:$CK$418 | lhs1: 0 | rhs1: =$BD$114
+  c8: =ModelBase!$AC$299:$AC$418 rel=2 =0 | lhs1: =($R$7*$R$33 + $D$272) - (SUM(D299:AA299) + $R$272) | rhs1: (const)
+  c9: =ModelBase!$AF$423:$AQ$446 rel=1 =ModelBase!$BH$423:$BS$446 | lhs1: = R423 - $AF$272 + $AT$272 | rhs1: =$G$86
+  c10: =ModelBase!$AF$423:$AQ$446 rel=3 =ModelBase!$AT$423:$BE$446 | lhs1: = R423 - $AF$272 + $AT$272 | rhs1: 0
+  adj0: ModelBase!$D$299:$AA$418 rows=120 cols=24 first=0 | captions:  / 0100-Redding, CA (Silverthorn) / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$272:$O$281 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$272:$AC$281 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$272:$AQ$295 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$272:$BE$295 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=10474766.652764
+  Period1_p_Contract = =ModelBase!$R$7:$R$16
+  Period1_p_Price = =ModelBase!$D$20:$D$29
+  Period1_p_Trans_Cost = =ModelBase!$D$114:$AA$123
+  Period1_p_Perc = =ModelBase!$R$33:$R$42
+  Period1_p_Ship = =ModelBase!$D$299:$AA$308
+  (1.2s)
+== Rail\West Rail District 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$299:$AA$418,ModelBase!$R$33:$AC$42,ModelBase!$D$272:$O$281,ModelBase!$R$272:$AC$281,ModelBase!$AF$272:$AQ$295,ModelBase!$AT$272:$BE$295 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AG$299:$AG$418 rel=1 =ModelBase!$AI$299:$AI$418 | lhs1: =AF299 - $D$272 + $R$272 | rhs1: =$G$46
+  c2: =ModelBase!$AG$299:$AG$418 rel=3 =ModelBase!$AH$299:$AH$418 | lhs1: =AF299 - $D$272 + $R$272 | rhs1: 0
+  c3: =ModelBase!$D$423:$O$446 rel=2 =0 | lhs1: =(SUM($D$299:$D$308) + $AF$272) - ($D$59 + $AT$272) | rhs1: (const)
+  c4: =ModelBase!$R$33:$AC$42 rel=3 =ModelBase!$D$33:$O$42 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$33:$AC$42 rel=1 =ModelBase!$AF$33:$AQ$42 | lhs1: 0 | rhs1: 1.2
+  c6: =ModelBase!$D$299:$AA$418 rel=3 =ModelBase!$AM$299:$BJ$418 | lhs1: 0 | rhs1: =$AD$114
+  c7: =ModelBase!$D$299:$AA$418 rel=1 =ModelBase!$BN$299:$CK$418 | lhs1: 0 | rhs1: =$BD$114
+  c8: =ModelBase!$AC$299:$AC$418 rel=2 =0 | lhs1: =($R$7*$R$33 + $D$272) - (SUM(D299:AA299) + $R$272) | rhs1: (const)
+  c9: =ModelBase!$AF$423:$AQ$446 rel=1 =ModelBase!$BH$423:$BS$446 | lhs1: = R423 - $AF$272 + $AT$272 | rhs1: =$G$86
+  c10: =ModelBase!$AF$423:$AQ$446 rel=3 =ModelBase!$AT$423:$BE$446 | lhs1: = R423 - $AF$272 + $AT$272 | rhs1: 0
+  adj0: ModelBase!$D$299:$AA$418 rows=120 cols=24 first=0 | captions:  / 0100-Redding, CA (Silverthorn) / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$272:$O$281 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$272:$AC$281 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$272:$AQ$295 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$272:$BE$295 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=12024551.390299
+  Period1_p_Contract = =ModelBase!$R$7:$R$16
+  Period1_p_Price = =ModelBase!$D$20:$D$29
+  Period1_p_Trans_Cost = =ModelBase!$D$114:$AA$123
+  Period1_p_Perc = =ModelBase!$R$33:$R$42
+  Period1_p_Ship = =ModelBase!$D$299:$AA$308
+  (1.0s)
+== Rail\West Rail District 26-27 Working1.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$299:$AA$418,ModelBase!$R$33:$AC$42,ModelBase!$D$272:$O$281,ModelBase!$R$272:$AC$281,ModelBase!$AF$272:$AQ$295,ModelBase!$AT$272:$BE$295 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AG$299:$AG$418 rel=1 =ModelBase!$AI$299:$AI$418 | lhs1: =AF299 - $D$272 + $R$272 | rhs1: =$G$46
+  c2: =ModelBase!$AG$299:$AG$418 rel=3 =ModelBase!$AH$299:$AH$418 | lhs1: =AF299 - $D$272 + $R$272 | rhs1: 0
+  c3: =ModelBase!$D$423:$O$446 rel=2 =0 | lhs1: =(SUM($D$299:$D$308) + $AF$272) - ($D$59 + $AT$272) | rhs1: (const)
+  c4: =ModelBase!$R$33:$AC$42 rel=3 =ModelBase!$D$33:$O$42 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$33:$AC$42 rel=1 =ModelBase!$AF$33:$AQ$42 | lhs1: 0 | rhs1: 1.2
+  c6: =ModelBase!$D$299:$AA$418 rel=3 =ModelBase!$AM$299:$BJ$418 | lhs1: 0 | rhs1: =$AD$114
+  c7: =ModelBase!$D$299:$AA$418 rel=1 =ModelBase!$BN$299:$CK$418 | lhs1: 0 | rhs1: =$BD$114
+  c8: =ModelBase!$AC$299:$AC$418 rel=2 =0 | lhs1: =($R$7*$R$33 + $D$272) - (SUM(D299:AA299) + $R$272) | rhs1: (const)
+  c9: =ModelBase!$AF$423:$AQ$446 rel=1 =ModelBase!$BH$423:$BS$446 | lhs1: = R423 - $AF$272 + $AT$272 | rhs1: =$G$86
+  c10: =ModelBase!$AF$423:$AQ$446 rel=3 =ModelBase!$AT$423:$BE$446 | lhs1: = R423 - $AF$272 + $AT$272 | rhs1: 0
+  adj0: ModelBase!$D$299:$AA$418 rows=120 cols=24 first=0 | captions:  / 0100-Redding, CA (Silverthorn) / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$272:$O$281 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$272:$AC$281 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$272:$AQ$295 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$272:$BE$295 rows=24 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=12024551.390299
+  Period1_p_Contract = =ModelBase!$R$7:$R$16
+  Period1_p_Price = =ModelBase!$D$20:$D$29
+  Period1_p_Trans_Cost = =ModelBase!$D$114:$AA$123
+  Period1_p_Perc = =ModelBase!$R$33:$R$42
+  Period1_p_Ship = =ModelBase!$D$299:$AA$308
+  (1.0s)
+== Rail\West Rail Terminal 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$617:$W$976,ModelBase!$R$73:$AC$102,ModelBase!$D$584:$O$613,ModelBase!$R$584:$AC$613,ModelBase!$AF$584:$AQ$603,ModelBase!$AT$584:$BE$603 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AC$617:$AC$976 rel=1 =ModelBase!$AE$617:$AE$976 | lhs1: =AB617 - $D$584 + $R$584 | rhs1: =$G$106
+  c2: =ModelBase!$AC$617:$AC$976 rel=3 =ModelBase!$AD$617:$AD$976 | lhs1: =AB617 - $D$584 + $R$584 | rhs1: 0
+  c3: =ModelBase!$D$981:$O$1000 rel=2 =0 | lhs1: =(SUM($D$617:$D$646) + $AF$584) - ($D$139 + $AT$584) | rhs1: (const)
+  c4: =ModelBase!$R$73:$AC$102 rel=3 =ModelBase!$D$73:$O$102 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$73:$AC$102 rel=1 =ModelBase!$AF$73:$AQ$102 | lhs1: 0 | rhs1: 1.2
+  c6: =ModelBase!$D$617:$W$976 rel=3 =ModelBase!$AI$617:$BB$976 | lhs1: 0 | rhs1: =$Z$186
+  c7: =ModelBase!$D$617:$W$976 rel=1 =ModelBase!$BF$617:$BY$976 | lhs1: 0 | rhs1: =$AV$186
+  c8: =ModelBase!$Y$617:$Y$976 rel=2 =0 | lhs1: =($R$7*$R$73 + $D$584) - (SUM(D617:W617) + $R$584) | rhs1: (const)
+  c9: =ModelBase!$AF$981:$AQ$1000 rel=1 =ModelBase!$BH$981:$BS$1000 | lhs1: = R981 - $AF$584 + $AT$584 | rhs1: =$G$162
+  c10: =ModelBase!$AF$981:$AQ$1000 rel=3 =ModelBase!$AT$981:$BE$1000 | lhs1: = R981 - $AF$584 + $AT$584 | rhs1: 0
+  adj0: ModelBase!$D$617:$W$976 rows=360 cols=20 first=0 | captions:  / Adamana AZ / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$584:$O$613 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$584:$AC$613 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$584:$AQ$603 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$584:$BE$603 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=59876288.0325562
+  Period1_p_Contract = =ModelBase!$R$7:$R$36
+  Period1_p_Price = =ModelBase!$D$40:$D$69
+  Period1_p_Trans_Cost = =ModelBase!$D$186:$W$215
+  Period1_p_Perc = =ModelBase!$R$73:$R$102
+  Period1_p_Ship = =ModelBase!$D$617:$W$646
+  (1.0s)
+== Rail\West Rail Terminal 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$617:$W$976,ModelBase!$R$73:$AC$102,ModelBase!$D$584:$O$613,ModelBase!$R$584:$AC$613,ModelBase!$AF$584:$AQ$603,ModelBase!$AT$584:$BE$603 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AC$617:$AC$976 rel=1 =ModelBase!$AE$617:$AE$976 | lhs1: =AB617 - $D$584 + $R$584 | rhs1: =$G$106
+  c2: =ModelBase!$AC$617:$AC$976 rel=3 =ModelBase!$AD$617:$AD$976 | lhs1: =AB617 - $D$584 + $R$584 | rhs1: 0
+  c3: =ModelBase!$D$981:$O$1000 rel=2 =0 | lhs1: =(SUM($D$617:$D$646) + $AF$584) - ($D$139 + $AT$584) | rhs1: (const)
+  c4: =ModelBase!$R$73:$AC$102 rel=3 =ModelBase!$D$73:$O$102 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$73:$AC$102 rel=1 =ModelBase!$AF$73:$AQ$102 | lhs1: 0 | rhs1: 1
+  c6: =ModelBase!$D$617:$W$976 rel=3 =ModelBase!$AI$617:$BB$976 | lhs1: 0 | rhs1: =$Z$186
+  c7: =ModelBase!$D$617:$W$976 rel=1 =ModelBase!$BF$617:$BY$976 | lhs1: 0 | rhs1: =$AV$186
+  c8: =ModelBase!$Y$617:$Y$976 rel=2 =0 | lhs1: =($R$7*$R$73 + $D$584) - (SUM(D617:W617) + $R$584) | rhs1: (const)
+  c9: =ModelBase!$AF$981:$AQ$1000 rel=1 =ModelBase!$BH$981:$BS$1000 | lhs1: = R981 - $AF$584 + $AT$584 | rhs1: =$G$162
+  c10: =ModelBase!$AF$981:$AQ$1000 rel=3 =ModelBase!$AT$981:$BE$1000 | lhs1: = R981 - $AF$584 + $AT$584 | rhs1: 0
+  adj0: ModelBase!$D$617:$W$976 rows=360 cols=20 first=0 | captions:  / Adamana AZ / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$584:$O$613 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$584:$AC$613 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$584:$AQ$603 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$584:$BE$603 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=46545852.7642209
+  Period1_p_Contract = =ModelBase!$R$7:$R$36
+  Period1_p_Price = =ModelBase!$D$40:$D$69
+  Period1_p_Trans_Cost = =ModelBase!$D$186:$W$215
+  Period1_p_Perc = =ModelBase!$R$73:$R$102
+  Period1_p_Ship = =ModelBase!$D$617:$W$646
+  (1.0s)
+== Rockies\MT-WY 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$542:$AB$841,ModelBase!$R$63:$AC$87,ModelBase!$D$514:$O$538,ModelBase!$R$514:$AC$538,ModelBase!$AF$514:$AQ$538,ModelBase!$AT$514:$BE$538 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AH$542:$AH$841 rel=1 =ModelBase!$AJ$542:$AJ$841 | lhs1: =AG542 - $D$514 + $R$514 | rhs1: =$G$91
+  c2: =ModelBase!$AH$542:$AH$841 rel=3 =ModelBase!$AI$542:$AI$841 | lhs1: =AG542 - $D$514 + $R$514 | rhs1: 0
+  c3: =ModelBase!$D$846:$O$870 rel=2 =0 | lhs1: =(SUM($D$542:$D$566) + $AF$514) - ($D$119 + $AT$514) | rhs1: (const)
+  c4: =ModelBase!$R$63:$AC$87 rel=3 =ModelBase!$D$63:$O$87 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$63:$AC$87 rel=1 =ModelBase!$AF$63:$AQ$87 | lhs1: 0 | rhs1: 0
+  c6: =ModelBase!$D$542:$AB$841 rel=3 =ModelBase!$AN$542:$BL$841 | lhs1: 0 | rhs1: =$AE$176
+  c7: =ModelBase!$D$542:$AB$841 rel=1 =ModelBase!$BP$542:$CN$841 | lhs1: 0 | rhs1: =$BF$176
+  c8: =ModelBase!$AD$542:$AD$841 rel=2 =0 | lhs1: =($R$7*$R$63 + $D$514) - (SUM(D542:AB542) + $R$514) | rhs1: (const)
+  c9: =ModelBase!$AF$846:$AQ$870 rel=1 =ModelBase!$BH$846:$BS$870 | lhs1: = R846 - $AF$514 + $AT$514 | rhs1: =$G$147
+  c10: =ModelBase!$AF$846:$AQ$870 rel=3 =ModelBase!$AT$846:$BE$870 | lhs1: = R846 - $AF$514 + $AT$514 | rhs1: 0
+  adj0: ModelBase!$D$542:$AB$841 rows=300 cols=25 first=0 | captions:  / 0770-Laramie WY / From/To
+  adj1: ModelBase!$R$63:$AC$87 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$514:$O$538 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$514:$AC$538 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$514:$AQ$538 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$514:$BE$538 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=14620156.9870251
+  Period1_p_Contract = =ModelBase!$R$7:$R$31
+  Period1_p_Price = =ModelBase!$D$35:$D$59
+  Period1_p_Trans_Cost = =ModelBase!$D$176:$AB$200
+  Period1_p_Perc = =ModelBase!$R$63:$R$87
+  Period1_p_Ship = =ModelBase!$D$542:$AB$566
+  (1.1s)
+== Rockies\MT-WY 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$542:$AB$841,ModelBase!$R$63:$AC$87,ModelBase!$D$514:$O$538,ModelBase!$R$514:$AC$538,ModelBase!$AF$514:$AQ$538,ModelBase!$AT$514:$BE$538 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AH$542:$AH$841 rel=1 =ModelBase!$AJ$542:$AJ$841 | lhs1: =AG542 - $D$514 + $R$514 | rhs1: =$G$91
+  c2: =ModelBase!$AH$542:$AH$841 rel=3 =ModelBase!$AI$542:$AI$841 | lhs1: =AG542 - $D$514 + $R$514 | rhs1: 0
+  c3: =ModelBase!$D$846:$O$870 rel=2 =0 | lhs1: =(SUM($D$542:$D$566) + $AF$514) - ($D$119 + $AT$514) | rhs1: (const)
+  c4: =ModelBase!$R$63:$AC$87 rel=3 =ModelBase!$D$63:$O$87 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$63:$AC$87 rel=1 =ModelBase!$AF$63:$AQ$87 | lhs1: 0 | rhs1: 0
+  c6: =ModelBase!$D$542:$AB$841 rel=3 =ModelBase!$AN$542:$BL$841 | lhs1: 0 | rhs1: =$AE$176
+  c7: =ModelBase!$D$542:$AB$841 rel=1 =ModelBase!$BP$542:$CN$841 | lhs1: 0 | rhs1: =$BF$176
+  c8: =ModelBase!$AD$542:$AD$841 rel=2 =0 | lhs1: =($R$7*$R$63 + $D$514) - (SUM(D542:AB542) + $R$514) | rhs1: (const)
+  c9: =ModelBase!$AF$846:$AQ$870 rel=1 =ModelBase!$BH$846:$BS$870 | lhs1: = R846 - $AF$514 + $AT$514 | rhs1: =$G$147
+  c10: =ModelBase!$AF$846:$AQ$870 rel=3 =ModelBase!$AT$846:$BE$870 | lhs1: = R846 - $AF$514 + $AT$514 | rhs1: 0
+  adj0: ModelBase!$D$542:$AB$841 rows=300 cols=25 first=0 | captions:  / 0770-Laramie WY / From/To
+  adj1: ModelBase!$R$63:$AC$87 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$514:$O$538 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$514:$AC$538 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$514:$AQ$538 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$514:$BE$538 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=12380895.6212497
+  Period1_p_Contract = =ModelBase!$R$7:$R$31
+  Period1_p_Price = =ModelBase!$D$35:$D$59
+  Period1_p_Trans_Cost = =ModelBase!$D$176:$AB$200
+  Period1_p_Perc = =ModelBase!$R$63:$R$87
+  Period1_p_Ship = =ModelBase!$D$542:$AB$566
+  (1.0s)
+== Rockies\UT-CO 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$477:$AG$716,ModelBase!$R$53:$AC$72,ModelBase!$D$444:$O$463,ModelBase!$R$444:$AC$463,ModelBase!$AF$444:$AQ$473,ModelBase!$AT$444:$BE$473 opt==ModelBase!$D$4 typ==2 neg= num=10
+  c1: =ModelBase!$AM$477:$AM$716 rel=1 =ModelBase!$AO$477:$AO$716 | lhs1: =AL477 - $D$444 + $R$444 | rhs1: =$G$76
+  c2: =ModelBase!$AM$477:$AM$716 rel=3 =ModelBase!$AN$477:$AN$716 | lhs1: =AL477 - $D$444 + $R$444 | rhs1: 0
+  c3: =ModelBase!$D$721:$O$750 rel=2 =0 | lhs1: =(SUM($D$477:$D$496) + $AF$444) - ($D$99 + $AT$444) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 1 | rhs1: 0
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 1 | rhs1: 0
+  c6: =ModelBase!$D$477:$AG$716 rel=3 =ModelBase!$AS$477:$BV$716 | lhs1: 1 | rhs1: =$AJ$166
+  c7: =ModelBase!$D$477:$AG$716 rel=1 =ModelBase!$BZ$477:$DC$716 | lhs1: 1 | rhs1: =$BP$166
+  c8: =ModelBase!$AI$477:$AI$716 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$444) - (SUM(D477:AG477) + $R$444) | rhs1: (const)
+  c9: =ModelBase!$AF$721:$AQ$750 rel=1 =ModelBase!$BH$721:$BS$750 | lhs1: = R721 - $AF$444 + $AT$444 | rhs1: =$G$132
+  c10: =ModelBase!$AF$721:$AQ$750 rel=3 =ModelBase!$AT$721:$BE$750 | lhs1: = R721 - $AF$444 + $AT$444 | rhs1: 0
+  adj0: ModelBase!$D$477:$AG$716 rows=240 cols=30 first=1 | captions:  / 0570-Gunnison CO / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$444:$O$463 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$444:$AC$463 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$444:$AQ$473 rows=30 cols=12 first=1 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$444:$BE$473 rows=30 cols=12 first=1 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=25262603.0507678
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$166:$AG$185
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$477:$AG$496
+  (1.1s)
+== Rockies\UT-CO 26-27 Working 2.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$477:$AG$716,ModelBase!$R$53:$AC$72,ModelBase!$D$444:$O$463,ModelBase!$R$444:$AC$463,ModelBase!$AF$444:$AQ$473,ModelBase!$AT$444:$BE$473 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AM$477:$AM$716 rel=1 =ModelBase!$AO$477:$AO$716 | lhs1: =AL477 - $D$444 + $R$444 | rhs1: =$G$76
+  c2: =ModelBase!$AM$477:$AM$716 rel=3 =ModelBase!$AN$477:$AN$716 | lhs1: =AL477 - $D$444 + $R$444 | rhs1: 0
+  c3: =ModelBase!$D$721:$O$750 rel=2 =0 | lhs1: =(SUM($D$477:$D$496) + $AF$444) - ($D$99 + $AT$444) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 0 | rhs1: 0
+  c6: =ModelBase!$D$477:$AG$716 rel=3 =ModelBase!$AS$477:$BV$716 | lhs1: 0 | rhs1: =$AJ$166
+  c7: =ModelBase!$D$477:$AG$716 rel=1 =ModelBase!$BZ$477:$DC$716 | lhs1: 0 | rhs1: =$BP$166
+  c8: =ModelBase!$AI$477:$AI$716 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$444) - (SUM(D477:AG477) + $R$444) | rhs1: (const)
+  c9: =ModelBase!$AF$721:$AQ$750 rel=1 =ModelBase!$BH$721:$BS$750 | lhs1: = R721 - $AF$444 + $AT$444 | rhs1: =$G$132
+  c10: =ModelBase!$AF$721:$AQ$750 rel=3 =ModelBase!$AT$721:$BE$750 | lhs1: = R721 - $AF$444 + $AT$444 | rhs1: 0
+  adj0: ModelBase!$D$477:$AG$716 rows=240 cols=30 first=0 | captions:  / 0570-Gunnison CO / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$444:$O$463 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$444:$AC$463 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$444:$AQ$473 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$444:$BE$473 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=21302930.9497799
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$166:$AG$185
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$477:$AG$496
+  (1.5s)
+== Rockies\UT-CO 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$477:$AG$716,ModelBase!$R$53:$AC$72,ModelBase!$D$444:$O$463,ModelBase!$R$444:$AC$463,ModelBase!$AF$444:$AQ$473,ModelBase!$AT$444:$BE$473 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AM$477:$AM$716 rel=1 =ModelBase!$AO$477:$AO$716 | lhs1: =AL477 - $D$444 + $R$444 | rhs1: =$G$76
+  c2: =ModelBase!$AM$477:$AM$716 rel=3 =ModelBase!$AN$477:$AN$716 | lhs1: =AL477 - $D$444 + $R$444 | rhs1: 0
+  c3: =ModelBase!$D$721:$O$750 rel=2 =0 | lhs1: =(SUM($D$477:$D$496) + $AF$444) - ($D$99 + $AT$444) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 0 | rhs1: 0
+  c6: =ModelBase!$D$477:$AG$716 rel=3 =ModelBase!$AS$477:$BV$716 | lhs1: 0 | rhs1: =$AJ$166
+  c7: =ModelBase!$D$477:$AG$716 rel=1 =ModelBase!$BZ$477:$DC$716 | lhs1: 0 | rhs1: =$BP$166
+  c8: =ModelBase!$AI$477:$AI$716 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$444) - (SUM(D477:AG477) + $R$444) | rhs1: (const)
+  c9: =ModelBase!$AF$721:$AQ$750 rel=1 =ModelBase!$BH$721:$BS$750 | lhs1: = R721 - $AF$444 + $AT$444 | rhs1: =$G$132
+  c10: =ModelBase!$AF$721:$AQ$750 rel=3 =ModelBase!$AT$721:$BE$750 | lhs1: = R721 - $AF$444 + $AT$444 | rhs1: 0
+  adj0: ModelBase!$D$477:$AG$716 rows=240 cols=30 first=0 | captions:  / 0570-Gunnison CO / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$444:$O$463 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$444:$AC$463 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$444:$AQ$473 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$444:$BE$473 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  D3=1336606.9836486  D4=21302930.9497799 value=21302930.9497799
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$166:$AG$185
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$477:$AG$496
+  (1.4s)
+== South\MO-LA-AR 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$462:$AB$701,ModelBase!$R$53:$AC$72,ModelBase!$D$434:$O$453,ModelBase!$R$434:$AC$453,ModelBase!$AF$434:$AQ$458,ModelBase!$AT$434:$BE$458 opt==ModelBase!$D$4 typ==2 neg= num=10
+  c1: =ModelBase!$AH$462:$AH$701 rel=1 =ModelBase!$AJ$462:$AJ$701 | lhs1: =AG462 - $D$434 + $R$434 | rhs1: =$G$76
+  c2: =ModelBase!$AH$462:$AH$701 rel=3 =ModelBase!$AI$462:$AI$701 | lhs1: =AG462 - $D$434 + $R$434 | rhs1: 0
+  c3: =ModelBase!$D$706:$O$730 rel=2 =0 | lhs1: =(SUM($D$462:$D$481) + $AF$434) - ($D$99 + $AT$434) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 1 | rhs1: 0
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 1 | rhs1: 1
+  c6: =ModelBase!$D$462:$AB$701 rel=3 =ModelBase!$AN$462:$BL$701 | lhs1: 1 | rhs1: =$AE$156
+  c7: =ModelBase!$D$462:$AB$701 rel=1 =ModelBase!$BP$462:$CN$701 | lhs1: 1 | rhs1: =$BF$156
+  c8: =ModelBase!$AD$462:$AD$701 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$434) - (SUM(D462:AB462) + $R$434) | rhs1: (const)
+  c9: =ModelBase!$AF$706:$AQ$730 rel=1 =ModelBase!$BH$706:$BS$730 | lhs1: = R706 - $AF$434 + $AT$434 | rhs1: =$G$127
+  c10: =ModelBase!$AF$706:$AQ$730 rel=3 =ModelBase!$AT$706:$BE$730 | lhs1: = R706 - $AF$434 + $AT$434 | rhs1: 0
+  adj0: ModelBase!$D$462:$AB$701 rows=240 cols=25 first=1 | captions:  / 0312-Springdale AR / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$434:$O$453 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$434:$AC$453 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$434:$AQ$458 rows=25 cols=12 first=1 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$434:$BE$458 rows=25 cols=12 first=1 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=24828083.1019506
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$156:$AB$175
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$462:$AB$481
+  (1.4s)
+== South\MO-LA-AR 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$462:$AB$701,ModelBase!$R$53:$AC$72,ModelBase!$D$434:$O$453,ModelBase!$R$434:$AC$453,ModelBase!$AF$434:$AQ$458,ModelBase!$AT$434:$BE$458 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AH$462:$AH$701 rel=1 =ModelBase!$AJ$462:$AJ$701 | lhs1: =AG462 - $D$434 + $R$434 | rhs1: =$G$76
+  c2: =ModelBase!$AH$462:$AH$701 rel=3 =ModelBase!$AI$462:$AI$701 | lhs1: =AG462 - $D$434 + $R$434 | rhs1: 0
+  c3: =ModelBase!$D$706:$O$730 rel=2 =0 | lhs1: =(SUM($D$462:$D$481) + $AF$434) - ($D$99 + $AT$434) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 0 | rhs1: 1.1
+  c6: =ModelBase!$D$462:$AB$701 rel=3 =ModelBase!$AN$462:$BL$701 | lhs1: 0 | rhs1: =$AE$156
+  c7: =ModelBase!$D$462:$AB$701 rel=1 =ModelBase!$BP$462:$CN$701 | lhs1: 0 | rhs1: =$BF$156
+  c8: =ModelBase!$AD$462:$AD$701 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$434) - (SUM(D462:AB462) + $R$434) | rhs1: (const)
+  c9: =ModelBase!$AF$706:$AQ$730 rel=1 =ModelBase!$BH$706:$BS$730 | lhs1: = R706 - $AF$434 + $AT$434 | rhs1: =$G$127
+  c10: =ModelBase!$AF$706:$AQ$730 rel=3 =ModelBase!$AT$706:$BE$730 | lhs1: = R706 - $AF$434 + $AT$434 | rhs1: 0
+  adj0: ModelBase!$D$462:$AB$701 rows=240 cols=25 first=0 | captions:  / 0312-Springdale AR / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$434:$O$453 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$434:$AC$453 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$434:$AQ$458 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$434:$BE$458 rows=25 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=18894702.9710348
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$156:$AB$175
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$462:$AB$481
+  (1.2s)
+== South\NM-W TX 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$272:$R$391,ModelBase!$R$33:$AC$42,ModelBase!$D$254:$O$263,ModelBase!$R$254:$AC$263,ModelBase!$AF$254:$AQ$268,ModelBase!$AT$254:$BE$268 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$X$272:$X$391 rel=1 =ModelBase!$Z$272:$Z$391 | lhs1: =W272 - $D$254 + $R$254 | rhs1: =$G$46
+  c2: =ModelBase!$X$272:$X$391 rel=3 =ModelBase!$Y$272:$Y$391 | lhs1: =W272 - $D$254 + $R$254 | rhs1: 0
+  c3: =ModelBase!$D$396:$O$410 rel=2 =0 | lhs1: =(SUM($D$272:$D$281) + $AF$254) - ($D$59 + $AT$254) | rhs1: (const)
+  c4: =ModelBase!$R$33:$AC$42 rel=3 =ModelBase!$D$33:$O$42 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$33:$AC$42 rel=1 =ModelBase!$AF$33:$AQ$42 | lhs1: 0 | rhs1: 0
+  c6: =ModelBase!$D$272:$R$391 rel=3 =ModelBase!$AD$272:$AR$391 | lhs1: 0 | rhs1: =$U$96
+  c7: =ModelBase!$D$272:$R$391 rel=1 =ModelBase!$AV$272:$BJ$391 | lhs1: 0 | rhs1: =$AL$96
+  c8: =ModelBase!$T$272:$T$391 rel=2 =0 | lhs1: =($R$7*$R$33 + $D$254) - (SUM(D272:R272) + $R$254) | rhs1: (const)
+  c9: =ModelBase!$AF$396:$AQ$410 rel=1 =ModelBase!$BH$396:$BS$410 | lhs1: = R396 - $AF$254 + $AT$254 | rhs1: =$G$77
+  c10: =ModelBase!$AF$396:$AQ$410 rel=3 =ModelBase!$AT$396:$BE$410 | lhs1: = R396 - $AF$254 + $AT$254 | rhs1: 0
+  adj0: ModelBase!$D$272:$R$391 rows=120 cols=15 first=0 | captions:  / 1020-Peralta NM / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$254:$O$263 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$254:$AC$263 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$254:$AQ$268 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$254:$BE$268 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=9990742.72582701
+  Period1_p_Contract = =ModelBase!$R$7:$R$16
+  Period1_p_Price = =ModelBase!$D$20:$D$29
+  Period1_p_Trans_Cost = =ModelBase!$D$96:$R$105
+  Period1_p_Perc = =ModelBase!$R$33:$R$42
+  Period1_p_Ship = =ModelBase!$D$272:$R$281
+  (1.3s)
+== South\NM-W TX 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$272:$R$391,ModelBase!$R$33:$AC$42,ModelBase!$D$254:$O$263,ModelBase!$R$254:$AC$263,ModelBase!$AF$254:$AQ$268,ModelBase!$AT$254:$BE$268 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$X$272:$X$391 rel=1 =ModelBase!$Z$272:$Z$391 | lhs1: =W272 - $D$254 + $R$254 | rhs1: =$G$46
+  c2: =ModelBase!$X$272:$X$391 rel=3 =ModelBase!$Y$272:$Y$391 | lhs1: =W272 - $D$254 + $R$254 | rhs1: 0
+  c3: =ModelBase!$D$396:$O$410 rel=2 =0 | lhs1: =(SUM($D$272:$D$281) + $AF$254) - ($D$59 + $AT$254) | rhs1: (const)
+  c4: =ModelBase!$R$33:$AC$42 rel=3 =ModelBase!$D$33:$O$42 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$33:$AC$42 rel=1 =ModelBase!$AF$33:$AQ$42 | lhs1: 0 | rhs1: 0
+  c6: =ModelBase!$D$272:$R$391 rel=3 =ModelBase!$AD$272:$AR$391 | lhs1: 0 | rhs1: =$U$96
+  c7: =ModelBase!$D$272:$R$391 rel=1 =ModelBase!$AV$272:$BJ$391 | lhs1: 0 | rhs1: =$AL$96
+  c8: =ModelBase!$T$272:$T$391 rel=2 =0 | lhs1: =($R$7*$R$33 + $D$254) - (SUM(D272:R272) + $R$254) | rhs1: (const)
+  c9: =ModelBase!$AF$396:$AQ$410 rel=1 =ModelBase!$BH$396:$BS$410 | lhs1: = R396 - $AF$254 + $AT$254 | rhs1: =$G$77
+  c10: =ModelBase!$AF$396:$AQ$410 rel=3 =ModelBase!$AT$396:$BE$410 | lhs1: = R396 - $AF$254 + $AT$254 | rhs1: 0
+  adj0: ModelBase!$D$272:$R$391 rows=120 cols=15 first=0 | captions:  / 1020-Peralta NM / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$254:$O$263 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$254:$AC$263 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$254:$AQ$268 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$254:$BE$268 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=6770837.2537829
+  Period1_p_Contract = =ModelBase!$R$7:$R$16
+  Period1_p_Price = =ModelBase!$D$20:$D$29
+  Period1_p_Trans_Cost = =ModelBase!$D$96:$R$105
+  Period1_p_Perc = =ModelBase!$R$33:$R$42
+  Period1_p_Ship = =ModelBase!$D$272:$R$281
+  (1.0s)
+== South\S LA 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$259:$M$378,ModelBase!$R$33:$AC$42,ModelBase!$D$246:$O$255,ModelBase!$R$246:$AC$255,ModelBase!$AF$246:$AQ$255,ModelBase!$AT$246:$BE$255 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$S$259:$S$378 rel=1 =ModelBase!$U$259:$U$378 | lhs1: =R259 - $D$246 + $R$246 | rhs1: =$G$46
+  c2: =ModelBase!$S$259:$S$378 rel=3 =ModelBase!$T$259:$T$378 | lhs1: =R259 - $D$246 + $R$246 | rhs1: 0
+  c3: =ModelBase!$D$383:$O$392 rel=2 =0 | lhs1: =(SUM($D$259:$D$268) + $AF$246) - ($D$59 + $AT$246) | rhs1: (const)
+  c4: =ModelBase!$R$33:$AC$42 rel=3 =ModelBase!$D$33:$O$42 | lhs1: 1 | rhs1: 0.5
+  c5: =ModelBase!$R$33:$AC$42 rel=1 =ModelBase!$AF$33:$AQ$42 | lhs1: 1 | rhs1: 1
+  c6: =ModelBase!$D$259:$M$378 rel=3 =ModelBase!$Y$259:$AH$378 | lhs1: 0 | rhs1: =$P$88
+  c7: =ModelBase!$D$259:$M$378 rel=1 =ModelBase!$AL$259:$AU$378 | lhs1: 0 | rhs1: =$AB$88
+  c8: =ModelBase!$O$259:$O$378 rel=2 =0 | lhs1: =($R$7*$R$33 + $D$246) - (SUM(D259:M259) + $R$246) | rhs1: (const)
+  c9: =ModelBase!$AF$383:$AQ$392 rel=1 =ModelBase!$BH$383:$BS$392 | lhs1: = R383 - $AF$246 + $AT$246 | rhs1: =$G$74
+  c10: =ModelBase!$AF$383:$AQ$392 rel=3 =ModelBase!$AT$383:$BE$392 | lhs1: = R383 - $AF$246 + $AT$246 | rhs1: 0
+  adj0: ModelBase!$D$259:$M$378 rows=120 cols=10 first=0 | captions:  / 1730-Baton Rouge LA / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=1 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$246:$O$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$246:$AC$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$246:$AQ$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$246:$BE$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=5084513.95094836
+  Period1_p_Contract = =ModelBase!$R$7:$R$16
+  Period1_p_Price = =ModelBase!$D$20:$D$29
+  Period1_p_Trans_Cost = =ModelBase!$D$88:$M$97
+  Period1_p_Perc = =ModelBase!$R$33:$R$42
+  Period1_p_Ship = =ModelBase!$D$259:$M$268
+  (0.9s)
+== South\S LA 26-27 v2 Working.xlsm  calc=xlCalculationManual
+  adj==ModelBase!$D$599:$M$958,ModelBase!$R$73:$AC$102,ModelBase!$D$566:$O$595,ModelBase!$R$566:$AC$595,ModelBase!$AF$566:$AQ$575,ModelBase!$AT$566:$BE$575 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$S$599:$S$958 rel=1 =ModelBase!$U$599:$U$958 | lhs1: =R599 - $D$566 + $R$566 | rhs1: =$G$106
+  c2: =ModelBase!$S$599:$S$958 rel=3 =ModelBase!$T$599:$T$958 | lhs1: =R599 - $D$566 + $R$566 | rhs1: 0
+  c3: =ModelBase!$D$963:$O$972 rel=2 =0 | lhs1: =(SUM($D$599:$D$628) + $AF$566) - ($D$139 + $AT$566) | rhs1: (const)
+  c4: =ModelBase!$R$73:$AC$102 rel=3 =ModelBase!$D$73:$O$102 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$73:$AC$102 rel=1 =ModelBase!$AF$73:$AQ$102 | lhs1: 0 | rhs1: 0
+  c6: =ModelBase!$D$599:$M$958 rel=3 =ModelBase!$Y$599:$AH$958 | lhs1: 0 | rhs1: =$P$168
+  c7: =ModelBase!$D$599:$M$958 rel=1 =ModelBase!$AL$599:$AU$958 | lhs1: 0 | rhs1: =$AB$168
+  c8: =ModelBase!$O$599:$O$958 rel=2 =0 | lhs1: =($R$7*$R$73 + $D$566) - (SUM(D599:M599) + $R$566) | rhs1: (const)
+  c9: =ModelBase!$AF$963:$AQ$972 rel=1 =ModelBase!$BH$963:$BS$972 | lhs1: = R963 - $AF$566 + $AT$566 | rhs1: =$G$154
+  c10: =ModelBase!$AF$963:$AQ$972 rel=3 =ModelBase!$AT$963:$BE$972 | lhs1: = R963 - $AF$566 + $AT$566 | rhs1: 0
+  adj0: ModelBase!$D$599:$M$958 rows=360 cols=10 first=0 | captions:  / 1730-Baton Rouge LA / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$566:$O$595 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$566:$AC$595 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$566:$AQ$575 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$566:$BE$575 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=4773138.45616283
+  Period1_p_Contract = =ModelBase!$R$7:$R$36
+  Period1_p_Price = =ModelBase!$D$40:$D$69
+  Period1_p_Trans_Cost = =ModelBase!$D$168:$M$197
+  Period1_p_Perc = =ModelBase!$R$73:$R$102
+  Period1_p_Ship = =ModelBase!$D$599:$M$628
+  (1.2s)
+== South\S LA 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$259:$M$378,ModelBase!$R$33:$AC$42,ModelBase!$D$246:$O$255,ModelBase!$R$246:$AC$255,ModelBase!$AF$246:$AQ$255,ModelBase!$AT$246:$BE$255 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$S$259:$S$378 rel=1 =ModelBase!$U$259:$U$378 | lhs1: =R259 - $D$246 + $R$246 | rhs1: =$G$46
+  c2: =ModelBase!$S$259:$S$378 rel=3 =ModelBase!$T$259:$T$378 | lhs1: =R259 - $D$246 + $R$246 | rhs1: 0
+  c3: =ModelBase!$D$383:$O$392 rel=2 =0 | lhs1: =(SUM($D$259:$D$268) + $AF$246) - ($D$59 + $AT$246) | rhs1: (const)
+  c4: =ModelBase!$R$33:$AC$42 rel=3 =ModelBase!$D$33:$O$42 | lhs1: 1.8 | rhs1: 0
+  c5: =ModelBase!$R$33:$AC$42 rel=1 =ModelBase!$AF$33:$AQ$42 | lhs1: 1.8 | rhs1: 1.8
+  c6: =ModelBase!$D$259:$M$378 rel=3 =ModelBase!$Y$259:$AH$378 | lhs1: 0 | rhs1: =$P$88
+  c7: =ModelBase!$D$259:$M$378 rel=1 =ModelBase!$AL$259:$AU$378 | lhs1: 0 | rhs1: =$AB$88
+  c8: =ModelBase!$O$259:$O$378 rel=2 =0 | lhs1: =($R$7*$R$33 + $D$246) - (SUM(D259:M259) + $R$246) | rhs1: (const)
+  c9: =ModelBase!$AF$383:$AQ$392 rel=1 =ModelBase!$BH$383:$BS$392 | lhs1: = R383 - $AF$246 + $AT$246 | rhs1: =$G$74
+  c10: =ModelBase!$AF$383:$AQ$392 rel=3 =ModelBase!$AT$383:$BE$392 | lhs1: = R383 - $AF$246 + $AT$246 | rhs1: 0
+  adj0: ModelBase!$D$259:$M$378 rows=120 cols=10 first=0 | captions:  / 1730-Baton Rouge LA / From/To
+  adj1: ModelBase!$R$33:$AC$42 rows=10 cols=12 first=1.8 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$246:$O$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$246:$AC$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$246:$AQ$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$246:$BE$255 rows=10 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=4565346.02788647
+  Period1_p_Contract = =ModelBase!$R$7:$R$16
+  Period1_p_Price = =ModelBase!$D$20:$D$29
+  Period1_p_Trans_Cost = =ModelBase!$D$88:$M$97
+  Period1_p_Perc = =ModelBase!$R$33:$R$42
+  Period1_p_Ship = =ModelBase!$D$259:$M$268
+  (1.1s)
+== South\S TX 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$304:$R$447,ModelBase!$R$37:$AC$48,ModelBase!$D$286:$O$297,ModelBase!$R$286:$AC$297,ModelBase!$AF$286:$AQ$300,ModelBase!$AT$286:$BE$300 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$X$304:$X$447 rel=1 =ModelBase!$Z$304:$Z$447 | lhs1: =W304 - $D$286 + $R$286 | rhs1: =$G$52
+  c2: =ModelBase!$X$304:$X$447 rel=3 =ModelBase!$Y$304:$Y$447 | lhs1: =W304 - $D$286 + $R$286 | rhs1: 0
+  c3: =ModelBase!$D$452:$O$466 rel=2 =0 | lhs1: =(SUM($D$304:$D$315) + $AF$286) - ($D$67 + $AT$286) | rhs1: (const)
+  c4: =ModelBase!$R$37:$AC$48 rel=3 =ModelBase!$D$37:$O$48 | lhs1: 1.0125049 | rhs1: 0
+  c5: =ModelBase!$R$37:$AC$48 rel=1 =ModelBase!$AF$37:$AQ$48 | lhs1: 1.0125049 | rhs1: 1.3
+  c6: =ModelBase!$D$304:$R$447 rel=3 =ModelBase!$AD$304:$AR$447 | lhs1: 0 | rhs1: =$U$104
+  c7: =ModelBase!$D$304:$R$447 rel=1 =ModelBase!$AV$304:$BJ$447 | lhs1: 0 | rhs1: =$AL$104
+  c8: =ModelBase!$T$304:$T$447 rel=2 =0 | lhs1: =($R$7*$R$37 + $D$286) - (SUM(D304:R304) + $R$286) | rhs1: (const)
+  c9: =ModelBase!$AF$452:$AQ$466 rel=1 =ModelBase!$BH$452:$BS$466 | lhs1: = R452 - $AF$286 + $AT$286 | rhs1: =$G$85
+  c10: =ModelBase!$AF$452:$AQ$466 rel=3 =ModelBase!$AT$452:$BE$466 | lhs1: = R452 - $AF$286 + $AT$286 | rhs1: 0
+  adj0: ModelBase!$D$304:$R$447 rows=144 cols=15 first=0 | captions:  / 1530-Bryan TX / From/To
+  adj1: ModelBase!$R$37:$AC$48 rows=12 cols=12 first=1.0125049 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$286:$O$297 rows=12 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$286:$AC$297 rows=12 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$286:$AQ$300 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$286:$BE$300 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=22703041.2975036
+  Period1_p_Contract = =ModelBase!$R$7:$R$18
+  Period1_p_Price = =ModelBase!$D$22:$D$33
+  Period1_p_Trans_Cost = =ModelBase!$D$104:$R$115
+  Period1_p_Perc = =ModelBase!$R$37:$R$48
+  Period1_p_Ship = =ModelBase!$D$304:$R$315
+  (1.2s)
+== South\S TX 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$304:$R$447,ModelBase!$R$37:$AC$48,ModelBase!$D$286:$O$297,ModelBase!$R$286:$AC$297,ModelBase!$AF$286:$AQ$300,ModelBase!$AT$286:$BE$300 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$X$304:$X$447 rel=1 =ModelBase!$Z$304:$Z$447 | lhs1: =W304 - $D$286 + $R$286 | rhs1: =$G$52
+  c2: =ModelBase!$X$304:$X$447 rel=3 =ModelBase!$Y$304:$Y$447 | lhs1: =W304 - $D$286 + $R$286 | rhs1: 0
+  c3: =ModelBase!$D$452:$O$466 rel=2 =0 | lhs1: =(SUM($D$304:$D$315) + $AF$286) - ($D$67 + $AT$286) | rhs1: (const)
+  c4: =ModelBase!$R$37:$AC$48 rel=3 =ModelBase!$D$37:$O$48 | lhs1: 0.75 | rhs1: 0.75
+  c5: =ModelBase!$R$37:$AC$48 rel=1 =ModelBase!$AF$37:$AQ$48 | lhs1: 0.75 | rhs1: 1
+  c6: =ModelBase!$D$304:$R$447 rel=3 =ModelBase!$AD$304:$AR$447 | lhs1: 0 | rhs1: =$U$104
+  c7: =ModelBase!$D$304:$R$447 rel=1 =ModelBase!$AV$304:$BJ$447 | lhs1: 0 | rhs1: =$AL$104
+  c8: =ModelBase!$T$304:$T$447 rel=2 =0 | lhs1: =($R$7*$R$37 + $D$286) - (SUM(D304:R304) + $R$286) | rhs1: (const)
+  c9: =ModelBase!$AF$452:$AQ$466 rel=1 =ModelBase!$BH$452:$BS$466 | lhs1: = R452 - $AF$286 + $AT$286 | rhs1: =$G$85
+  c10: =ModelBase!$AF$452:$AQ$466 rel=3 =ModelBase!$AT$452:$BE$466 | lhs1: = R452 - $AF$286 + $AT$286 | rhs1: 0
+  adj0: ModelBase!$D$304:$R$447 rows=144 cols=15 first=0 | captions:  / 1530-Bryan TX / From/To
+  adj1: ModelBase!$R$37:$AC$48 rows=12 cols=12 first=0.75 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$286:$O$297 rows=12 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$286:$AC$297 rows=12 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$286:$AQ$300 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$286:$BE$300 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=19954163.7495257
+  Period1_p_Contract = =ModelBase!$R$7:$R$18
+  Period1_p_Price = =ModelBase!$D$22:$D$33
+  Period1_p_Trans_Cost = =ModelBase!$D$104:$R$115
+  Period1_p_Perc = =ModelBase!$R$37:$R$48
+  Period1_p_Ship = =ModelBase!$D$304:$R$315
+  (1.3s)
+== South\TX-OK 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$308:$K$463,ModelBase!$R$39:$AC$51,ModelBase!$D$292:$O$304,ModelBase!$R$292:$AC$304,ModelBase!$AF$292:$AQ$299,ModelBase!$AT$292:$BE$299 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$Q$308:$Q$463 rel=1 =ModelBase!$S$308:$S$463 | lhs1: =P308 - $D$292 + $R$292 | rhs1: =$G$55
+  c2: =ModelBase!$Q$308:$Q$463 rel=3 =ModelBase!$R$308:$R$463 | lhs1: =P308 - $D$292 + $R$292 | rhs1: 0
+  c3: =ModelBase!$D$468:$O$475 rel=2 =0 | lhs1: =(SUM($D$308:$D$320) + $AF$292) - ($D$71 + $AT$292) | rhs1: (const)
+  c4: =ModelBase!$R$39:$AC$51 rel=3 =ModelBase!$D$39:$O$51 | lhs1: 1 | rhs1: 0.9
+  c5: =ModelBase!$R$39:$AC$51 rel=1 =ModelBase!$AF$39:$AQ$51 | lhs1: 1 | rhs1: 1
+  c6: =ModelBase!$D$308:$K$463 rel=3 =ModelBase!$W$308:$AD$463 | lhs1: 116.16447 | rhs1: =$N$98
+  c7: =ModelBase!$D$308:$K$463 rel=1 =ModelBase!$AH$308:$AO$463 | lhs1: 116.16447 | rhs1: =$X$98
+  c8: =ModelBase!$M$308:$M$463 rel=2 =0 | lhs1: =($R$7*$R$39 + $D$292) - (SUM(D308:K308) + $R$292) | rhs1: (const)
+  c9: =ModelBase!$AF$468:$AQ$475 rel=1 =ModelBase!$BH$468:$BS$475 | lhs1: = R468 - $AF$292 + $AT$292 | rhs1: =$G$86
+  c10: =ModelBase!$AF$468:$AQ$475 rel=3 =ModelBase!$AT$468:$BE$475 | lhs1: = R468 - $AF$292 + $AT$292 | rhs1: 0
+  adj0: ModelBase!$D$308:$K$463 rows=156 cols=8 first=116.16447 | captions:  / 1537-Arlington TX / From/To
+  adj1: ModelBase!$R$39:$AC$51 rows=13 cols=12 first=1 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$292:$O$304 rows=13 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$292:$AC$304 rows=13 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$292:$AQ$299 rows=8 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$292:$BE$299 rows=8 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=16742569.475654
+  Period1_p_Contract = =ModelBase!$R$7:$R$19
+  Period1_p_Price = =ModelBase!$D$23:$D$35
+  Period1_p_Trans_Cost = =ModelBase!$D$98:$K$110
+  Period1_p_Perc = =ModelBase!$R$39:$R$51
+  Period1_p_Ship = =ModelBase!$D$308:$K$320
+  (1.1s)
+== South\TX-OK 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$308:$K$463,ModelBase!$R$39:$AC$51,ModelBase!$D$292:$O$304,ModelBase!$R$292:$AC$304,ModelBase!$AF$292:$AQ$299,ModelBase!$AT$292:$BE$299 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$Q$308:$Q$463 rel=1 =ModelBase!$S$308:$S$463 | lhs1: =P308 - $D$292 + $R$292 | rhs1: =$G$55
+  c2: =ModelBase!$Q$308:$Q$463 rel=3 =ModelBase!$R$308:$R$463 | lhs1: =P308 - $D$292 + $R$292 | rhs1: 0
+  c3: =ModelBase!$D$468:$O$475 rel=2 =0 | lhs1: =(SUM($D$308:$D$320) + $AF$292) - ($D$71 + $AT$292) | rhs1: (const)
+  c4: =ModelBase!$R$39:$AC$51 rel=3 =ModelBase!$D$39:$O$51 | lhs1: 0.75 | rhs1: 0.75
+  c5: =ModelBase!$R$39:$AC$51 rel=1 =ModelBase!$AF$39:$AQ$51 | lhs1: 0.75 | rhs1: 1.25
+  c6: =ModelBase!$D$308:$K$463 rel=3 =ModelBase!$W$308:$AD$463 | lhs1: 0 | rhs1: =$N$98
+  c7: =ModelBase!$D$308:$K$463 rel=1 =ModelBase!$AH$308:$AO$463 | lhs1: 0 | rhs1: =$X$98
+  c8: =ModelBase!$M$308:$M$463 rel=2 =0 | lhs1: =($R$7*$R$39 + $D$292) - (SUM(D308:K308) + $R$292) | rhs1: (const)
+  c9: =ModelBase!$AF$468:$AQ$475 rel=1 =ModelBase!$BH$468:$BS$475 | lhs1: = R468 - $AF$292 + $AT$292 | rhs1: =$G$86
+  c10: =ModelBase!$AF$468:$AQ$475 rel=3 =ModelBase!$AT$468:$BE$475 | lhs1: = R468 - $AF$292 + $AT$292 | rhs1: 0
+  adj0: ModelBase!$D$308:$K$463 rows=156 cols=8 first=0 | captions:  / 1537-Arlington TX / From/To
+  adj1: ModelBase!$R$39:$AC$51 rows=13 cols=12 first=0.75 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$292:$O$304 rows=13 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$292:$AC$304 rows=13 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$292:$AQ$299 rows=8 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$292:$BE$299 rows=8 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=15454080.1704622
+  Period1_p_Contract = =ModelBase!$R$7:$R$19
+  Period1_p_Price = =ModelBase!$D$23:$D$35
+  Period1_p_Trans_Cost = =ModelBase!$D$98:$K$110
+  Period1_p_Perc = =ModelBase!$R$39:$R$51
+  Period1_p_Ship = =ModelBase!$D$308:$K$320
+  (1.5s)
+== Southeast\Carolinas 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$537:$BA$776,ModelBase!$R$53:$AC$72,ModelBase!$D$484:$O$503,ModelBase!$R$484:$AC$503,ModelBase!$AF$484:$AQ$533,ModelBase!$AT$484:$BE$533 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$BG$537:$BG$776 rel=1 =ModelBase!$BI$537:$BI$776 | lhs1: =BF537 - $D$484 + $R$484 | rhs1: =$G$76
+  c2: =ModelBase!$BG$537:$BG$776 rel=3 =ModelBase!$BH$537:$BH$776 | lhs1: =BF537 - $D$484 + $R$484 | rhs1: 0
+  c3: =ModelBase!$D$781:$O$830 rel=2 =0 | lhs1: =(SUM($D$537:$D$556) + $AF$484) - ($D$99 + $AT$484) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 0.5 | rhs1: 0.5
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 0.5 | rhs1: 1.5
+  c6: =ModelBase!$D$537:$BA$776 rel=3 =ModelBase!$BM$537:$DJ$776 | lhs1: 0 | rhs1: =$BD$206
+  c7: =ModelBase!$D$537:$BA$776 rel=1 =ModelBase!$DN$537:$FK$776 | lhs1: 0 | rhs1: =$DD$206
+  c8: =ModelBase!$BC$537:$BC$776 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$484) - (SUM(D537:BA537) + $R$484) | rhs1: (const)
+  c9: =ModelBase!$AF$781:$AQ$830 rel=1 =ModelBase!$BH$781:$BS$830 | lhs1: = R781 - $AF$484 + $AT$484 | rhs1: =$G$152
+  c10: =ModelBase!$AF$781:$AQ$830 rel=3 =ModelBase!$AT$781:$BE$830 | lhs1: = R781 - $AF$484 + $AT$484 | rhs1: 0
+  adj0: ModelBase!$D$537:$BA$776 rows=240 cols=50 first=0 | captions:  / 1660-Hendersonville NC / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0.5 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$484:$O$503 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$484:$AC$503 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$484:$AQ$533 rows=50 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$484:$BE$533 rows=50 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=55843750.183137
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$206:$BA$225
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$537:$BA$556
+  (1.3s)
+== Southeast\Carolinas 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$537:$BA$776,ModelBase!$R$53:$AC$72,ModelBase!$D$484:$O$503,ModelBase!$R$484:$AC$503,ModelBase!$AF$484:$AQ$533,ModelBase!$AT$484:$BE$533 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$BG$537:$BG$776 rel=1 =ModelBase!$BI$537:$BI$776 | lhs1: =BF537 - $D$484 + $R$484 | rhs1: =$G$76
+  c2: =ModelBase!$BG$537:$BG$776 rel=3 =ModelBase!$BH$537:$BH$776 | lhs1: =BF537 - $D$484 + $R$484 | rhs1: 0
+  c3: =ModelBase!$D$781:$O$830 rel=2 =0 | lhs1: =(SUM($D$537:$D$556) + $AF$484) - ($D$99 + $AT$484) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 0 | rhs1: 1.5
+  c6: =ModelBase!$D$537:$BA$776 rel=3 =ModelBase!$BM$537:$DJ$776 | lhs1: 0 | rhs1: =$BD$206
+  c7: =ModelBase!$D$537:$BA$776 rel=1 =ModelBase!$DN$537:$FK$776 | lhs1: 0 | rhs1: =$DD$206
+  c8: =ModelBase!$BC$537:$BC$776 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$484) - (SUM(D537:BA537) + $R$484) | rhs1: (const)
+  c9: =ModelBase!$AF$781:$AQ$830 rel=1 =ModelBase!$BH$781:$BS$830 | lhs1: = R781 - $AF$484 + $AT$484 | rhs1: =$G$152
+  c10: =ModelBase!$AF$781:$AQ$830 rel=3 =ModelBase!$AT$781:$BE$830 | lhs1: = R781 - $AF$484 + $AT$484 | rhs1: 0
+  adj0: ModelBase!$D$537:$BA$776 rows=240 cols=50 first=0 | captions:  / 1660-Hendersonville NC / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$484:$O$503 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$484:$AC$503 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$484:$AQ$533 rows=50 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$484:$BE$533 rows=50 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=44579674.7540772
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$206:$BA$225
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$537:$BA$556
+  (1.3s)
+== Southeast\FL Spur 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$492:$AL$731,ModelBase!$R$53:$AC$72,ModelBase!$D$454:$O$473,ModelBase!$R$454:$AC$473,ModelBase!$AF$454:$AQ$488,ModelBase!$AT$454:$BE$488 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AR$492:$AR$731 rel=1 =ModelBase!$AT$492:$AT$731 | lhs1: =AQ492 - $D$454 + $R$454 | rhs1: =$G$76
+  c2: =ModelBase!$AR$492:$AR$731 rel=3 =ModelBase!$AS$492:$AS$731 | lhs1: =AQ492 - $D$454 + $R$454 | rhs1: 0
+  c3: =ModelBase!$D$736:$O$770 rel=2 =0 | lhs1: =(SUM($D$492:$D$511) + $AF$454) - ($D$99 + $AT$454) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 1.5 | rhs1: 0
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 1.5 | rhs1: 1.5
+  c6: =ModelBase!$D$492:$AL$731 rel=3 =ModelBase!$AX$492:$CF$731 | lhs1: 0 | rhs1: =$AO$176
+  c7: =ModelBase!$D$492:$AL$731 rel=1 =ModelBase!$CJ$492:$DR$731 | lhs1: 0 | rhs1: =$BZ$176
+  c8: =ModelBase!$AN$492:$AN$731 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$454) - (SUM(D492:AL492) + $R$454) | rhs1: (const)
+  c9: =ModelBase!$AF$736:$AQ$770 rel=1 =ModelBase!$BH$736:$BS$770 | lhs1: = R736 - $AF$454 + $AT$454 | rhs1: =$G$137
+  c10: =ModelBase!$AF$736:$AQ$770 rel=3 =ModelBase!$AT$736:$BE$770 | lhs1: = R736 - $AF$454 + $AT$454 | rhs1: 0
+  adj0: ModelBase!$D$492:$AL$731 rows=240 cols=35 first=0 | captions:  / 1510-Lakeland FL / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=1.5 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$454:$O$473 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$454:$AC$473 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$454:$AQ$488 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$454:$BE$488 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=72833658.6733868
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$176:$AL$195
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$492:$AL$511
+  (1.2s)
+== Southeast\FL Spur 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$492:$AL$731,ModelBase!$R$53:$AC$72,ModelBase!$D$454:$O$473,ModelBase!$R$454:$AC$473,ModelBase!$AF$454:$AQ$488,ModelBase!$AT$454:$BE$488 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$AF$736:$AQ$770 rel=3 =ModelBase!$AT$736:$BE$770 | lhs1: = R736 - $AF$454 + $AT$454 | rhs1: 0
+  c2: =ModelBase!$AF$736:$AQ$770 rel=1 =ModelBase!$BH$736:$BS$770 | lhs1: = R736 - $AF$454 + $AT$454 | rhs1: =$G$137
+  c3: =ModelBase!$AN$492:$AN$731 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$454) - (SUM(D492:AL492) + $R$454) | rhs1: (const)
+  c4: =ModelBase!$D$492:$AL$731 rel=1 =ModelBase!$CJ$492:$DR$731 | lhs1: 0 | rhs1: =$BZ$176
+  c5: =ModelBase!$AR$492:$AR$731 rel=1 =ModelBase!$AT$492:$AT$731 | lhs1: =AQ492 - $D$454 + $R$454 | rhs1: =$G$76
+  c6: =ModelBase!$D$492:$AL$731 rel=3 =ModelBase!$AX$492:$CF$731 | lhs1: 0 | rhs1: =$AO$176
+  c7: =ModelBase!$AR$492:$AR$731 rel=3 =ModelBase!$AS$492:$AS$731 | lhs1: =AQ492 - $D$454 + $R$454 | rhs1: 0
+  c8: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 0.85 | rhs1: 1.5
+  c9: =ModelBase!$D$736:$O$770 rel=2 =0 | lhs1: =(SUM($D$492:$D$511) + $AF$454) - ($D$99 + $AT$454) | rhs1: (const)
+  c10: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 0.85 | rhs1: 0.85
+  adj0: ModelBase!$D$492:$AL$731 rows=240 cols=35 first=0 | captions:  / 1510-Lakeland FL / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=0.85 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$454:$O$473 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$454:$AC$473 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$454:$AQ$488 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$454:$BE$488 rows=35 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=72463611.3059985
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$176:$AL$195
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$492:$AL$511
+  (1.1s)
+== Southeast\GA-TN-MS-AL 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$522:$AV$761,ModelBase!$R$53:$AC$72,ModelBase!$D$474:$O$493,ModelBase!$R$474:$AC$493,ModelBase!$AF$474:$AQ$518,ModelBase!$AT$474:$BE$518 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$BB$522:$BB$761 rel=1 =ModelBase!$BD$522:$BD$761 | lhs1: =BA522 - $D$474 + $R$474 | rhs1: =$G$76
+  c2: =ModelBase!$BB$522:$BB$761 rel=3 =ModelBase!$BC$522:$BC$761 | lhs1: =BA522 - $D$474 + $R$474 | rhs1: 0
+  c3: =ModelBase!$D$766:$O$810 rel=2 =0 | lhs1: =(SUM($D$522:$D$541) + $AF$474) - ($D$99 + $AT$474) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 1 | rhs1: 0.9
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 1 | rhs1: 1
+  c6: =ModelBase!$D$522:$AV$761 rel=3 =ModelBase!$BH$522:$CZ$761 | lhs1: 0 | rhs1: =$AY$196
+  c7: =ModelBase!$D$522:$AV$761 rel=1 =ModelBase!$DD$522:$EV$761 | lhs1: 0 | rhs1: =$CT$196
+  c8: =ModelBase!$AX$522:$AX$761 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$474) - (SUM(D522:AV522) + $R$474) | rhs1: (const)
+  c9: =ModelBase!$AF$766:$AQ$810 rel=1 =ModelBase!$BH$766:$BS$810 | lhs1: = R766 - $AF$474 + $AT$474 | rhs1: =$G$147
+  c10: =ModelBase!$AF$766:$AQ$810 rel=3 =ModelBase!$AT$766:$BE$810 | lhs1: = R766 - $AF$474 + $AT$474 | rhs1: 0
+  adj0: ModelBase!$D$522:$AV$761 rows=240 cols=45 first=0 | captions:  / 1630-Murfreesboro TN / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$474:$O$493 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$474:$AC$493 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$474:$AQ$518 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$474:$BE$518 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=66012062.5632075
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$196:$AV$215
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$522:$AV$541
+  (1.4s)
+== Southeast\GA-TN-MS-AL 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$522:$AV$761,ModelBase!$R$53:$AC$72,ModelBase!$D$474:$O$493,ModelBase!$R$474:$AC$493,ModelBase!$AF$474:$AQ$518,ModelBase!$AT$474:$BE$518 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$BB$522:$BB$761 rel=1 =ModelBase!$BD$522:$BD$761 | lhs1: =BA522 - $D$474 + $R$474 | rhs1: =$G$76
+  c2: =ModelBase!$BB$522:$BB$761 rel=3 =ModelBase!$BC$522:$BC$761 | lhs1: =BA522 - $D$474 + $R$474 | rhs1: 0
+  c3: =ModelBase!$D$766:$O$810 rel=2 =0 | lhs1: =(SUM($D$522:$D$541) + $AF$474) - ($D$99 + $AT$474) | rhs1: (const)
+  c4: =ModelBase!$R$53:$AC$72 rel=3 =ModelBase!$D$53:$O$72 | lhs1: 1 | rhs1: 0
+  c5: =ModelBase!$R$53:$AC$72 rel=1 =ModelBase!$AF$53:$AQ$72 | lhs1: 1 | rhs1: 1
+  c6: =ModelBase!$D$522:$AV$761 rel=3 =ModelBase!$BH$522:$CZ$761 | lhs1: 0 | rhs1: =$AY$196
+  c7: =ModelBase!$D$522:$AV$761 rel=1 =ModelBase!$DD$522:$EV$761 | lhs1: 0 | rhs1: =$CT$196
+  c8: =ModelBase!$AX$522:$AX$761 rel=2 =0 | lhs1: =($R$7*$R$53 + $D$474) - (SUM(D522:AV522) + $R$474) | rhs1: (const)
+  c9: =ModelBase!$AF$766:$AQ$810 rel=1 =ModelBase!$BH$766:$BS$810 | lhs1: = R766 - $AF$474 + $AT$474 | rhs1: =$G$147
+  c10: =ModelBase!$AF$766:$AQ$810 rel=3 =ModelBase!$AT$766:$BE$810 | lhs1: = R766 - $AF$474 + $AT$474 | rhs1: 0
+  adj0: ModelBase!$D$522:$AV$761 rows=240 cols=45 first=0 | captions:  / 1630-Murfreesboro TN / From/To
+  adj1: ModelBase!$R$53:$AC$72 rows=20 cols=12 first=1 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$474:$O$493 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$474:$AC$493 rows=20 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$474:$AQ$518 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$474:$BE$518 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=51188105.3840002
+  Period1_p_Contract = =ModelBase!$R$7:$R$26
+  Period1_p_Price = =ModelBase!$D$30:$D$49
+  Period1_p_Trans_Cost = =ModelBase!$D$196:$AV$215
+  Period1_p_Perc = =ModelBase!$R$53:$R$72
+  Period1_p_Ship = =ModelBase!$D$522:$AV$541
+  (1.3s)
+== West\AZ 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$352:$R$531,ModelBase!$R$43:$AC$57,ModelBase!$D$334:$O$348,ModelBase!$R$334:$AC$348,ModelBase!$AF$334:$AQ$348,ModelBase!$AT$334:$BE$348 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$X$352:$X$531 rel=1 =ModelBase!$Z$352:$Z$531 | lhs1: =W352 - $D$334 + $R$334 | rhs1: =$G$61
+  c2: =ModelBase!$X$352:$X$531 rel=3 =ModelBase!$Y$352:$Y$531 | lhs1: =W352 - $D$334 + $R$334 | rhs1: 0
+  c3: =ModelBase!$D$536:$O$550 rel=2 =0 | lhs1: =(SUM($D$352:$D$366) + $AF$334) - ($D$79 + $AT$334) | rhs1: (const)
+  c4: =ModelBase!$R$43:$AC$57 rel=3 =ModelBase!$D$43:$O$57 | lhs1: 0.8 | rhs1: 0.8
+  c5: =ModelBase!$R$43:$AC$57 rel=1 =ModelBase!$AF$43:$AQ$57 | lhs1: 0.8 | rhs1: 1.1
+  c6: =ModelBase!$D$352:$R$531 rel=3 =ModelBase!$AD$352:$AR$531 | lhs1: 0 | rhs1: =$U$116
+  c7: =ModelBase!$D$352:$R$531 rel=1 =ModelBase!$AV$352:$BJ$531 | lhs1: 0 | rhs1: =$AL$116
+  c8: =ModelBase!$T$352:$T$531 rel=2 =0 | lhs1: =($R$7*$R$43 + $D$334) - (SUM(D352:R352) + $R$334) | rhs1: (const)
+  c9: =ModelBase!$AF$536:$AQ$550 rel=1 =ModelBase!$BH$536:$BS$550 | lhs1: = R536 - $AF$334 + $AT$334 | rhs1: =$G$97
+  c10: =ModelBase!$AF$536:$AQ$550 rel=3 =ModelBase!$AT$536:$BE$550 | lhs1: = R536 - $AF$334 + $AT$334 | rhs1: 0
+  adj0: ModelBase!$D$352:$R$531 rows=180 cols=15 first=0 | captions:  / 1051-Show Low AZ / From/To
+  adj1: ModelBase!$R$43:$AC$57 rows=15 cols=12 first=0.8 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$334:$O$348 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$334:$AC$348 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$334:$AQ$348 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$334:$BE$348 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=19943669.5709201
+  Period1_p_Contract = =ModelBase!$R$7:$R$21
+  Period1_p_Price = =ModelBase!$D$25:$D$39
+  Period1_p_Trans_Cost = =ModelBase!$D$116:$R$130
+  Period1_p_Perc = =ModelBase!$R$43:$R$57
+  Period1_p_Ship = =ModelBase!$D$352:$R$366
+  (1.4s)
+== West\AZ 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$352:$R$531,ModelBase!$R$43:$AC$57,ModelBase!$D$334:$O$348,ModelBase!$R$334:$AC$348,ModelBase!$AF$334:$AQ$348,ModelBase!$AT$334:$BE$348 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$X$352:$X$531 rel=1 =ModelBase!$Z$352:$Z$531 | lhs1: =W352 - $D$334 + $R$334 | rhs1: =$G$61
+  c2: =ModelBase!$X$352:$X$531 rel=3 =ModelBase!$Y$352:$Y$531 | lhs1: =W352 - $D$334 + $R$334 | rhs1: 0
+  c3: =ModelBase!$D$536:$O$550 rel=2 =0 | lhs1: =(SUM($D$352:$D$366) + $AF$334) - ($D$79 + $AT$334) | rhs1: (const)
+  c4: =ModelBase!$R$43:$AC$57 rel=3 =ModelBase!$D$43:$O$57 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$43:$AC$57 rel=1 =ModelBase!$AF$43:$AQ$57 | lhs1: 0 | rhs1: 1
+  c6: =ModelBase!$D$352:$R$531 rel=3 =ModelBase!$AD$352:$AR$531 | lhs1: 0 | rhs1: =$U$116
+  c7: =ModelBase!$D$352:$R$531 rel=1 =ModelBase!$AV$352:$BJ$531 | lhs1: 0 | rhs1: =$AL$116
+  c8: =ModelBase!$T$352:$T$531 rel=2 =0 | lhs1: =($R$7*$R$43 + $D$334) - (SUM(D352:R352) + $R$334) | rhs1: (const)
+  c9: =ModelBase!$AF$536:$AQ$550 rel=1 =ModelBase!$BH$536:$BS$550 | lhs1: = R536 - $AF$334 + $AT$334 | rhs1: =$G$97
+  c10: =ModelBase!$AF$536:$AQ$550 rel=3 =ModelBase!$AT$536:$BE$550 | lhs1: = R536 - $AF$334 + $AT$334 | rhs1: 0
+  adj0: ModelBase!$D$352:$R$531 rows=180 cols=15 first=0 | captions:  / 1051-Show Low AZ / From/To
+  adj1: ModelBase!$R$43:$AC$57 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$334:$O$348 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$334:$AC$348 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$334:$AQ$348 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$334:$BE$348 rows=15 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=18601704.2258677
+  Period1_p_Contract = =ModelBase!$R$7:$R$21
+  Period1_p_Price = =ModelBase!$D$25:$D$39
+  Period1_p_Trans_Cost = =ModelBase!$D$116:$R$130
+  Period1_p_Perc = =ModelBase!$R$43:$R$57
+  Period1_p_Ship = =ModelBase!$D$352:$R$366
+  (1.4s)
+== West\CA-NV 26-27 Baseline.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$682:$AV$1041,ModelBase!$R$73:$AC$102,ModelBase!$D$634:$O$663,ModelBase!$R$634:$AC$663,ModelBase!$AF$634:$AQ$678,ModelBase!$AT$634:$BE$678 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$BB$682:$BB$1041 rel=1 =ModelBase!$BD$682:$BD$1041 | lhs1: =BA682 - $D$634 + $R$634 | rhs1: =$G$106
+  c2: =ModelBase!$BB$682:$BB$1041 rel=3 =ModelBase!$BC$682:$BC$1041 | lhs1: =BA682 - $D$634 + $R$634 | rhs1: 0
+  c3: =ModelBase!$D$1046:$O$1090 rel=2 =0 | lhs1: =(SUM($D$682:$D$711) + $AF$634) - ($D$139 + $AT$634) | rhs1: (const)
+  c4: =ModelBase!$R$73:$AC$102 rel=3 =ModelBase!$D$73:$O$102 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$73:$AC$102 rel=1 =ModelBase!$AF$73:$AQ$102 | lhs1: 0 | rhs1: 0
+  c6: =ModelBase!$D$682:$AV$1041 rel=3 =ModelBase!$BH$682:$CZ$1041 | lhs1: 0 | rhs1: =$AY$236
+  c7: =ModelBase!$D$682:$AV$1041 rel=1 =ModelBase!$DD$682:$EV$1041 | lhs1: 0 | rhs1: =$CT$236
+  c8: =ModelBase!$AX$682:$AX$1041 rel=2 =0 | lhs1: =($R$7*$R$73 + $D$634) - (SUM(D682:AV682) + $R$634) | rhs1: (const)
+  c9: =ModelBase!$AF$1046:$AQ$1090 rel=1 =ModelBase!$BH$1046:$BS$1090 | lhs1: = R1046 - $AF$634 + $AT$634 | rhs1: =$G$187
+  c10: =ModelBase!$AF$1046:$AQ$1090 rel=3 =ModelBase!$AT$1046:$BE$1090 | lhs1: = R1046 - $AF$634 + $AT$634 | rhs1: 0
+  adj0: ModelBase!$D$682:$AV$1041 rows=360 cols=45 first=0 | captions:  / 0070-Grass Valley CA / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$634:$O$663 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$634:$AC$663 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$634:$AQ$678 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$634:$BE$678 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=82899949.4002063
+  Period1_p_Contract = =ModelBase!$R$7:$R$36
+  Period1_p_Price = =ModelBase!$D$40:$D$69
+  Period1_p_Trans_Cost = =ModelBase!$D$236:$AV$265
+  Period1_p_Perc = =ModelBase!$R$73:$R$102
+  Period1_p_Ship = =ModelBase!$D$682:$AV$711
+  (1.8s)
+== West\CA-NV 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$682:$AV$1041,ModelBase!$R$73:$AC$102,ModelBase!$D$634:$O$663,ModelBase!$R$634:$AC$663,ModelBase!$AF$634:$AQ$678,ModelBase!$AT$634:$BE$678 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$BB$682:$BB$1041 rel=1 =ModelBase!$BD$682:$BD$1041 | lhs1: =BA682 - $D$634 + $R$634 | rhs1: =$G$106
+  c2: =ModelBase!$BB$682:$BB$1041 rel=3 =ModelBase!$BC$682:$BC$1041 | lhs1: =BA682 - $D$634 + $R$634 | rhs1: 0
+  c3: =ModelBase!$D$1046:$O$1090 rel=2 =0 | lhs1: =(SUM($D$682:$D$711) + $AF$634) - ($D$139 + $AT$634) | rhs1: (const)
+  c4: =ModelBase!$R$73:$AC$102 rel=3 =ModelBase!$D$73:$O$102 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$73:$AC$102 rel=1 =ModelBase!$AF$73:$AQ$102 | lhs1: 0 | rhs1: 0
+  c6: =ModelBase!$D$682:$AV$1041 rel=3 =ModelBase!$BH$682:$CZ$1041 | lhs1: 0 | rhs1: =$AY$236
+  c7: =ModelBase!$D$682:$AV$1041 rel=1 =ModelBase!$DD$682:$EV$1041 | lhs1: 0 | rhs1: =$CT$236
+  c8: =ModelBase!$AX$682:$AX$1041 rel=2 =0 | lhs1: =($R$7*$R$73 + $D$634) - (SUM(D682:AV682) + $R$634) | rhs1: (const)
+  c9: =ModelBase!$AF$1046:$AQ$1090 rel=1 =ModelBase!$BH$1046:$BS$1090 | lhs1: = R1046 - $AF$634 + $AT$634 | rhs1: =$G$187
+  c10: =ModelBase!$AF$1046:$AQ$1090 rel=3 =ModelBase!$AT$1046:$BE$1090 | lhs1: = R1046 - $AF$634 + $AT$634 | rhs1: 0
+  adj0: ModelBase!$D$682:$AV$1041 rows=360 cols=45 first=0 | captions:  / 0070-Grass Valley CA / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$634:$O$663 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$634:$AC$663 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$634:$AQ$678 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$634:$BE$678 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=52131962.7279322
+  Period1_p_Contract = =ModelBase!$R$7:$R$36
+  Period1_p_Price = =ModelBase!$D$40:$D$69
+  Period1_p_Trans_Cost = =ModelBase!$D$236:$AV$265
+  Period1_p_Perc = =ModelBase!$R$73:$R$102
+  Period1_p_Ship = =ModelBase!$D$682:$AV$711
+  (1.6s)
+== West\Copy of CA-NV 26-27 Working.xlsm  calc=xlCalculationAutomatic
+  adj==ModelBase!$D$682:$AV$1041,ModelBase!$R$73:$AC$102,ModelBase!$D$634:$O$663,ModelBase!$R$634:$AC$663,ModelBase!$AF$634:$AQ$678,ModelBase!$AT$634:$BE$678 opt==ModelBase!$D$4 typ==2 neg==1 num=10
+  c1: =ModelBase!$BB$682:$BB$1041 rel=1 =ModelBase!$BD$682:$BD$1041 | lhs1: =BA682 - $D$634 + $R$634 | rhs1: =$G$106
+  c2: =ModelBase!$BB$682:$BB$1041 rel=3 =ModelBase!$BC$682:$BC$1041 | lhs1: =BA682 - $D$634 + $R$634 | rhs1: 0
+  c3: =ModelBase!$D$1046:$O$1090 rel=2 =0 | lhs1: =(SUM($D$682:$D$711) + $AF$634) - ($D$139 + $AT$634) | rhs1: (const)
+  c4: =ModelBase!$R$73:$AC$102 rel=3 =ModelBase!$D$73:$O$102 | lhs1: 0 | rhs1: 0
+  c5: =ModelBase!$R$73:$AC$102 rel=1 =ModelBase!$AF$73:$AQ$102 | lhs1: 0 | rhs1: 0
+  c6: =ModelBase!$D$682:$AV$1041 rel=3 =ModelBase!$BH$682:$CZ$1041 | lhs1: 0 | rhs1: =$AY$236
+  c7: =ModelBase!$D$682:$AV$1041 rel=1 =ModelBase!$DD$682:$EV$1041 | lhs1: 0 | rhs1: =$CT$236
+  c8: =ModelBase!$AX$682:$AX$1041 rel=2 =0 | lhs1: =($R$7*$R$73 + $D$634) - (SUM(D682:AV682) + $R$634) | rhs1: (const)
+  c9: =ModelBase!$AF$1046:$AQ$1090 rel=1 =ModelBase!$BH$1046:$BS$1090 | lhs1: = R1046 - $AF$634 + $AT$634 | rhs1: =$G$187
+  c10: =ModelBase!$AF$1046:$AQ$1090 rel=3 =ModelBase!$AT$1046:$BE$1090 | lhs1: = R1046 - $AF$634 + $AT$634 | rhs1: 0
+  adj0: ModelBase!$D$682:$AV$1041 rows=360 cols=45 first=0 | captions:  / 0070-Grass Valley CA / From/To
+  adj1: ModelBase!$R$73:$AC$102 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj2: ModelBase!$D$634:$O$663 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj3: ModelBase!$R$634:$AC$663 rows=30 cols=12 first=0 | captions:  / Apr-26 / 
+  adj4: ModelBase!$AF$634:$AQ$678 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  adj5: ModelBase!$AT$634:$BE$678 rows=45 cols=12 first=0 | captions:  / Apr-26 / 
+  D3==SUMPRODUCT(Period1_p_Trans_Cost,Period1_p_Ship)+SUMPRODUCT(Period1_p_Perc,Period1_p_Contract,Period1_p_Price)  D4==SUM(D3:O3) value=84987036.8418264
+  Period1_p_Contract = =ModelBase!$R$7:$R$36
+  Period1_p_Price = =ModelBase!$D$40:$D$69
+  Period1_p_Trans_Cost = =ModelBase!$D$236:$AV$265
+  Period1_p_Perc = =ModelBase!$R$73:$R$102
+  Period1_p_Ship = =ModelBase!$D$682:$AV$711
+  (1.4s)
+done

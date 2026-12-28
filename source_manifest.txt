@@ -1,0 +1,77 @@
+﻿    218405  MixedFormulator7.8.xlsm
+    250549  Alaska\Alaska 26-27.xlsx
+    252478  South\S LA 26-27.xlsx
+    286056  South\TX-OK 26-27.xlsx
+    287179  Alaska\Alaska 26-27 Baseline.xlsm
+    289479  South\S LA 26-27 Working.xlsm
+    290391  South\S LA 26-27 Baseline.xlsm
+    292628  Alaska\Alaska 26-27 Working.xlsm
+    303763  South\TX-OK 26-27 Baseline.xlsm
+    309060  West\AZ 26-27.xlsx
+    316395  South\NM-W TX 26-27.xlsx
+    317669  South\S TX 26-27.xlsx
+    334761  South\NM-W TX 26-27 Baseline.xlsm
+    339959  Rail\West Rail District 26-27.xlsx
+    347060  South\TX-OK 26-27 Working.xlsm
+    362946  South\S TX 26-27 Baseline.xlsm
+    370319  South\NM-W TX 26-27 Working.xlsm
+    397222  West\AZ 26-27 Baseline.xlsm
+    410046  South\S TX 26-27 Working.xlsm
+    413886  West\AZ 26-27 Working.xlsm
+    425316  Rail\West Rail District 26-27 Baseline.xlsm
+    432009  Rail\West Rail District 26-27 Working.xlsm
+    432963  Rail\West Rail District 26-27 Working HGedits 10.31.26.xlsm
+    433599  Rail\West Rail District 26-27 Working1.xlsm
+    484802  South\S LA 26-27 v2 Working.xlsm
+    516913  Northeast\OH-KY 26-27.xlsx
+    516971  Midwest\MI 26-27.xlsx
+    544960  Rail\West Rail Terminal 26-27.xlsx
+    555097  Rail\East Rail 26-27.xlsx
+    559943  South\MO-LA-AR 26-27.xlsx
+    595454  South\MO-LA-AR 26-27 Baseline.xlsm
+    596508  Rail\East Rail 26-27 Baseline.xlsm
+    613003  Rail\East Rail 26-27 Working.xlsm
+    619319  Midwest\IL-IN 26-27.xlsx
+    626120  Rail\West Rail Terminal 26-27 Baseline.xlsm
+    632484  Rail\West Rail Terminal 26-27 Working.xlsm
+    641204  Rockies\UT-CO 26-27.xlsx
+    651012  Midwest\WI-IA-MN 26-27.xlsx
+    655890  South\MO-LA-AR 26-27 Working.xlsm
+    656987  Midwest\MI 26-27 Baseline.xlsm
+    659245  Northeast\OH-KY 26-27 Baseline.xlsm
+    660639  Midwest\WI-IA-MN 26-27 Baseline.xlsm
+    663814  Midwest\WI-IA-MN 26-27 Midwest.xlsm
+    665522  Midwest\WI-IA-MN 26-27 Working.xlsm
+    669771  Midwest\MI 26-27 Working.xlsm
+    669849  Northeast\OH-KY 26-27 Working.xlsm
+    694052  Midwest\IL-IN 26-27 Baseline.xlsm
+    703783  Midwest\IL-IN 26-27 Working.xlsm
+    747147  Rockies\UT-CO 26-27 Baseline.xlsm
+    749800  Southeast\GA-TN-MS-AL 26-27.xlsx
+    750486  Rockies\MT-WY 26-27.xlsx
+    770013  Southeast\Carolinas 26-27.xlsx
+    785587  Rockies\UT-CO 26-27 Working 2.xlsm
+    787359  Southeast\FL Spur 26-27 Baseline.xlsm
+    794500  Southeast\FL Spur 26-27 Working.xlsm
+    814175  Southeast\FL Spur 26-27.xlsx
+    821307  Rockies\UT-CO 26-27 Working.xlsm
+    821430  Rockies\MT-WY 26-27 Baseline.xlsm
+    842982  Rockies\MT-WY 26-27 Working.xlsm
+    917067  Southeast\GA-TN-MS-AL 26-27 Baseline.xlsm
+    923809  Southeast\GA-TN-MS-AL 26-27 Working.xlsm
+    954378  Northeast\Northeast 26-27.xlsx
+    957857  PNW\PNW (non-rail) 26-27.xlsx
+    964660  Southeast\Carolinas 26-27 Baseline.xlsm
+    975848  Southeast\Carolinas 26-27 Working.xlsm
+   1062391  West\CA-NV 26-27.xlsx
+   1084155  PNW\PNW (non-rail) 26-27 Baseline.xlsm
+   1091120  PNW\PNW (non-rail) 26-27 Working.xlsm
+   1126189  Northeast\Northeast 26-27 Baseline.xlsm
+   1175864  Northeast\Northeast 26-27 Working.xlsm
+   1435472  West\CA-NV 26-27 Baseline.xlsm
+   1458838  New England\New England 26-27.xlsx
+   1459523  West\CA-NV 26-27 Working.xlsm
+   1461854  West\Copy of CA-NV 26-27 Working.xlsm
+   1599706  New England\New England 26-27 Baseline.xlsm
+   1804306  New England\New England 26-27 Working.xlsm
+  20607486  26-27 West data.xlsx

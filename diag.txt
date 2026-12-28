@@ -1,0 +1,6 @@
+src exists: True
+cpy exists: True
+cpy size: 842982 attrs: 525344
+SRC-ro OPEN ok  sheets=7 readonly=True
+CPY-ro OPEN ok  sheets=7 readonly=True
+CPY-rw FAIL Microsoft Excel cannot access the file 'c:\Users\johnsong\OneDrive - AmeriGas Propane\Desktop\Kiro Projects\Model\New Excel Version\New Model Kiro output\Rockies\MT-WY 26-27 Working.xlsm'. There are several possible reasons:
